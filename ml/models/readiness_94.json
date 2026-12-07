@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-11-27T15:56:22.376924+00:00",
+  "readiness_version": "readiness-9.4",
+  "database": {
+    "database": "medimind.db",
+    "backup_seconds": 0.044,
+    "available": true,
+    "backup_integrity": "ok",
+    "backup_size_bytes": 1576960,
+    "tables_restored": 62,
+    "users_readable": 8,
+    "medicines_readable": 2,
+    "restore_ok": true
+  },
+  "migrations": {
+    "idempotent": true,
+    "applied_on_second_run": []
+  },
+  "prediction": {
+    "available": true,
+    "model_name": "logistic_regression",
+    "trained_at": "2026-09-24T15:15:06.395882+00:00",
+    "artifact_load_seconds": 0.59,
+    "samples": 40,
+    "median_ms": 5.61,
+    "p95_ms": 18.53,
+    "max_ms": 57.9,
+    "note": "Local single-row prediction latency; not an end-to-end HTTP benchmark."
+  },
+  "documentation": {
+    "required": [
+      "README.md",
+      "docs/architecture.md",
+      "docs/security.md",
+      "docs/testing.md",
+      "docs/health-guidance.md",
+      "docs/disease-intelligence.md",
+      "docs/version-9.4.md"
+    ],
+    "missing": [],
+    "complete": true
+  },
+  "endpoints": {
+    "registered": [
+      "/admin/audit-logs",
+      "/admin/clinical-knowledge/quality-audit",
+      "/admin/clinical-reviewers",
+      "/admin/medicines",
+      "/clinical/health-guidance/assess",
+      "/clinical/health-guidance/medicines",
+      "/health",
+      "/prediction/predict",
+      "/profile/health-context",
+      "/symptoms/analyze"
+    ],
+    "missing": [],
+    "registered_count": 132
+  },
+  "verdict": {
+    "database_restore_ok": true,
+    "migrations_idempotent": true,
+    "documentation_complete": true,
+    "endpoints_complete": true
+  }
+}

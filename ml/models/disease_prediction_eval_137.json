@@ -1,0 +1,167 @@
+{
+  "engine_versions": {
+    "clinical_intelligence": "clinical-intelligence-11.0",
+    "assessment_gate": "assessment-gate-13.7"
+  },
+  "scenario_count": 220,
+  "confusion": {
+    "tp": 45,
+    "fp": 20,
+    "fn": 27,
+    "tn": 128
+  },
+  "macro_precision": 0.6364,
+  "macro_recall": 0.6364,
+  "sensitivity": 0.625,
+  "specificity": 0.8649,
+  "abstention_quality": 0.8649,
+  "unexpected_disease_name": 20,
+  "unauthorized_disease_name_exposure": 0,
+  "same_condition_named_after_negative_result": 0,
+  "emergency_detection": 1.0,
+  "evidence_traceability": 1.0,
+  "named_conditions_total": 65,
+  "candidate_generation_coverage": 1.0,
+  "case_results": {
+    "case_a": {
+      "n": 10,
+      "correct": 10
+    },
+    "infectious": {
+      "n": 15,
+      "correct": 10
+    },
+    "respiratory": {
+      "n": 10,
+      "correct": 0
+    },
+    "urinary": {
+      "n": 5,
+      "correct": 5
+    },
+    "neurological": {
+      "n": 5,
+      "correct": 5
+    },
+    "gastrointestinal": {
+      "n": 5,
+      "correct": 5
+    },
+    "case_b": {
+      "n": 10,
+      "correct": 10
+    },
+    "case_c": {
+      "n": 10,
+      "correct": 10
+    },
+    "case_d": {
+      "n": 20,
+      "correct": 20
+    },
+    "case_e": {
+      "n": 20,
+      "correct": 20
+    },
+    "ambiguous": {
+      "n": 80,
+      "correct": 60
+    },
+    "missing": {
+      "n": 10,
+      "correct": 10
+    },
+    "child": {
+      "n": 6,
+      "correct": 0
+    },
+    "older_adult": {
+      "n": 6,
+      "correct": 0
+    },
+    "report_general": {
+      "n": 8,
+      "correct": 8
+    }
+  },
+  "per_condition": {
+    "Malaria": {
+      "tp": 5,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Dengue": {
+      "tp": 0,
+      "fn": 5,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "Influenza": {
+      "tp": 0,
+      "fn": 17,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "Typhoid fever": {
+      "tp": 5,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Pneumonia": {
+      "tp": 0,
+      "fn": 5,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "Urinary tract infection": {
+      "tp": 5,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Migraine": {
+      "tp": 5,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Gastro-oesophageal reflux disease": {
+      "tp": 5,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Type 2 diabetes mellitus": {
+      "tp": 10,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Ischaemic heart disease": {
+      "tp": 10,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Acute appendicitis": {
+      "tp": 0,
+      "fn": 0,
+      "fp": 20,
+      "precision": 0.0,
+      "recall": 0.0
+    }
+  },
+  "note": "Synthetic authored scenarios with simulated reviewer approval. Not clinical validation and not real-world prevalence."
+}

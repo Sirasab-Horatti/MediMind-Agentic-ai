@@ -1,0 +1,1784 @@
+{
+  "version": "10.0",
+  "coverage": {
+    "generated_at": "2026-11-27T17:15:31.063788+00:00",
+    "checklist": [
+      "description",
+      "icd11_code",
+      "source",
+      "symptom_links",
+      "risk_factors",
+      "investigations",
+      "differentials"
+    ],
+    "no_routine_test_justified": [
+      "Common cold"
+    ],
+    "checklist_note": "A profile is complete when every checklist item is present. Minimal symptom links are 4; an investigation counts only when timing, positive interpretation and negative limitation are all recorded.",
+    "totals": {
+      "diseases": 41,
+      "complete_profiles": 9,
+      "incomplete_profiles": 32,
+      "missing_source_reference": 0,
+      "missing_diagnostic_evidence": 29,
+      "missing_differential_information": 8,
+      "missing_icd11": 9
+    },
+    "diseases": [
+      {
+        "disease_id": 25,
+        "canonical_name": "Acne vulgaris",
+        "category": "Dermatological",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "ED80",
+        "symptom_links": 6,
+        "risk_factors": 3,
+        "investigations": 1,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 1,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 41,
+        "canonical_name": "Acute bronchitis",
+        "category": "Respiratory",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "CA20",
+        "symptom_links": 6,
+        "risk_factors": 3,
+        "investigations": 1,
+        "investigations_with_interpretation": 1,
+        "clinical_findings": 0,
+        "differentials": 3,
+        "discrimination_rules": 4,
+        "complete": true,
+        "missing_items": []
+      },
+      {
+        "disease_id": 39,
+        "canonical_name": "Acute gastroenteritis",
+        "category": "Gastrointestinal",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "1A40",
+        "symptom_links": 8,
+        "risk_factors": 4,
+        "investigations": 2,
+        "investigations_with_interpretation": 2,
+        "clinical_findings": 1,
+        "differentials": 2,
+        "discrimination_rules": 5,
+        "complete": true,
+        "missing_items": []
+      },
+      {
+        "disease_id": 12,
+        "canonical_name": "Allergic rhinitis",
+        "category": "Respiratory",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "CA08",
+        "symptom_links": 7,
+        "risk_factors": 3,
+        "investigations": 2,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 1,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 5,
+        "canonical_name": "Asthma",
+        "category": "Respiratory",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "CA23",
+        "symptom_links": 4,
+        "risk_factors": 4,
+        "investigations": 1,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 0,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "disease_id": 38,
+        "canonical_name": "COVID-19",
+        "category": "Infectious",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "RA01.0",
+        "symptom_links": 10,
+        "risk_factors": 5,
+        "investigations": 3,
+        "investigations_with_interpretation": 3,
+        "clinical_findings": 2,
+        "differentials": 3,
+        "discrimination_rules": 8,
+        "complete": true,
+        "missing_items": []
+      },
+      {
+        "disease_id": 37,
+        "canonical_name": "Chikungunya",
+        "category": "Infectious",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "1D40",
+        "symptom_links": 8,
+        "risk_factors": 3,
+        "investigations": 2,
+        "investigations_with_interpretation": 2,
+        "clinical_findings": 2,
+        "differentials": 2,
+        "discrimination_rules": 5,
+        "complete": true,
+        "missing_items": []
+      },
+      {
+        "disease_id": 7,
+        "canonical_name": "Chronic kidney disease",
+        "category": "Renal",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "GB61",
+        "symptom_links": 4,
+        "risk_factors": 3,
+        "investigations": 2,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 5,
+        "differentials": 0,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "disease_id": 11,
+        "canonical_name": "Chronic obstructive pulmonary disease",
+        "category": "Respiratory",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "CA22",
+        "symptom_links": 6,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 1,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 22,
+        "canonical_name": "Cirrhosis",
+        "category": "Hepatic",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": null,
+        "symptom_links": 8,
+        "risk_factors": 4,
+        "investigations": 4,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 4,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 40,
+        "canonical_name": "Common cold",
+        "category": "Respiratory",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "CA00",
+        "symptom_links": 8,
+        "risk_factors": 2,
+        "investigations": 0,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 3,
+        "discrimination_rules": 6,
+        "complete": true,
+        "missing_items": []
+      },
+      {
+        "disease_id": 33,
+        "canonical_name": "Dengue",
+        "category": "Infectious",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "1D2Z",
+        "symptom_links": 8,
+        "risk_factors": 3,
+        "investigations": 4,
+        "investigations_with_interpretation": 3,
+        "clinical_findings": 2,
+        "differentials": 2,
+        "discrimination_rules": 10,
+        "complete": true,
+        "missing_items": []
+      },
+      {
+        "disease_id": 27,
+        "canonical_name": "Depressive disorder",
+        "category": "Mental health",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "6A70",
+        "symptom_links": 8,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 15,
+        "canonical_name": "Epilepsy",
+        "category": "Neurological",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "8A60",
+        "symptom_links": 6,
+        "risk_factors": 3,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 1,
+        "canonical_name": "Essential hypertension",
+        "category": "Cardiovascular",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "BA00",
+        "symptom_links": 4,
+        "risk_factors": 6,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 1,
+        "differentials": 1,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 19,
+        "canonical_name": "Gastritis",
+        "category": "Gastrointestinal",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "DA42",
+        "symptom_links": 7,
+        "risk_factors": 3,
+        "investigations": 2,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 17,
+        "canonical_name": "Gastro-oesophageal reflux disease",
+        "category": "Gastrointestinal",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "DA22",
+        "symptom_links": 7,
+        "risk_factors": 5,
+        "investigations": 2,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 28,
+        "canonical_name": "Generalised anxiety disorder",
+        "category": "Mental health",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": null,
+        "symptom_links": 8,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 4,
+        "canonical_name": "Heart failure",
+        "category": "Cardiovascular",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "BAD0",
+        "symptom_links": 4,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 1,
+        "differentials": 0,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "disease_id": 31,
+        "canonical_name": "Hyperthyroidism",
+        "category": "Endocrine",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "5A02",
+        "symptom_links": 8,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 2,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 32,
+        "canonical_name": "Hypothyroidism",
+        "category": "Endocrine",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "5A00",
+        "symptom_links": 8,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 2,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 13,
+        "canonical_name": "Influenza",
+        "category": "Infectious",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "1E30",
+        "symptom_links": 7,
+        "risk_factors": 4,
+        "investigations": 4,
+        "investigations_with_interpretation": 2,
+        "clinical_findings": 0,
+        "differentials": 2,
+        "discrimination_rules": 5,
+        "complete": true,
+        "missing_items": []
+      },
+      {
+        "disease_id": 8,
+        "canonical_name": "Iron deficiency anaemia",
+        "category": "Haematological",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "3A00",
+        "symptom_links": 5,
+        "risk_factors": 4,
+        "investigations": 2,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 1,
+        "differentials": 0,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "disease_id": 20,
+        "canonical_name": "Irritable bowel syndrome",
+        "category": "Gastrointestinal",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": null,
+        "symptom_links": 6,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 3,
+        "canonical_name": "Ischaemic heart disease",
+        "category": "Cardiovascular",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "BA41",
+        "symptom_links": 5,
+        "risk_factors": 5,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 3,
+        "differentials": 0,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "disease_id": 29,
+        "canonical_name": "Kidney stones",
+        "category": "Renal",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": null,
+        "symptom_links": 6,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 1,
+        "differentials": 1,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 36,
+        "canonical_name": "Malaria",
+        "category": "Infectious",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "1F4Z",
+        "symptom_links": 10,
+        "risk_factors": 5,
+        "investigations": 2,
+        "investigations_with_interpretation": 2,
+        "clinical_findings": 2,
+        "differentials": 4,
+        "discrimination_rules": 9,
+        "complete": true,
+        "missing_items": []
+      },
+      {
+        "disease_id": 9,
+        "canonical_name": "Migraine",
+        "category": "Neurological",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "8A80",
+        "symptom_links": 5,
+        "risk_factors": 3,
+        "investigations": 1,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 0,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "disease_id": 23,
+        "canonical_name": "Osteoarthritis",
+        "category": "Musculoskeletal",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": null,
+        "symptom_links": 5,
+        "risk_factors": 4,
+        "investigations": 2,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 1,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 24,
+        "canonical_name": "Osteoporosis",
+        "category": "Musculoskeletal",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "FB83",
+        "symptom_links": 5,
+        "risk_factors": 5,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 1,
+        "differentials": 1,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 16,
+        "canonical_name": "Parkinson's disease",
+        "category": "Neurological",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "8A00",
+        "symptom_links": 7,
+        "risk_factors": 2,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 1,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 18,
+        "canonical_name": "Peptic ulcer disease",
+        "category": "Gastrointestinal",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": null,
+        "symptom_links": 7,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 6,
+        "canonical_name": "Pneumonia",
+        "category": "Respiratory",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "CA40",
+        "symptom_links": 5,
+        "risk_factors": 3,
+        "investigations": 2,
+        "investigations_with_interpretation": 1,
+        "clinical_findings": 0,
+        "differentials": 0,
+        "discrimination_rules": 6,
+        "complete": false,
+        "missing_items": [
+          "differentials"
+        ]
+      },
+      {
+        "disease_id": 26,
+        "canonical_name": "Psoriasis",
+        "category": "Dermatological",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "EA90",
+        "symptom_links": 7,
+        "risk_factors": 3,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 0,
+        "differentials": 1,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 10,
+        "canonical_name": "Pulmonary tuberculosis",
+        "category": "Infectious",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "1B10",
+        "symptom_links": 5,
+        "risk_factors": 4,
+        "investigations": 5,
+        "investigations_with_interpretation": 2,
+        "clinical_findings": 0,
+        "differentials": 0,
+        "discrimination_rules": 8,
+        "complete": false,
+        "missing_items": [
+          "differentials"
+        ]
+      },
+      {
+        "disease_id": 14,
+        "canonical_name": "Stroke",
+        "category": "Neurological",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "8B20",
+        "symptom_links": 8,
+        "risk_factors": 5,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 1,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 2,
+        "canonical_name": "Type 2 diabetes mellitus",
+        "category": "Endocrine",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "5A11",
+        "symptom_links": 6,
+        "risk_factors": 5,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 3,
+        "differentials": 1,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 34,
+        "canonical_name": "Typhoid fever",
+        "category": "Infectious",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": "1A07",
+        "symptom_links": 8,
+        "risk_factors": 3,
+        "investigations": 4,
+        "investigations_with_interpretation": 2,
+        "clinical_findings": 0,
+        "differentials": 2,
+        "discrimination_rules": 7,
+        "complete": true,
+        "missing_items": []
+      },
+      {
+        "disease_id": 30,
+        "canonical_name": "Urinary tract infection",
+        "category": "Renal",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": null,
+        "symptom_links": 7,
+        "risk_factors": 5,
+        "investigations": 4,
+        "investigations_with_interpretation": 2,
+        "clinical_findings": 1,
+        "differentials": 1,
+        "discrimination_rules": 7,
+        "complete": false,
+        "missing_items": [
+          "icd11_code"
+        ]
+      },
+      {
+        "disease_id": 21,
+        "canonical_name": "Viral hepatitis",
+        "category": "Hepatic",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": null,
+        "symptom_links": 8,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 3,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "disease_id": 35,
+        "canonical_name": "Vitamin B12 deficiency anaemia",
+        "category": "Haematological",
+        "status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW",
+        "icd11_code": null,
+        "symptom_links": 8,
+        "risk_factors": 4,
+        "investigations": 3,
+        "investigations_with_interpretation": 0,
+        "clinical_findings": 1,
+        "differentials": 2,
+        "discrimination_rules": 0,
+        "complete": false,
+        "missing_items": [
+          "icd11_code",
+          "investigations"
+        ]
+      }
+    ],
+    "complete": [
+      "Acute bronchitis",
+      "Acute gastroenteritis",
+      "COVID-19",
+      "Chikungunya",
+      "Common cold",
+      "Dengue",
+      "Influenza",
+      "Malaria",
+      "Typhoid fever"
+    ],
+    "incomplete": [
+      {
+        "canonical_name": "Acne vulgaris",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Allergic rhinitis",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Asthma",
+        "missing": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "canonical_name": "Chronic kidney disease",
+        "missing": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "canonical_name": "Chronic obstructive pulmonary disease",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Cirrhosis",
+        "missing": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Depressive disorder",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Epilepsy",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Essential hypertension",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Gastritis",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Gastro-oesophageal reflux disease",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Generalised anxiety disorder",
+        "missing": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Heart failure",
+        "missing": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "canonical_name": "Hyperthyroidism",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Hypothyroidism",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Iron deficiency anaemia",
+        "missing": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "canonical_name": "Irritable bowel syndrome",
+        "missing": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Ischaemic heart disease",
+        "missing": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "canonical_name": "Kidney stones",
+        "missing": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Migraine",
+        "missing": [
+          "investigations",
+          "differentials"
+        ]
+      },
+      {
+        "canonical_name": "Osteoarthritis",
+        "missing": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Osteoporosis",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Parkinson's disease",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Peptic ulcer disease",
+        "missing": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Pneumonia",
+        "missing": [
+          "differentials"
+        ]
+      },
+      {
+        "canonical_name": "Psoriasis",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Pulmonary tuberculosis",
+        "missing": [
+          "differentials"
+        ]
+      },
+      {
+        "canonical_name": "Stroke",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Type 2 diabetes mellitus",
+        "missing": [
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Urinary tract infection",
+        "missing": [
+          "icd11_code"
+        ]
+      },
+      {
+        "canonical_name": "Viral hepatitis",
+        "missing": [
+          "icd11_code",
+          "investigations"
+        ]
+      },
+      {
+        "canonical_name": "Vitamin B12 deficiency anaemia",
+        "missing": [
+          "icd11_code",
+          "investigations"
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "generated_at": "2026-11-27T17:15:31.082280+00:00",
+    "totals": {
+      "sources": 68,
+      "outdated_sources": 18,
+      "sources_without_url": 0,
+      "invalid_urls": 0,
+      "rules": 80,
+      "rules_pending_review": 80,
+      "rules_approved": 0,
+      "rules_without_source": 0,
+      "contradictory_rules": 0,
+      "tests": 109,
+      "tests_missing_interpretation": 87,
+      "duplicate_symptom_relationships": 0,
+      "duplicate_differential_pairs": 0,
+      "diseases_without_rules": 29,
+      "open_guideline_conflicts": 0
+    },
+    "findings": [
+      {
+        "severity": "MEDIUM",
+        "category": "outdated_source",
+        "detail": "A source was published more than 5 years ago and needs re-verification.",
+        "affected_count": 18,
+        "items": [
+          {
+            "source_key": "acc_aha_2017_hypertension",
+            "publication_date": "2017-11-01",
+            "age_years": 9.1
+          },
+          {
+            "source_key": "ihs_ichd3_migraine",
+            "publication_date": "2018-01-01",
+            "age_years": 8.9
+          },
+          {
+            "source_key": "ehra_2020_qtc",
+            "publication_date": "2020-01-01",
+            "age_years": 6.9
+          },
+          {
+            "source_key": "aha_acc_2007_ecg",
+            "publication_date": "2007-04-01",
+            "age_years": 19.7
+          },
+          {
+            "source_key": "nhlbi_atp3_lipids",
+            "publication_date": "2004-01-01",
+            "age_years": 22.9
+          },
+          {
+            "source_key": "ettehad_2016_bp_lowering",
+            "publication_date": "2016-05-01",
+            "age_years": 10.6
+          },
+          {
+            "source_key": "aria_2019_rhinitis",
+            "publication_date": "2019-01-01",
+            "age_years": 7.9
+          },
+          {
+            "source_key": "aha_asa_2019_stroke",
+            "publication_date": "2019-12-01",
+            "age_years": 7.0
+          },
+          {
+            "source_key": "ilae_epilepsy",
+            "publication_date": "2017-03-01",
+            "age_years": 9.7
+          },
+          {
+            "source_key": "nice_ng71_parkinsons",
+            "publication_date": "2017-07-01",
+            "age_years": 9.4
+          },
+          {
+            "source_key": "acr_oa_2019",
+            "publication_date": "2019-11-01",
+            "age_years": 7.1
+          },
+          {
+            "source_key": "idsa_uti_guideline",
+            "publication_date": "2010-03-01",
+            "age_years": 16.7
+          },
+          {
+            "source_key": "who_dengue_guidelines",
+            "publication_date": "2009-01-01",
+            "age_years": 17.9
+          },
+          {
+            "source_key": "nhs_common_cold",
+            "publication_date": "2017-10-18",
+            "age_years": 9.1
+          },
+          {
+            "source_key": "nhs_sore_throat",
+            "publication_date": "2017-10-18",
+            "age_years": 9.1
+          },
+          {
+            "source_key": "nhs_headaches",
+            "publication_date": "2018-01-08",
+            "age_years": 8.9
+          },
+          {
+            "source_key": "nhs_hay_fever",
+            "publication_date": "2017-10-23",
+            "age_years": 9.1
+          },
+          {
+            "source_key": "nice_ng143_fever",
+            "publication_date": "2019-11-07",
+            "age_years": 7.1
+          }
+        ]
+      },
+      {
+        "severity": "MEDIUM",
+        "category": "test_detail",
+        "detail": "An investigation lacks timing, positive interpretation or negative limitation.",
+        "affected_count": 87,
+        "items": [
+          {
+            "disease": "Essential hypertension",
+            "test": "Out-of-office blood pressure measurement (ABPM/HBPM)",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Essential hypertension",
+            "test": "Blood tests (glucose, lipids, kidney function)",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Essential hypertension",
+            "test": "Electrocardiogram (ECG)",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Type 2 diabetes mellitus",
+            "test": "HbA1c test",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Type 2 diabetes mellitus",
+            "test": "Fasting plasma glucose",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Type 2 diabetes mellitus",
+            "test": "Oral glucose tolerance test (OGTT)",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Ischaemic heart disease",
+            "test": "Electrocardiogram (ECG)",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Ischaemic heart disease",
+            "test": "High-sensitivity troponin",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Ischaemic heart disease",
+            "test": "Echocardiogram",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Heart failure",
+            "test": "Echocardiogram",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Heart failure",
+            "test": "Electrocardiogram (ECG)",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Heart failure",
+            "test": "Natriuretic peptide test (BNP/NT-proBNP)",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Asthma",
+            "test": "Spirometry with bronchodilator reversibility",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Pneumonia",
+            "test": "Pulse oximetry",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Chronic kidney disease",
+            "test": "Serum creatinine with eGFR calculation",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Chronic kidney disease",
+            "test": "Urine albumin-to-creatinine ratio (ACR)",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Iron deficiency anaemia",
+            "test": "Complete blood count (CBC)",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Iron deficiency anaemia",
+            "test": "Serum ferritin",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Migraine",
+            "test": "Clinical diagnosis using ICHD-3 criteria",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Pulmonary tuberculosis",
+            "test": "WHO-recommended rapid molecular test on sputum",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Pulmonary tuberculosis",
+            "test": "Sputum microscopy and culture",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Pulmonary tuberculosis",
+            "test": "Chest X-ray",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Chronic obstructive pulmonary disease",
+            "test": "Spirometry with bronchodilator",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Chronic obstructive pulmonary disease",
+            "test": "Chest imaging when clinically indicated",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          },
+          {
+            "disease": "Chronic obstructive pulmonary disease",
+            "test": "Pulse oximetry",
+            "missing": [
+              "timing",
+              "positive_interpretation",
+              "negative_limitation"
+            ]
+          }
+        ]
+      },
+      {
+        "severity": "LOW",
+        "category": "rule_review",
+        "detail": "Evidence rules are awaiting local clinical review and cannot support a leading consideration.",
+        "affected_count": 50,
+        "items": [
+          {
+            "disease": "Malaria",
+            "finding": "exposure:malaria_endemic_travel"
+          },
+          {
+            "disease": "Malaria",
+            "finding": "exposure:mosquito_bite"
+          },
+          {
+            "disease": "Malaria",
+            "finding": "chills"
+          },
+          {
+            "disease": "Malaria",
+            "finding": "duration:3-7d"
+          },
+          {
+            "disease": "Malaria",
+            "finding": "test:malaria_rdt:positive"
+          },
+          {
+            "disease": "Malaria",
+            "finding": "test:blood_smear:positive"
+          },
+          {
+            "disease": "Malaria",
+            "finding": "sore throat"
+          },
+          {
+            "disease": "Malaria",
+            "finding": "absent:mosquito_bite"
+          },
+          {
+            "disease": "Malaria",
+            "finding": "test:malaria_rdt:negative"
+          },
+          {
+            "disease": "Chikungunya",
+            "finding": "joint pain"
+          },
+          {
+            "disease": "Chikungunya",
+            "finding": "joint stiffness"
+          },
+          {
+            "disease": "Chikungunya",
+            "finding": "exposure:mosquito_bite"
+          },
+          {
+            "disease": "Chikungunya",
+            "finding": "test:chikungunya_pcr:positive"
+          },
+          {
+            "disease": "Chikungunya",
+            "finding": "sore throat"
+          },
+          {
+            "disease": "COVID-19",
+            "finding": "loss of smell"
+          },
+          {
+            "disease": "COVID-19",
+            "finding": "loss of taste"
+          },
+          {
+            "disease": "COVID-19",
+            "finding": "exposure:sick_contact"
+          },
+          {
+            "disease": "COVID-19",
+            "finding": "test:covid_pcr:positive"
+          },
+          {
+            "disease": "COVID-19",
+            "finding": "test:covid_rat:positive"
+          },
+          {
+            "disease": "COVID-19",
+            "finding": "test:covid_pcr:negative"
+          },
+          {
+            "disease": "COVID-19",
+            "finding": "sneezing"
+          },
+          {
+            "disease": "COVID-19",
+            "finding": "absent:fever"
+          },
+          {
+            "disease": "Acute gastroenteritis",
+            "finding": "diarrhea"
+          },
+          {
+            "disease": "Acute gastroenteritis",
+            "finding": "vomiting"
+          },
+          {
+            "disease": "Acute gastroenteritis",
+            "finding": "exposure:contaminated_food_water"
+          }
+        ]
+      },
+      {
+        "severity": "LOW",
+        "category": "no_rules",
+        "detail": "A disease profile has no discrimination rules, so it can only be matched by symptom overlap.",
+        "affected_count": 29,
+        "items": [
+          "Essential hypertension",
+          "Type 2 diabetes mellitus",
+          "Ischaemic heart disease",
+          "Heart failure",
+          "Asthma",
+          "Chronic kidney disease",
+          "Iron deficiency anaemia",
+          "Migraine",
+          "Chronic obstructive pulmonary disease",
+          "Allergic rhinitis",
+          "Stroke",
+          "Epilepsy",
+          "Parkinson's disease",
+          "Gastro-oesophageal reflux disease",
+          "Peptic ulcer disease",
+          "Gastritis",
+          "Irritable bowel syndrome",
+          "Viral hepatitis",
+          "Cirrhosis",
+          "Osteoarthritis",
+          "Osteoporosis",
+          "Acne vulgaris",
+          "Psoriasis",
+          "Depressive disorder",
+          "Generalised anxiety disorder"
+        ]
+      }
+    ],
+    "note": "Counts only. No composite score is produced because a missing source and a missing ICD code are not interchangeable."
+  },
+  "ml_coverage": {
+    "available": true,
+    "ml_classes": 66,
+    "labels_with_profile": 37,
+    "labels_without_profile": 29,
+    "coverage_ratio": 0.561,
+    "missing_labels": [
+      "Alzheimer's Disease",
+      "Appendicitis",
+      "Bronchitis",
+      "Cataract",
+      "Chickenpox",
+      "Cholera",
+      "Conjunctivitis",
+      "Crohn's Disease",
+      "Dermatitis",
+      "Eczema",
+      "Endometriosis",
+      "Fungal Infection",
+      "Gallstones",
+      "Glaucoma",
+      "Insomnia",
+      "Liver Disease",
+      "Measles",
+      "Mumps",
+      "Obesity",
+      "Otitis Media",
+      "Ovarian Cyst",
+      "PCOS",
+      "Pancreatitis",
+      "Rabies",
+      "Scabies",
+      "Sinusitis",
+      "Tonsillitis",
+      "Vertigo",
+      "Whooping Cough"
+    ],
+    "mapped": [
+      {
+        "label": "Acne",
+        "disease": "Acne vulgaris",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Allergic Rhinitis",
+        "disease": "Allergic rhinitis",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Anemia",
+        "disease": "Iron deficiency anaemia",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Anxiety Disorder",
+        "disease": "Generalised anxiety disorder",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Arthritis",
+        "disease": "Osteoarthritis",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Asthma",
+        "disease": "Asthma",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "COVID-19",
+        "disease": "COVID-19",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Chronic Kidney Disease",
+        "disease": "Chronic kidney disease",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Common Cold",
+        "disease": "Common cold",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Dengue",
+        "disease": "Dengue",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Depression",
+        "disease": "Depressive disorder",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Diabetes",
+        "disease": "Type 2 diabetes mellitus",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Epilepsy",
+        "disease": "Epilepsy",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Food Poisoning",
+        "disease": "Acute gastroenteritis",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "GERD",
+        "disease": "Gastro-oesophageal reflux disease",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Gastritis",
+        "disease": "Gastritis",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Heart Attack",
+        "disease": "Ischaemic heart disease",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Heart Failure",
+        "disease": "Heart failure",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Hepatitis",
+        "disease": "Viral hepatitis",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Hypertension",
+        "disease": "Essential hypertension",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Hyperthyroidism",
+        "disease": "Hyperthyroidism",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Hypothyroidism",
+        "disease": "Hypothyroidism",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Influenza",
+        "disease": "Influenza",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Irritable Bowel Syndrome",
+        "disease": "Irritable bowel syndrome",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Kidney Stones",
+        "disease": "Kidney stones",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Malaria",
+        "disease": "Malaria",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Migraine",
+        "disease": "Migraine",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Osteoporosis",
+        "disease": "Osteoporosis",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Parkinson's Disease",
+        "disease": "Parkinson's disease",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Peptic Ulcer",
+        "disease": "Peptic ulcer disease",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Pneumonia",
+        "disease": "Pneumonia",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Psoriasis",
+        "disease": "Psoriasis",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Stroke",
+        "disease": "Stroke",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Tuberculosis",
+        "disease": "Pulmonary tuberculosis",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Typhoid",
+        "disease": "Typhoid fever",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Urinary Infection",
+        "disease": "Urinary tract infection",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      },
+      {
+        "label": "Urinary Tract Infection",
+        "disease": "Urinary tract infection",
+        "disease_status": "ACTIVE",
+        "profile_status": "PENDING_REVIEW"
+      }
+    ],
+    "explicit_label_map_entries": 22,
+    "note": "A mapping means the label resolves to a curated profile. It does NOT mean the profile is clinically complete or that the model is accurate for that condition."
+  },
+  "policy": "Profiles are only as complete as their cited sources allow. Gaps are reported and never filled with generated content."
+}

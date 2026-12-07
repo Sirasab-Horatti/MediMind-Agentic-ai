@@ -1,0 +1,801 @@
+{
+  "base": "http://127.0.0.1:8000",
+  "total": 69,
+  "passed": 69,
+  "failed": 0,
+  "failures": [],
+  "slowest": [
+    {
+      "label": "admin.clinical_quality",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/quality-audit",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 1610.0,
+      "detail": ""
+    },
+    {
+      "label": "admin.clinical_registry",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/hospital-registry",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 948.1,
+      "detail": ""
+    },
+    {
+      "label": "admin.clinical_conflicts",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/conflicts",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 938.4,
+      "detail": ""
+    },
+    {
+      "label": "admin.clinical_sources",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/sources",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 934.2,
+      "detail": ""
+    },
+    {
+      "label": "doctor.medical_reports",
+      "method": "GET",
+      "path": "/doctor/medical-reports",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 870.6,
+      "detail": ""
+    },
+    {
+      "label": "patient -> /doctor/overview",
+      "method": "GET",
+      "path": "/doctor/overview",
+      "status": 403,
+      "expected": 403,
+      "ok": true,
+      "ms": 866.3,
+      "detail": "You do not have permission to access this resource."
+    },
+    {
+      "label": "admin.alert_stats",
+      "method": "GET",
+      "path": "/admin/alert-stats",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 860.5,
+      "detail": ""
+    },
+    {
+      "label": "admin -> rule approval (never clinical authority)",
+      "method": "POST",
+      "path": "/admin/clinical-knowledge/rules/38/review",
+      "status": 403,
+      "expected": 403,
+      "ok": true,
+      "ms": 840.3,
+      "detail": "Approving clinical evidence requires a verified clinical reviewer account. Administrator permissions do not grant clinic"
+    },
+    {
+      "label": "clinical_review.rules",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/rules",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 809.0,
+      "detail": ""
+    },
+    {
+      "label": "clinical_review.queue",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/review-queue",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 808.2,
+      "detail": ""
+    }
+  ],
+  "results": [
+    {
+      "label": "health",
+      "method": "GET",
+      "path": "/health",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 774.3,
+      "detail": ""
+    },
+    {
+      "label": "health/ready",
+      "method": "GET",
+      "path": "/health/ready",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 619.2,
+      "detail": ""
+    },
+    {
+      "label": "health/db",
+      "method": "GET",
+      "path": "/health/db",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 475.8,
+      "detail": ""
+    },
+    {
+      "label": "model/info",
+      "method": "GET",
+      "path": "/model/info",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 583.0,
+      "detail": ""
+    },
+    {
+      "label": "ai/health",
+      "method": "GET",
+      "path": "/ai/health",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 535.7,
+      "detail": ""
+    },
+    {
+      "label": "dashboard.profile",
+      "method": "GET",
+      "path": "/profile",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 791.5,
+      "detail": ""
+    },
+    {
+      "label": "dashboard.summary",
+      "method": "GET",
+      "path": "/profile/summary",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 717.7,
+      "detail": ""
+    },
+    {
+      "label": "dashboard.summary_sections",
+      "method": "GET",
+      "path": "/profile/summary/sections",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 544.7,
+      "detail": ""
+    },
+    {
+      "label": "dashboard.health_context",
+      "method": "GET",
+      "path": "/profile/health-context",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 510.4,
+      "detail": ""
+    },
+    {
+      "label": "dashboard.history",
+      "method": "GET",
+      "path": "/prediction/history?limit=8",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 478.1,
+      "detail": ""
+    },
+    {
+      "label": "reports.list",
+      "method": "GET",
+      "path": "/reports",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 590.5,
+      "detail": ""
+    },
+    {
+      "label": "medical_reports.list",
+      "method": "GET",
+      "path": "/medical-reports",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 547.7,
+      "detail": ""
+    },
+    {
+      "label": "medical_reports.specialties",
+      "method": "GET",
+      "path": "/medical-reports/specialties",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 623.5,
+      "detail": ""
+    },
+    {
+      "label": "medical_reports.evidence",
+      "method": "GET",
+      "path": "/medical-reports/evidence",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 495.1,
+      "detail": ""
+    },
+    {
+      "label": "alerts.list",
+      "method": "GET",
+      "path": "/alerts",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 461.0,
+      "detail": ""
+    },
+    {
+      "label": "monitoring.list",
+      "method": "GET",
+      "path": "/monitoring",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 606.9,
+      "detail": ""
+    },
+    {
+      "label": "monitoring.summary",
+      "method": "GET",
+      "path": "/monitoring/summary",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 562.2,
+      "detail": ""
+    },
+    {
+      "label": "timeline",
+      "method": "GET",
+      "path": "/timeline?limit=50",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 668.3,
+      "detail": ""
+    },
+    {
+      "label": "voice.settings",
+      "method": "GET",
+      "path": "/voice/settings",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 699.7,
+      "detail": ""
+    },
+    {
+      "label": "voice.languages",
+      "method": "GET",
+      "path": "/voice/languages",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 574.5,
+      "detail": ""
+    },
+    {
+      "label": "voice.capabilities",
+      "method": "GET",
+      "path": "/voice/capabilities",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 595.5,
+      "detail": ""
+    },
+    {
+      "label": "voice.messages",
+      "method": "GET",
+      "path": "/voice/messages?limit=10",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 552.1,
+      "detail": ""
+    },
+    {
+      "label": "knowledge.topics",
+      "method": "GET",
+      "path": "/knowledge/topics",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 583.3,
+      "detail": ""
+    },
+    {
+      "label": "clinical.history",
+      "method": "GET",
+      "path": "/clinical/patient/14/history",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 422.1,
+      "detail": ""
+    },
+    {
+      "label": "clinical.observations",
+      "method": "GET",
+      "path": "/clinical/patient/14/observations",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 648.0,
+      "detail": ""
+    },
+    {
+      "label": "clinical.measurements",
+      "method": "GET",
+      "path": "/clinical/patient/14/measurements",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 566.7,
+      "detail": ""
+    },
+    {
+      "label": "clinical.trends",
+      "method": "GET",
+      "path": "/clinical/patient/14/trends",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 754.5,
+      "detail": ""
+    },
+    {
+      "label": "clinical.specialties",
+      "method": "GET",
+      "path": "/clinical/patient/14/specialties",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 646.4,
+      "detail": ""
+    },
+    {
+      "label": "clinical.symptoms",
+      "method": "GET",
+      "path": "/clinical/patient/14/symptoms",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 596.5,
+      "detail": ""
+    },
+    {
+      "label": "clinical.timeline",
+      "method": "GET",
+      "path": "/clinical/patient/14/timeline",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 581.0,
+      "detail": ""
+    },
+    {
+      "label": "health_guidance.conditions",
+      "method": "GET",
+      "path": "/clinical/health-guidance/conditions",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 671.4,
+      "detail": ""
+    },
+    {
+      "label": "diseases.catalogue",
+      "method": "GET",
+      "path": "/clinical/diseases?limit=10",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 509.4,
+      "detail": ""
+    },
+    {
+      "label": "doctor.overview",
+      "method": "GET",
+      "path": "/doctor/overview",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 542.6,
+      "detail": ""
+    },
+    {
+      "label": "doctor.patients",
+      "method": "GET",
+      "path": "/doctor/patients",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 502.5,
+      "detail": ""
+    },
+    {
+      "label": "doctor.medical_reports",
+      "method": "GET",
+      "path": "/doctor/medical-reports",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 870.6,
+      "detail": ""
+    },
+    {
+      "label": "doctor.alerts",
+      "method": "GET",
+      "path": "/doctor/alerts",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 601.2,
+      "detail": ""
+    },
+    {
+      "label": "clinical_review.queue",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/review-queue",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 808.2,
+      "detail": ""
+    },
+    {
+      "label": "clinical_review.rules",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/rules",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 809.0,
+      "detail": ""
+    },
+    {
+      "label": "clinical_review.dashboard",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/review-dashboard",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 768.1,
+      "detail": ""
+    },
+    {
+      "label": "clinical_knowledge.diseases",
+      "method": "GET",
+      "path": "/clinical/diseases?limit=10",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 623.8,
+      "detail": ""
+    },
+    {
+      "label": "admin.overview",
+      "method": "GET",
+      "path": "/admin/overview",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 708.6,
+      "detail": ""
+    },
+    {
+      "label": "admin.users",
+      "method": "GET",
+      "path": "/admin/users",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 645.1,
+      "detail": ""
+    },
+    {
+      "label": "admin.doctors",
+      "method": "GET",
+      "path": "/admin/doctors",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 625.1,
+      "detail": ""
+    },
+    {
+      "label": "admin.assignments",
+      "method": "GET",
+      "path": "/admin/assignments",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 539.6,
+      "detail": ""
+    },
+    {
+      "label": "admin.audit_logs",
+      "method": "GET",
+      "path": "/admin/audit-logs?limit=20",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 542.0,
+      "detail": ""
+    },
+    {
+      "label": "admin.feedback",
+      "method": "GET",
+      "path": "/admin/feedback",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 634.2,
+      "detail": ""
+    },
+    {
+      "label": "admin.analytics",
+      "method": "GET",
+      "path": "/admin/analytics?days=30",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 622.2,
+      "detail": ""
+    },
+    {
+      "label": "admin.alert_stats",
+      "method": "GET",
+      "path": "/admin/alert-stats",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 860.5,
+      "detail": ""
+    },
+    {
+      "label": "admin.ai_health",
+      "method": "GET",
+      "path": "/admin/ai/health",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 494.1,
+      "detail": ""
+    },
+    {
+      "label": "admin.knowledge_sources",
+      "method": "GET",
+      "path": "/admin/knowledge/sources",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 551.6,
+      "detail": ""
+    },
+    {
+      "label": "admin.knowledge_stats",
+      "method": "GET",
+      "path": "/admin/knowledge/stats",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 393.0,
+      "detail": ""
+    },
+    {
+      "label": "admin.clinical_knowledge",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 716.8,
+      "detail": ""
+    },
+    {
+      "label": "admin.clinical_sources",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/sources",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 934.2,
+      "detail": ""
+    },
+    {
+      "label": "admin.clinical_conflicts",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/conflicts",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 938.4,
+      "detail": ""
+    },
+    {
+      "label": "admin.clinical_quality",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/quality-audit",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 1610.0,
+      "detail": ""
+    },
+    {
+      "label": "admin.clinical_registry",
+      "method": "GET",
+      "path": "/admin/clinical-knowledge/hospital-registry",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 948.1,
+      "detail": ""
+    },
+    {
+      "label": "admin.medicines",
+      "method": "GET",
+      "path": "/admin/medicines",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 750.8,
+      "detail": ""
+    },
+    {
+      "label": "admin.report_analytics",
+      "method": "GET",
+      "path": "/medical-reports/admin/analytics",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 734.6,
+      "detail": ""
+    },
+    {
+      "label": "admin.voice_analytics",
+      "method": "GET",
+      "path": "/voice/admin/voice-analytics?days=30",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 743.4,
+      "detail": ""
+    },
+    {
+      "label": "model.catalog",
+      "method": "GET",
+      "path": "/models/catalog",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 763.0,
+      "detail": ""
+    },
+    {
+      "label": "model.dataset",
+      "method": "GET",
+      "path": "/models/dataset-info",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 717.6,
+      "detail": ""
+    },
+    {
+      "label": "model.versions",
+      "method": "GET",
+      "path": "/models/versions",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 702.5,
+      "detail": ""
+    },
+    {
+      "label": "no token -> /reports",
+      "method": "GET",
+      "path": "/reports",
+      "status": 401,
+      "expected": 401,
+      "ok": true,
+      "ms": 697.5,
+      "detail": "Not authenticated. Please log in."
+    },
+    {
+      "label": "bad token -> /reports",
+      "method": "GET",
+      "path": "/reports",
+      "status": 401,
+      "expected": 401,
+      "ok": true,
+      "ms": 719.2,
+      "detail": "Invalid authentication token. Please log in again."
+    },
+    {
+      "label": "patient -> /admin/overview",
+      "method": "GET",
+      "path": "/admin/overview",
+      "status": 403,
+      "expected": 403,
+      "ok": true,
+      "ms": 729.9,
+      "detail": "You do not have permission to access this resource."
+    },
+    {
+      "label": "patient -> /doctor/overview",
+      "method": "GET",
+      "path": "/doctor/overview",
+      "status": 403,
+      "expected": 403,
+      "ok": true,
+      "ms": 866.3,
+      "detail": "You do not have permission to access this resource."
+    },
+    {
+      "label": "doctor -> /admin/overview",
+      "method": "GET",
+      "path": "/admin/overview",
+      "status": 403,
+      "expected": 403,
+      "ok": true,
+      "ms": 718.6,
+      "detail": "You do not have permission to access this resource."
+    },
+    {
+      "label": "doctor -> unassigned patient clinical",
+      "method": "GET",
+      "path": "/clinical/patient/1/measurements",
+      "status": 403,
+      "expected": 403,
+      "ok": true,
+      "ms": 758.0,
+      "detail": "You do not have access to this patient's data."
+    },
+    {
+      "label": "admin -> rule approval (never clinical authority)",
+      "method": "POST",
+      "path": "/admin/clinical-knowledge/rules/38/review",
+      "status": 403,
+      "expected": 403,
+      "ok": true,
+      "ms": 840.3,
+      "detail": "Approving clinical evidence requires a verified clinical reviewer account. Administrator permissions do not grant clinic"
+    }
+  ]
+}

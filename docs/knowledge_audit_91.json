@@ -1,0 +1,869 @@
+{
+  "totals": {
+    "diseases": 35,
+    "symptom_links": 223,
+    "sources": 51,
+    "sources_with_symptom_links": 29,
+    "risk_factors": 136,
+    "investigations": 91,
+    "clinical_findings": 33,
+    "evidence_links": 40,
+    "complications": 103,
+    "differentials": 38,
+    "active_red_flags": 28
+  },
+  "by_category": {
+    "Cardiovascular": 3,
+    "Dermatological": 2,
+    "Endocrine": 3,
+    "Gastrointestinal": 4,
+    "Haematological": 2,
+    "Hepatic": 2,
+    "Infectious": 4,
+    "Mental health": 2,
+    "Musculoskeletal": 2,
+    "Neurological": 4,
+    "Renal": 3,
+    "Respiratory": 4
+  },
+  "priority_categories": {
+    "cardiovascular": 0,
+    "respiratory": 0,
+    "neurological": 0,
+    "renal": 0,
+    "hepatic": 0,
+    "endocrine": 0,
+    "gastrointestinal": 0,
+    "haematological": 0,
+    "infectious": 0
+  },
+  "diseases": [
+    {
+      "id": 25,
+      "canonical_name": "Acne vulgaris",
+      "category": "Dermatological",
+      "specialty_code": "DERMATOLOGY",
+      "status": "ACTIVE",
+      "icd11_code": "ED80",
+      "symptom_links": 6,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 2,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 3,
+      "investigations": 1,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 2,
+      "differentials": 1,
+      "problems": [
+        "missing red-flag summary"
+      ]
+    },
+    {
+      "id": 12,
+      "canonical_name": "Allergic rhinitis",
+      "category": "Respiratory",
+      "specialty_code": "RESPIRATORY",
+      "status": "ACTIVE",
+      "icd11_code": "CA08",
+      "symptom_links": 7,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 3,
+      "investigations": 2,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 0,
+      "problems": [
+        "missing red-flag summary"
+      ]
+    },
+    {
+      "id": 5,
+      "canonical_name": "Asthma",
+      "category": "Respiratory",
+      "specialty_code": null,
+      "status": "ACTIVE",
+      "icd11_code": "CA23",
+      "symptom_links": 4,
+      "relationship_types": {
+        "COMMON": 4
+      },
+      "risk_factors": 4,
+      "investigations": 1,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 2,
+      "differentials": 0,
+      "problems": []
+    },
+    {
+      "id": 7,
+      "canonical_name": "Chronic kidney disease",
+      "category": "Renal",
+      "specialty_code": "RENAL",
+      "status": "ACTIVE",
+      "icd11_code": "GB61",
+      "symptom_links": 4,
+      "relationship_types": {
+        "POSSIBLE": 3,
+        "ASSOCIATED": 1
+      },
+      "risk_factors": 3,
+      "investigations": 2,
+      "clinical_findings": 5,
+      "evidence_links": 1,
+      "complications": 4,
+      "differentials": 0,
+      "problems": []
+    },
+    {
+      "id": 11,
+      "canonical_name": "Chronic obstructive pulmonary disease",
+      "category": "Respiratory",
+      "specialty_code": "RESPIRATORY",
+      "status": "ACTIVE",
+      "icd11_code": "CA22",
+      "symptom_links": 6,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 2,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 1,
+      "evidence_links": 2,
+      "complications": 3,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 22,
+      "canonical_name": "Cirrhosis",
+      "category": "Hepatic",
+      "specialty_code": "HEPATOLOGY",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 8,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 2
+      },
+      "risk_factors": 4,
+      "investigations": 4,
+      "clinical_findings": 4,
+      "evidence_links": 1,
+      "complications": 4,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 33,
+      "canonical_name": "Dengue",
+      "category": "Infectious",
+      "specialty_code": "INFECTIOUS",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 8,
+      "relationship_types": {
+        "COMMON": 5,
+        "ASSOCIATED": 3
+      },
+      "risk_factors": 3,
+      "investigations": 2,
+      "clinical_findings": 2,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 1,
+      "problems": []
+    },
+    {
+      "id": 27,
+      "canonical_name": "Depressive disorder",
+      "category": "Mental health",
+      "specialty_code": "MENTAL_HEALTH",
+      "status": "ACTIVE",
+      "icd11_code": "6A70",
+      "symptom_links": 8,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 4,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 0,
+      "evidence_links": 2,
+      "complications": 3,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 15,
+      "canonical_name": "Epilepsy",
+      "category": "Neurological",
+      "specialty_code": "NEUROLOGY",
+      "status": "ACTIVE",
+      "icd11_code": "8A60",
+      "symptom_links": 6,
+      "relationship_types": {
+        "COMMON": 2,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 3,
+      "investigations": 3,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 1,
+      "canonical_name": "Essential hypertension",
+      "category": "Cardiovascular",
+      "specialty_code": "CARDIAC",
+      "status": "ACTIVE",
+      "icd11_code": "BA00",
+      "symptom_links": 4,
+      "relationship_types": {
+        "POSSIBLE": 4
+      },
+      "risk_factors": 6,
+      "investigations": 3,
+      "clinical_findings": 1,
+      "evidence_links": 1,
+      "complications": 4,
+      "differentials": 1,
+      "problems": []
+    },
+    {
+      "id": 19,
+      "canonical_name": "Gastritis",
+      "category": "Gastrointestinal",
+      "specialty_code": "GASTROENTEROLOGY",
+      "status": "ACTIVE",
+      "icd11_code": "DA42",
+      "symptom_links": 7,
+      "relationship_types": {
+        "COMMON": 2,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 2
+      },
+      "risk_factors": 3,
+      "investigations": 2,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 2,
+      "problems": [
+        "missing red-flag summary"
+      ]
+    },
+    {
+      "id": 17,
+      "canonical_name": "Gastro-oesophageal reflux disease",
+      "category": "Gastrointestinal",
+      "specialty_code": "GASTROENTEROLOGY",
+      "status": "ACTIVE",
+      "icd11_code": "DA22",
+      "symptom_links": 7,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 1,
+        "POSSIBLE": 3
+      },
+      "risk_factors": 5,
+      "investigations": 2,
+      "clinical_findings": 0,
+      "evidence_links": 2,
+      "complications": 3,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 28,
+      "canonical_name": "Generalised anxiety disorder",
+      "category": "Mental health",
+      "specialty_code": "MENTAL_HEALTH",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 8,
+      "relationship_types": {
+        "COMMON": 2,
+        "ASSOCIATED": 4,
+        "POSSIBLE": 2
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 4,
+      "canonical_name": "Heart failure",
+      "category": "Cardiovascular",
+      "specialty_code": "CARDIAC",
+      "status": "ACTIVE",
+      "icd11_code": "BAD0",
+      "symptom_links": 4,
+      "relationship_types": {
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 1,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 0,
+      "problems": []
+    },
+    {
+      "id": 31,
+      "canonical_name": "Hyperthyroidism",
+      "category": "Endocrine",
+      "specialty_code": "THYROID",
+      "status": "ACTIVE",
+      "icd11_code": "5A02",
+      "symptom_links": 8,
+      "relationship_types": {
+        "COMMON": 4,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 2,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 32,
+      "canonical_name": "Hypothyroidism",
+      "category": "Endocrine",
+      "specialty_code": "THYROID",
+      "status": "ACTIVE",
+      "icd11_code": "5A00",
+      "symptom_links": 8,
+      "relationship_types": {
+        "COMMON": 4,
+        "ASSOCIATED": 2,
+        "POSSIBLE": 2
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 2,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 13,
+      "canonical_name": "Influenza",
+      "category": "Infectious",
+      "specialty_code": "RESPIRATORY",
+      "status": "ACTIVE",
+      "icd11_code": "1E30",
+      "symptom_links": 7,
+      "relationship_types": {
+        "COMMON": 6,
+        "ASSOCIATED": 1
+      },
+      "risk_factors": 4,
+      "investigations": 2,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 0,
+      "problems": []
+    },
+    {
+      "id": 8,
+      "canonical_name": "Iron deficiency anaemia",
+      "category": "Haematological",
+      "specialty_code": null,
+      "status": "ACTIVE",
+      "icd11_code": "3A00",
+      "symptom_links": 5,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 2
+      },
+      "risk_factors": 4,
+      "investigations": 2,
+      "clinical_findings": 1,
+      "evidence_links": 1,
+      "complications": 2,
+      "differentials": 0,
+      "problems": []
+    },
+    {
+      "id": 20,
+      "canonical_name": "Irritable bowel syndrome",
+      "category": "Gastrointestinal",
+      "specialty_code": "GASTROENTEROLOGY",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 6,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 3
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 2,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 3,
+      "canonical_name": "Ischaemic heart disease",
+      "category": "Cardiovascular",
+      "specialty_code": "CARDIAC",
+      "status": "ACTIVE",
+      "icd11_code": "BA41",
+      "symptom_links": 5,
+      "relationship_types": {
+        "RED_FLAG_ASSOCIATION": 1,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 5,
+      "investigations": 3,
+      "clinical_findings": 3,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 0,
+      "problems": []
+    },
+    {
+      "id": 29,
+      "canonical_name": "Kidney stones",
+      "category": "Renal",
+      "specialty_code": "RENAL",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 6,
+      "relationship_types": {
+        "COMMON": 2,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 1,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 1,
+      "problems": []
+    },
+    {
+      "id": 9,
+      "canonical_name": "Migraine",
+      "category": "Neurological",
+      "specialty_code": null,
+      "status": "ACTIVE",
+      "icd11_code": "8A80",
+      "symptom_links": 5,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 1,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 3,
+      "investigations": 1,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 2,
+      "differentials": 0,
+      "problems": []
+    },
+    {
+      "id": 23,
+      "canonical_name": "Osteoarthritis",
+      "category": "Musculoskeletal",
+      "specialty_code": "RHEUMATOLOGY",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 5,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 1,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 4,
+      "investigations": 2,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 2,
+      "differentials": 1,
+      "problems": [
+        "missing red-flag summary"
+      ]
+    },
+    {
+      "id": 24,
+      "canonical_name": "Osteoporosis",
+      "category": "Musculoskeletal",
+      "specialty_code": "RHEUMATOLOGY",
+      "status": "ACTIVE",
+      "icd11_code": "FB83",
+      "symptom_links": 5,
+      "relationship_types": {
+        "ASSOCIATED": 3,
+        "COMMON": 1,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 5,
+      "investigations": 3,
+      "clinical_findings": 1,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 1,
+      "problems": []
+    },
+    {
+      "id": 16,
+      "canonical_name": "Parkinson's disease",
+      "category": "Neurological",
+      "specialty_code": "NEUROLOGY",
+      "status": "ACTIVE",
+      "icd11_code": "8A00",
+      "symptom_links": 7,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 2,
+      "investigations": 3,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 1,
+      "problems": []
+    },
+    {
+      "id": 18,
+      "canonical_name": "Peptic ulcer disease",
+      "category": "Gastrointestinal",
+      "specialty_code": "GASTROENTEROLOGY",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 7,
+      "relationship_types": {
+        "COMMON": 2,
+        "ASSOCIATED": 2,
+        "POSSIBLE": 3
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 6,
+      "canonical_name": "Pneumonia",
+      "category": "Respiratory",
+      "specialty_code": null,
+      "status": "ACTIVE",
+      "icd11_code": "CA40",
+      "symptom_links": 5,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 1,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 3,
+      "investigations": 2,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 0,
+      "problems": []
+    },
+    {
+      "id": 26,
+      "canonical_name": "Psoriasis",
+      "category": "Dermatological",
+      "specialty_code": "DERMATOLOGY",
+      "status": "ACTIVE",
+      "icd11_code": "EA90",
+      "symptom_links": 7,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 2,
+        "POSSIBLE": 2
+      },
+      "risk_factors": 3,
+      "investigations": 3,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 1,
+      "problems": []
+    },
+    {
+      "id": 10,
+      "canonical_name": "Pulmonary tuberculosis",
+      "category": "Infectious",
+      "specialty_code": null,
+      "status": "ACTIVE",
+      "icd11_code": "1B10",
+      "symptom_links": 5,
+      "relationship_types": {
+        "COMMON": 4,
+        "ASSOCIATED": 1
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 0,
+      "problems": []
+    },
+    {
+      "id": 14,
+      "canonical_name": "Stroke",
+      "category": "Neurological",
+      "specialty_code": "NEUROLOGY",
+      "status": "ACTIVE",
+      "icd11_code": "8B20",
+      "symptom_links": 8,
+      "relationship_types": {
+        "RED_FLAG_ASSOCIATION": 3,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 2
+      },
+      "risk_factors": 5,
+      "investigations": 3,
+      "clinical_findings": 1,
+      "evidence_links": 2,
+      "complications": 3,
+      "differentials": 2,
+      "problems": []
+    },
+    {
+      "id": 2,
+      "canonical_name": "Type 2 diabetes mellitus",
+      "category": "Endocrine",
+      "specialty_code": "DIABETES",
+      "status": "ACTIVE",
+      "icd11_code": "5A11",
+      "symptom_links": 6,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 2,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 5,
+      "investigations": 3,
+      "clinical_findings": 3,
+      "evidence_links": 1,
+      "complications": 5,
+      "differentials": 1,
+      "problems": []
+    },
+    {
+      "id": 34,
+      "canonical_name": "Typhoid fever",
+      "category": "Infectious",
+      "specialty_code": "INFECTIOUS",
+      "status": "ACTIVE",
+      "icd11_code": "1A07",
+      "symptom_links": 8,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 4,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 3,
+      "investigations": 3,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 1,
+      "problems": []
+    },
+    {
+      "id": 30,
+      "canonical_name": "Urinary tract infection",
+      "category": "Renal",
+      "specialty_code": "RENAL",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 7,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 5,
+      "investigations": 3,
+      "clinical_findings": 1,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 1,
+      "problems": []
+    },
+    {
+      "id": 21,
+      "canonical_name": "Viral hepatitis",
+      "category": "Hepatic",
+      "specialty_code": "HEPATOLOGY",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 8,
+      "relationship_types": {
+        "COMMON": 2,
+        "ASSOCIATED": 4,
+        "POSSIBLE": 2
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 3,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 1,
+      "problems": []
+    },
+    {
+      "id": 35,
+      "canonical_name": "Vitamin B12 deficiency anaemia",
+      "category": "Haematological",
+      "specialty_code": "HEMATOLOGY",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 8,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 2,
+        "POSSIBLE": 3
+      },
+      "risk_factors": 4,
+      "investigations": 3,
+      "clinical_findings": 1,
+      "evidence_links": 2,
+      "complications": 2,
+      "differentials": 2,
+      "problems": []
+    }
+  ],
+  "weak_entries": [
+    {
+      "id": 25,
+      "canonical_name": "Acne vulgaris",
+      "category": "Dermatological",
+      "specialty_code": "DERMATOLOGY",
+      "status": "ACTIVE",
+      "icd11_code": "ED80",
+      "symptom_links": 6,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 2,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 3,
+      "investigations": 1,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 2,
+      "differentials": 1,
+      "problems": [
+        "missing red-flag summary"
+      ]
+    },
+    {
+      "id": 12,
+      "canonical_name": "Allergic rhinitis",
+      "category": "Respiratory",
+      "specialty_code": "RESPIRATORY",
+      "status": "ACTIVE",
+      "icd11_code": "CA08",
+      "symptom_links": 7,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 3,
+      "investigations": 2,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 0,
+      "problems": [
+        "missing red-flag summary"
+      ]
+    },
+    {
+      "id": 19,
+      "canonical_name": "Gastritis",
+      "category": "Gastrointestinal",
+      "specialty_code": "GASTROENTEROLOGY",
+      "status": "ACTIVE",
+      "icd11_code": "DA42",
+      "symptom_links": 7,
+      "relationship_types": {
+        "COMMON": 2,
+        "ASSOCIATED": 3,
+        "POSSIBLE": 2
+      },
+      "risk_factors": 3,
+      "investigations": 2,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 3,
+      "differentials": 2,
+      "problems": [
+        "missing red-flag summary"
+      ]
+    },
+    {
+      "id": 23,
+      "canonical_name": "Osteoarthritis",
+      "category": "Musculoskeletal",
+      "specialty_code": "RHEUMATOLOGY",
+      "status": "ACTIVE",
+      "icd11_code": null,
+      "symptom_links": 5,
+      "relationship_types": {
+        "COMMON": 3,
+        "ASSOCIATED": 1,
+        "POSSIBLE": 1
+      },
+      "risk_factors": 4,
+      "investigations": 2,
+      "clinical_findings": 0,
+      "evidence_links": 1,
+      "complications": 2,
+      "differentials": 1,
+      "problems": [
+        "missing red-flag summary"
+      ]
+    }
+  ],
+  "policy": "Only curated, sourced knowledge is stored. Empty fields are reported as gaps and are never filled with generated facts."
+}

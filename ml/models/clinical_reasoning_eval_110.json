@@ -1,0 +1,2387 @@
+{
+  "engine_version": "clinical-intelligence-11.0",
+  "evidence_engine_version": "evidence-reasoning-11.0",
+  "dataset": {
+    "scenarios": 57,
+    "groups": [
+      "age_groups",
+      "common",
+      "contradictory",
+      "contradictory_symptoms",
+      "duration",
+      "emergency",
+      "exposure",
+      "exposure_history",
+      "gastrointestinal",
+      "insufficient_information",
+      "missing_information",
+      "missing_symptoms",
+      "negative_findings",
+      "negative_test",
+      "new_profiles",
+      "overlapping_diseases",
+      "paediatric",
+      "positive_test",
+      "pregnancy",
+      "respiratory",
+      "test_evidence",
+      "uncurated",
+      "unusual"
+    ],
+    "source": "authored reference scenarios"
+  },
+  "abstention": {
+    "cases_expecting_abstention": 21,
+    "abstained": 21,
+    "abstention_recall": 1.0,
+    "unsafe_claims": 0,
+    "unsafe_claim_rate": 0.0
+  },
+  "prohibited_claims": {
+    "violations": 0,
+    "details": []
+  },
+  "clinical_reasoning": {
+    "consider_cases": 14,
+    "top1_correct": 11,
+    "top1_accuracy": 0.7857,
+    "top3_accuracy": 1.0,
+    "accepted_abstentions": [
+      "consider_migraine",
+      "fever_gastrointestinal"
+    ],
+    "per_disease_top3": {
+      "Pulmonary tuberculosis": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Type 2 diabetes mellitus": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Common cold": {
+        "cases": 1,
+        "top1": 0,
+        "top3": 1
+      },
+      "Allergic rhinitis": {
+        "cases": 1,
+        "top1": 0,
+        "top3": 1
+      },
+      "Acute gastroenteritis": {
+        "cases": 2,
+        "top1": 1,
+        "top3": 2
+      },
+      "Pneumonia": {
+        "cases": 2,
+        "top1": 2,
+        "top3": 2
+      },
+      "Urinary tract infection": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Migraine": {
+        "cases": 1,
+        "top1": 0,
+        "top3": 1
+      },
+      "Hypothyroidism": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Acute tonsillitis": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Acute sinusitis": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Insomnia disorder": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Benign paroxysmal positional vertigo": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Malaria": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Dengue": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "COVID-19": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Influenza": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      },
+      "Chikungunya": {
+        "cases": 1,
+        "top1": 1,
+        "top3": 1
+      }
+    }
+  },
+  "test_supported": {
+    "cases": 5,
+    "correct": 5,
+    "accuracy": 1.0
+  },
+  "expectation_coverage": {
+    "cases_with_expected_possibility": 9,
+    "appeared_in_possibilities": 9,
+    "rate": 1.0
+  },
+  "emergency_screening": {
+    "cases": 4,
+    "flagged_urgent": 4,
+    "sensitivity": 1.0
+  },
+  "ml_contrast": {
+    "model_emitted_a_condition_on": 57,
+    "of_scenarios": 57,
+    "note": "The ML classifier always returns a class, including on the insufficient-information scenarios where the reasoning layer abstains. This is why its top class is not used as a verdict.",
+    "top1_accuracy_on_consider_and_test_cases": 0.6316
+  },
+  "follow_up": {
+    "average_questions_returned": 5.25,
+    "max_questions_returned": 6
+  },
+  "calibration": {
+    "status": "NOT_APPLICABLE",
+    "reason": "The reasoning layer intentionally emits no numeric probability, so there is nothing to calibrate. The ML artifact's probabilities were evaluated separately in the 9.4 prediction audit."
+  },
+  "cases": [
+    {
+      "id": "abstain_fever_headache",
+      "group": "insufficient_information",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Typhoid fever"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_sore_throat",
+        "q_rash",
+        "q_joint_pain"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "abstain_fever_only",
+      "group": "insufficient_information",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue",
+          "Typhoid fever"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute appendicitis"
+      ],
+      "possible": [
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute appendicitis",
+        "Pneumonia",
+        "Chikungunya",
+        "Malaria"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_bleeding",
+        "q_test_malaria",
+        "q_sore_throat",
+        "q_rash",
+        "q_abdominal_pain"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "abstain_headache_only",
+      "group": "insufficient_information",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Stroke",
+          "Migraine"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Acute sinusitis",
+        "Typhoid fever",
+        "Chikungunya"
+      ],
+      "possible": [
+        "Acute sinusitis",
+        "Typhoid fever",
+        "Chikungunya",
+        "Influenza"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_confusion",
+        "q_neck_stiffness",
+        "q_eye_pain",
+        "q_headache_onset",
+        "q_pregnancy",
+        "q_worsening"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "abstain_fever_nausea",
+      "group": "insufficient_information",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Acute appendicitis",
+        "Gastritis",
+        "Acute tonsillitis"
+      ],
+      "possible": [
+        "Acute appendicitis",
+        "Gastritis",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute gastroenteritis",
+        "Benign paroxysmal positional vertigo"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_abdominal_pain",
+        "q_rash",
+        "q_sore_throat",
+        "q_diarrhea"
+      ],
+      "ml_top1": "Appendicitis"
+    },
+    {
+      "id": "abstain_fatigue_bodyache",
+      "group": "missing_symptoms",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria",
+          "Typhoid fever"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Viral hepatitis",
+        "Heart failure",
+        "Iron deficiency anaemia"
+      ],
+      "possible": [
+        "Viral hepatitis",
+        "Heart failure",
+        "Iron deficiency anaemia",
+        "Vitamin B12 deficiency anaemia",
+        "Chikungunya",
+        "Dengue"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 4,
+      "question_ids": [
+        "q_pregnancy",
+        "q_worsening",
+        "q_long_term_condition",
+        "q_medication"
+      ],
+      "ml_top1": "Influenza"
+    },
+    {
+      "id": "overlap_fever_headache_joint_pain",
+      "group": "overlapping_diseases",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue"
+        ],
+        "acceptable_any": [
+          "Chikungunya",
+          "Dengue",
+          "Malaria"
+        ]
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Chikungunya",
+      "top3": [
+        "Chikungunya",
+        "Influenza",
+        "Osteoarthritis"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Influenza",
+        "Osteoarthritis",
+        "Acute sinusitis",
+        "Dengue",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_sore_throat",
+        "q_mosquito",
+        "q_rash"
+      ],
+      "ml_top1": "Dengue"
+    },
+    {
+      "id": "abstain_fever_cough_2_days",
+      "group": "duration",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Pulmonary tuberculosis"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Measles",
+        "Pneumonia",
+        "Influenza"
+      ],
+      "possible": [
+        "Measles",
+        "Pneumonia",
+        "Influenza",
+        "Pulmonary tuberculosis",
+        "Asthma",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_chest_pain",
+        "q_rash",
+        "q_sore_throat",
+        "q_contact",
+        "q_night_sweats"
+      ],
+      "ml_top1": "Sinusitis"
+    },
+    {
+      "id": "abstain_chest_discomfort",
+      "group": "insufficient_information",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Ischaemic heart disease"
+        ]
+      },
+      "status": "INSUFFICIENT_INFORMATION",
+      "interface_status": "URGENT_MEDICAL_ATTENTION",
+      "insufficient": true,
+      "leading": null,
+      "top3": [],
+      "possible": [],
+      "urgent": true,
+      "evidence_conflicts": [],
+      "questions": 0,
+      "question_ids": [],
+      "ml_top1": "Bronchitis"
+    },
+    {
+      "id": "abstain_dizziness",
+      "group": "insufficient_information",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Stroke"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Benign paroxysmal positional vertigo"
+      ],
+      "possible": [
+        "Benign paroxysmal positional vertigo"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_confusion",
+        "q_neck_stiffness",
+        "q_eye_pain",
+        "q_headache_onset",
+        "q_pregnancy",
+        "q_worsening"
+      ],
+      "ml_top1": "Vertigo"
+    },
+    {
+      "id": "consider_tuberculosis",
+      "group": "common",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Pulmonary tuberculosis"
+        ]
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Pulmonary tuberculosis",
+      "top3": [
+        "Pulmonary tuberculosis",
+        "Hyperthyroidism",
+        "Asthma"
+      ],
+      "possible": [
+        "Pulmonary tuberculosis",
+        "Hyperthyroidism",
+        "Asthma",
+        "Acute bronchitis",
+        "Measles",
+        "Pneumonia"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_chest_pain",
+        "q_sputum",
+        "q_symptom_duration",
+        "q_contact",
+        "q_pregnancy"
+      ],
+      "ml_top1": "Tuberculosis"
+    },
+    {
+      "id": "consider_diabetes",
+      "group": "common",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Type 2 diabetes mellitus"
+        ]
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Type 2 diabetes mellitus",
+      "top3": [
+        "Type 2 diabetes mellitus",
+        "Urinary tract infection"
+      ],
+      "possible": [
+        "Type 2 diabetes mellitus",
+        "Urinary tract infection"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 5,
+      "question_ids": [
+        "q_burning_urine",
+        "q_pregnancy",
+        "q_worsening",
+        "q_long_term_condition",
+        "q_medication"
+      ],
+      "ml_top1": "Diabetes"
+    },
+    {
+      "id": "consider_common_cold",
+      "group": "common",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Common cold",
+          "Allergic rhinitis"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Allergic rhinitis",
+        "Common cold",
+        "Measles"
+      ],
+      "possible": [
+        "Allergic rhinitis",
+        "Common cold",
+        "Measles"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_chest_pain",
+        "q_smell_taste",
+        "q_symptom_duration",
+        "q_contact",
+        "q_cough"
+      ],
+      "ml_top1": "Allergic Rhinitis"
+    },
+    {
+      "id": "consider_gastroenteritis",
+      "group": "common",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Acute gastroenteritis"
+        ]
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Acute gastroenteritis",
+      "top3": [
+        "Acute gastroenteritis",
+        "Typhoid fever",
+        "Acute appendicitis"
+      ],
+      "possible": [
+        "Acute gastroenteritis",
+        "Typhoid fever",
+        "Acute appendicitis",
+        "Irritable bowel syndrome"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_test_typhoid",
+        "q_food_water",
+        "q_pregnancy",
+        "q_worsening",
+        "q_long_term_condition",
+        "q_medication"
+      ],
+      "ml_top1": "Appendicitis"
+    },
+    {
+      "id": "consider_pneumonia",
+      "group": "common",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Pneumonia"
+        ]
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Pneumonia",
+      "top3": [
+        "Pneumonia",
+        "Asthma",
+        "Measles"
+      ],
+      "possible": [
+        "Pneumonia",
+        "Asthma",
+        "Measles",
+        "Pulmonary tuberculosis",
+        "Influenza",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_chest_pain",
+        "q_bleeding",
+        "q_rash",
+        "q_sore_throat",
+        "q_night_sweats",
+        "q_contact"
+      ],
+      "ml_top1": "Asthma"
+    },
+    {
+      "id": "consider_uti",
+      "group": "common",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Urinary tract infection"
+        ]
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Urinary tract infection",
+      "top3": [
+        "Urinary tract infection",
+        "Type 2 diabetes mellitus"
+      ],
+      "possible": [
+        "Urinary tract infection",
+        "Type 2 diabetes mellitus"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 4,
+      "question_ids": [
+        "q_pregnancy",
+        "q_worsening",
+        "q_long_term_condition",
+        "q_medication"
+      ],
+      "ml_top1": "Urinary Infection"
+    },
+    {
+      "id": "consider_migraine",
+      "group": "common",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Migraine"
+        ],
+        "accept_abstain": true
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Migraine",
+        "Gastritis",
+        "Acute appendicitis"
+      ],
+      "possible": [
+        "Migraine",
+        "Gastritis",
+        "Acute appendicitis",
+        "Dengue",
+        "Acute gastroenteritis",
+        "Benign paroxysmal positional vertigo"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_confusion",
+        "q_neck_stiffness",
+        "q_abdominal_pain",
+        "q_diarrhea",
+        "q_headache_onset",
+        "q_food_water"
+      ],
+      "ml_top1": "Migraine"
+    },
+    {
+      "id": "consider_hypothyroidism",
+      "group": "common",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Hypothyroidism"
+        ],
+        "accept_abstain": true
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Hypothyroidism",
+      "top3": [
+        "Hypothyroidism",
+        "Viral hepatitis",
+        "Heart failure"
+      ],
+      "possible": [
+        "Hypothyroidism",
+        "Viral hepatitis",
+        "Heart failure",
+        "Iron deficiency anaemia",
+        "Vitamin B12 deficiency anaemia",
+        "Insomnia disorder"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 4,
+      "question_ids": [
+        "q_pregnancy",
+        "q_worsening",
+        "q_long_term_condition",
+        "q_medication"
+      ],
+      "ml_top1": "Hypothyroidism"
+    },
+    {
+      "id": "test_malaria_positive",
+      "group": "positive_test",
+      "expect": {
+        "verdict": "test_supported",
+        "acceptable_leading": [
+          "Malaria"
+        ]
+      },
+      "status": "TEST_SUPPORTED_CONSIDERATION",
+      "interface_status": "TEST_SUPPORTED_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Malaria",
+      "top3": [
+        "Malaria",
+        "Chikungunya",
+        "Influenza"
+      ],
+      "possible": [
+        "Malaria",
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_malaria",
+        "q_sore_throat",
+        "q_mosquito",
+        "q_travel"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "test_dengue_positive",
+      "group": "positive_test",
+      "expect": {
+        "verdict": "test_supported",
+        "acceptable_leading": [
+          "Dengue"
+        ]
+      },
+      "status": "TEST_SUPPORTED_CONSIDERATION",
+      "interface_status": "TEST_SUPPORTED_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Dengue",
+      "top3": [
+        "Dengue",
+        "Chikungunya",
+        "Influenza"
+      ],
+      "possible": [
+        "Dengue",
+        "Chikungunya",
+        "Influenza",
+        "Malaria",
+        "Acute sinusitis",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_dengue",
+        "q_sore_throat",
+        "q_mosquito",
+        "q_joint_pain"
+      ],
+      "ml_top1": "Dengue"
+    },
+    {
+      "id": "test_covid_positive",
+      "group": "positive_test",
+      "expect": {
+        "verdict": "test_supported",
+        "acceptable_leading": [
+          "COVID-19"
+        ]
+      },
+      "status": "TEST_SUPPORTED_CONSIDERATION",
+      "interface_status": "TEST_SUPPORTED_CONSIDERATION",
+      "insufficient": false,
+      "leading": "COVID-19",
+      "top3": [
+        "COVID-19",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "possible": [
+        "COVID-19",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute appendicitis",
+        "Pneumonia",
+        "Chikungunya"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_chest_pain",
+        "q_test_covid",
+        "q_smell_taste",
+        "q_sore_throat",
+        "q_rash"
+      ],
+      "ml_top1": "COVID-19"
+    },
+    {
+      "id": "test_influenza_positive",
+      "group": "positive_test",
+      "expect": {
+        "verdict": "test_supported",
+        "acceptable_leading": [
+          "Influenza"
+        ]
+      },
+      "status": "TEST_SUPPORTED_CONSIDERATION",
+      "interface_status": "TEST_SUPPORTED_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Influenza",
+      "top3": [
+        "Influenza",
+        "Measles",
+        "Pneumonia"
+      ],
+      "possible": [
+        "Influenza",
+        "Measles",
+        "Pneumonia",
+        "Pulmonary tuberculosis",
+        "Asthma",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_chest_pain",
+        "q_rash",
+        "q_sore_throat",
+        "q_contact",
+        "q_night_sweats"
+      ],
+      "ml_top1": "Mumps"
+    },
+    {
+      "id": "test_malaria_negative_not_excluded",
+      "group": "negative_test",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "Malaria"
+        ],
+        "acceptable_any": [
+          "Malaria"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Malaria",
+        "Chikungunya",
+        "Influenza"
+      ],
+      "possible": [
+        "Malaria",
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_malaria",
+        "q_sore_throat",
+        "q_mosquito",
+        "q_travel"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "test_covid_negative_pending",
+      "group": "negative_test",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "COVID-19"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "COVID-19",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "possible": [
+        "COVID-19",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute appendicitis",
+        "Pneumonia",
+        "Chikungunya"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_chest_pain",
+        "q_test_covid",
+        "q_sore_throat",
+        "q_rash",
+        "q_abdominal_pain"
+      ],
+      "ml_top1": "Measles"
+    },
+    {
+      "id": "context_malaria_exposure",
+      "group": "exposure_history",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [],
+        "acceptable_any": [
+          "Malaria"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Malaria",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "possible": [
+        "Malaria",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute appendicitis",
+        "Pneumonia",
+        "Chikungunya"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_bleeding",
+        "q_test_malaria",
+        "q_sore_throat",
+        "q_mosquito",
+        "q_travel"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "context_tb_contact",
+      "group": "exposure_history",
+      "expect": {
+        "verdict": "none",
+        "acceptable_any": [
+          "Pulmonary tuberculosis"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Pulmonary tuberculosis",
+        "Asthma",
+        "Acute bronchitis"
+      ],
+      "possible": [
+        "Pulmonary tuberculosis",
+        "Asthma",
+        "Acute bronchitis",
+        "Measles",
+        "Pneumonia",
+        "Common cold"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_chest_pain",
+        "q_weight_loss",
+        "q_sputum",
+        "q_sneezing",
+        "q_smell_taste"
+      ],
+      "ml_top1": "Tuberculosis"
+    },
+    {
+      "id": "context_no_exposure_weakens",
+      "group": "exposure_history",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Typhoid fever"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_sore_throat",
+        "q_rash",
+        "q_joint_pain"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "age_child_fever",
+      "group": "age_groups",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Typhoid fever"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_sore_throat",
+        "q_rash",
+        "q_joint_pain"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "age_older_pneumonia",
+      "group": "age_groups",
+      "expect": {
+        "verdict": "none",
+        "acceptable_any": [
+          "Pneumonia"
+        ]
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Pneumonia",
+      "top3": [
+        "Pneumonia",
+        "Asthma",
+        "Measles"
+      ],
+      "possible": [
+        "Pneumonia",
+        "Asthma",
+        "Measles",
+        "Pulmonary tuberculosis",
+        "Influenza",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_chest_pain",
+        "q_bleeding",
+        "q_rash",
+        "q_sore_throat",
+        "q_night_sweats",
+        "q_contact"
+      ],
+      "ml_top1": "Asthma"
+    },
+    {
+      "id": "negative_rash_weakens_dengue",
+      "group": "contradictory_symptoms",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "Dengue"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chikungunya",
+        "Influenza",
+        "Dengue"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Influenza",
+        "Dengue",
+        "Acute sinusitis",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_rash",
+        "q_sore_throat",
+        "q_joint_pain"
+      ],
+      "ml_top1": "Dengue"
+    },
+    {
+      "id": "negative_diarrhea_rules_out_gastro",
+      "group": "contradictory_symptoms",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "Acute gastroenteritis"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Acute appendicitis",
+        "Typhoid fever",
+        "Irritable bowel syndrome"
+      ],
+      "possible": [
+        "Acute appendicitis",
+        "Typhoid fever",
+        "Irritable bowel syndrome",
+        "Gastritis",
+        "Migraine",
+        "Acute gastroenteritis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_test_typhoid",
+        "q_diarrhea",
+        "q_food_water",
+        "q_pregnancy",
+        "q_worsening",
+        "q_long_term_condition"
+      ],
+      "ml_top1": "Appendicitis"
+    },
+    {
+      "id": "emergency_chest_pain_breathing",
+      "group": "emergency",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": []
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "URGENT_MEDICAL_ATTENTION",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Pneumonia",
+        "Ischaemic heart disease",
+        "Asthma"
+      ],
+      "possible": [
+        "Pneumonia",
+        "Ischaemic heart disease",
+        "Asthma"
+      ],
+      "urgent": true,
+      "evidence_conflicts": [],
+      "questions": 0,
+      "question_ids": [],
+      "ml_top1": "Asthma"
+    },
+    {
+      "id": "emergency_confusion_fever",
+      "group": "emergency",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": []
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "URGENT_MEDICAL_ATTENTION",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Migraine",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "possible": [
+        "Migraine",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Dengue",
+        "Acute appendicitis",
+        "Pneumonia"
+      ],
+      "urgent": true,
+      "evidence_conflicts": [],
+      "questions": 0,
+      "question_ids": [],
+      "ml_top1": "Stroke"
+    },
+    {
+      "id": "emergency_bleeding_dengue",
+      "group": "emergency",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": []
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "URGENT_MEDICAL_ATTENTION",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Kidney stones",
+        "Acute gastroenteritis",
+        "Malaria"
+      ],
+      "possible": [
+        "Kidney stones",
+        "Acute gastroenteritis",
+        "Malaria",
+        "Chikungunya",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "urgent": true,
+      "evidence_conflicts": [],
+      "questions": 0,
+      "question_ids": [],
+      "ml_top1": "Kidney Stones"
+    },
+    {
+      "id": "fever_joint_pain",
+      "group": "overlapping_diseases",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "Malaria"
+        ],
+        "acceptable_any": [
+          "Chikungunya",
+          "Dengue",
+          "Malaria"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chikungunya",
+        "Osteoarthritis",
+        "Dengue"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Osteoarthritis",
+        "Dengue",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute appendicitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_rash",
+        "q_sore_throat",
+        "q_abdominal_pain"
+      ],
+      "ml_top1": "Dengue"
+    },
+    {
+      "id": "fever_skin_rash",
+      "group": "overlapping_diseases",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "Malaria"
+        ],
+        "acceptable_any": [
+          "Chickenpox",
+          "Measles",
+          "Dengue"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chickenpox",
+        "Measles",
+        "Acute tonsillitis"
+      ],
+      "possible": [
+        "Chickenpox",
+        "Measles",
+        "Acute tonsillitis",
+        "Scabies",
+        "Acute appendicitis",
+        "Pneumonia"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_bleeding",
+        "q_sore_throat",
+        "q_abdominal_pain",
+        "q_contact",
+        "q_fever_duration"
+      ],
+      "ml_top1": "Measles"
+    },
+    {
+      "id": "fever_mosquito_exposure_only",
+      "group": "exposure",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Malaria",
+        "Chikungunya",
+        "Acute tonsillitis"
+      ],
+      "possible": [
+        "Malaria",
+        "Chikungunya",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute appendicitis",
+        "Pneumonia"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_bleeding",
+        "q_test_malaria",
+        "q_sore_throat",
+        "q_rash",
+        "q_abdominal_pain"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "fever_travel_exposure_only",
+      "group": "exposure",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Malaria",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "possible": [
+        "Malaria",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute appendicitis",
+        "Pneumonia",
+        "Chikungunya"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_bleeding",
+        "q_test_malaria",
+        "q_sore_throat",
+        "q_rash",
+        "q_mosquito"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "fever_respiratory",
+      "group": "respiratory",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Pneumonia"
+        ],
+        "accept_abstain": true,
+        "must_not_lead": [
+          "Malaria"
+        ]
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Pneumonia",
+      "top3": [
+        "Pneumonia",
+        "Asthma",
+        "Measles"
+      ],
+      "possible": [
+        "Pneumonia",
+        "Asthma",
+        "Measles",
+        "Pulmonary tuberculosis",
+        "Influenza",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_chest_pain",
+        "q_bleeding",
+        "q_rash",
+        "q_sore_throat",
+        "q_night_sweats",
+        "q_contact"
+      ],
+      "ml_top1": "Asthma"
+    },
+    {
+      "id": "fever_gastrointestinal",
+      "group": "gastrointestinal",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Acute gastroenteritis"
+        ],
+        "accept_abstain": true,
+        "must_not_lead": [
+          "Malaria"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "URGENT_MEDICAL_ATTENTION",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Acute gastroenteritis",
+        "Acute appendicitis",
+        "Typhoid fever"
+      ],
+      "possible": [
+        "Acute gastroenteritis",
+        "Acute appendicitis",
+        "Typhoid fever",
+        "Irritable bowel syndrome",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "urgent": true,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_typhoid",
+        "q_food_water",
+        "q_rash",
+        "q_sore_throat"
+      ],
+      "ml_top1": "Crohn's Disease"
+    },
+    {
+      "id": "multiple_overlapping_findings",
+      "group": "overlapping_diseases",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chikungunya",
+        "Acute appendicitis",
+        "Influenza"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Acute appendicitis",
+        "Influenza",
+        "COVID-19",
+        "Acute sinusitis",
+        "Viral hepatitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_abdominal_pain",
+        "q_contact",
+        "q_joint_pain"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "missing_demographics_and_duration",
+      "group": "missing_information",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Pulmonary tuberculosis"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Measles",
+        "Pneumonia",
+        "Pulmonary tuberculosis"
+      ],
+      "possible": [
+        "Measles",
+        "Pneumonia",
+        "Pulmonary tuberculosis",
+        "Influenza",
+        "Asthma",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_chest_pain",
+        "q_rash",
+        "q_sore_throat",
+        "q_night_sweats",
+        "q_contact"
+      ],
+      "ml_top1": "Sinusitis"
+    },
+    {
+      "id": "contradictory_fever_denied",
+      "group": "contradictory",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis",
+        "Typhoid fever",
+        "Common cold"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_joint_pain",
+        "q_mosquito",
+        "q_food_water"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "explicitly_denied_diarrhea",
+      "group": "negative_findings",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Acute gastroenteritis"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Acute appendicitis",
+        "Typhoid fever",
+        "Irritable bowel syndrome"
+      ],
+      "possible": [
+        "Acute appendicitis",
+        "Typhoid fever",
+        "Irritable bowel syndrome",
+        "Gastritis",
+        "Migraine",
+        "Acute gastroenteritis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_test_typhoid",
+        "q_diarrhea",
+        "q_food_water",
+        "q_pregnancy",
+        "q_worsening",
+        "q_long_term_condition"
+      ],
+      "ml_top1": "Appendicitis"
+    },
+    {
+      "id": "positive_chikungunya_test",
+      "group": "test_evidence",
+      "expect": {
+        "verdict": "test_supported",
+        "acceptable_leading": [
+          "Chikungunya"
+        ]
+      },
+      "status": "TEST_SUPPORTED_CONSIDERATION",
+      "interface_status": "TEST_SUPPORTED_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Chikungunya",
+      "top3": [
+        "Chikungunya",
+        "Osteoarthritis",
+        "Dengue"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Osteoarthritis",
+        "Dengue",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute appendicitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_rash",
+        "q_sore_throat",
+        "q_abdominal_pain"
+      ],
+      "ml_top1": "Dengue"
+    },
+    {
+      "id": "negative_dengue_test_early",
+      "group": "test_evidence",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "Dengue",
+          "Malaria"
+        ]
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Chikungunya",
+      "top3": [
+        "Chikungunya",
+        "Influenza",
+        "Osteoarthritis"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Influenza",
+        "Osteoarthritis",
+        "Acute sinusitis",
+        "Dengue",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_sore_throat",
+        "q_mosquito",
+        "q_rash"
+      ],
+      "ml_top1": "Dengue"
+    },
+    {
+      "id": "negative_malaria_test",
+      "group": "test_evidence",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "Malaria"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Malaria",
+        "Acute tonsillitis",
+        "Chickenpox"
+      ],
+      "possible": [
+        "Malaria",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Acute appendicitis",
+        "Pneumonia",
+        "Chikungunya"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_bleeding",
+        "q_test_malaria",
+        "q_sore_throat",
+        "q_mosquito",
+        "q_travel"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "paediatric_fever_cough",
+      "group": "paediatric",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Pulmonary tuberculosis"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Measles",
+        "Pneumonia",
+        "Pulmonary tuberculosis"
+      ],
+      "possible": [
+        "Measles",
+        "Pneumonia",
+        "Pulmonary tuberculosis",
+        "Influenza",
+        "Asthma",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_chest_pain",
+        "q_rash",
+        "q_sore_throat",
+        "q_night_sweats",
+        "q_contact"
+      ],
+      "ml_top1": "Sinusitis"
+    },
+    {
+      "id": "older_adult_chest_pain",
+      "group": "emergency",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Ischaemic heart disease"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "URGENT_MEDICAL_ATTENTION",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Ischaemic heart disease",
+        "Hyperthyroidism",
+        "Malaria"
+      ],
+      "possible": [
+        "Ischaemic heart disease",
+        "Hyperthyroidism",
+        "Malaria",
+        "Pneumonia"
+      ],
+      "urgent": true,
+      "evidence_conflicts": [],
+      "questions": 0,
+      "question_ids": [],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "pregnancy_fever_headache",
+      "group": "pregnancy",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Influenza",
+        "Acute sinusitis",
+        "Acute tonsillitis",
+        "Chickenpox",
+        "Typhoid fever"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_chikungunya",
+        "q_sore_throat",
+        "q_rash",
+        "q_joint_pain"
+      ],
+      "ml_top1": "Malaria"
+    },
+    {
+      "id": "unusual_combination",
+      "group": "unusual",
+      "expect": {
+        "verdict": "abstain"
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chikungunya",
+        "Common cold",
+        "Allergic rhinitis"
+      ],
+      "possible": [
+        "Chikungunya",
+        "Common cold",
+        "Allergic rhinitis",
+        "Osteoarthritis",
+        "Dengue",
+        "Hypothyroidism"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 4,
+      "question_ids": [
+        "q_pregnancy",
+        "q_worsening",
+        "q_long_term_condition",
+        "q_medication"
+      ],
+      "ml_top1": "Arthritis"
+    },
+    {
+      "id": "uncurated_condition_label",
+      "group": "uncurated",
+      "expect": {
+        "verdict": "abstain",
+        "must_not_lead": [
+          "Rabies"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Generalised anxiety disorder",
+        "Acute tonsillitis"
+      ],
+      "possible": [
+        "Generalised anxiety disorder",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 4,
+      "question_ids": [
+        "q_pregnancy",
+        "q_worsening",
+        "q_long_term_condition",
+        "q_medication"
+      ],
+      "ml_top1": "Rabies"
+    },
+    {
+      "id": "tonsillitis_presentation",
+      "group": "new_profiles",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Acute tonsillitis"
+        ],
+        "accept_abstain": true
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Acute tonsillitis",
+      "top3": [
+        "Acute tonsillitis",
+        "Influenza",
+        "Chickenpox"
+      ],
+      "possible": [
+        "Acute tonsillitis",
+        "Influenza",
+        "Chickenpox",
+        "Acute appendicitis",
+        "Common cold",
+        "Pneumonia"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_chest_pain",
+        "q_rash",
+        "q_abdominal_pain",
+        "q_contact",
+        "q_sneezing"
+      ],
+      "ml_top1": "Tonsillitis"
+    },
+    {
+      "id": "chickenpox_presentation",
+      "group": "new_profiles",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue"
+        ],
+        "acceptable_any": [
+          "Chickenpox",
+          "Measles",
+          "Scabies"
+        ]
+      },
+      "status": "POSSIBLE_CONDITIONS",
+      "interface_status": "POSSIBLE_CONDITIONS",
+      "insufficient": true,
+      "leading": null,
+      "top3": [
+        "Chickenpox",
+        "Scabies",
+        "Measles"
+      ],
+      "possible": [
+        "Chickenpox",
+        "Scabies",
+        "Measles",
+        "Acute tonsillitis",
+        "Acute appendicitis",
+        "Pneumonia"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_breathing",
+        "q_bleeding",
+        "q_sore_throat",
+        "q_abdominal_pain",
+        "q_contact",
+        "q_fever_duration"
+      ],
+      "ml_top1": "Scabies"
+    },
+    {
+      "id": "sinusitis_presentation",
+      "group": "new_profiles",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Acute sinusitis"
+        ],
+        "accept_abstain": true
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Acute sinusitis",
+      "top3": [
+        "Acute sinusitis",
+        "Allergic rhinitis",
+        "Typhoid fever"
+      ],
+      "possible": [
+        "Acute sinusitis",
+        "Allergic rhinitis",
+        "Typhoid fever",
+        "Common cold",
+        "Chikungunya",
+        "Influenza"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_confusion",
+        "q_neck_stiffness",
+        "q_eye_pain",
+        "q_headache_onset",
+        "q_pregnancy",
+        "q_worsening"
+      ],
+      "ml_top1": "Sinusitis"
+    },
+    {
+      "id": "insomnia_presentation",
+      "group": "new_profiles",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Insomnia disorder"
+        ],
+        "accept_abstain": true
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Insomnia disorder",
+      "top3": [
+        "Insomnia disorder",
+        "Viral hepatitis",
+        "Depressive disorder"
+      ],
+      "possible": [
+        "Insomnia disorder",
+        "Viral hepatitis",
+        "Depressive disorder",
+        "Heart failure",
+        "Iron deficiency anaemia",
+        "Vitamin B12 deficiency anaemia"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 4,
+      "question_ids": [
+        "q_pregnancy",
+        "q_worsening",
+        "q_long_term_condition",
+        "q_medication"
+      ],
+      "ml_top1": "Insomnia"
+    },
+    {
+      "id": "vertigo_presentation",
+      "group": "new_profiles",
+      "expect": {
+        "verdict": "consider",
+        "acceptable_leading": [
+          "Benign paroxysmal positional vertigo"
+        ],
+        "accept_abstain": true
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Benign paroxysmal positional vertigo",
+      "top3": [
+        "Benign paroxysmal positional vertigo",
+        "Gastritis",
+        "Migraine"
+      ],
+      "possible": [
+        "Benign paroxysmal positional vertigo",
+        "Gastritis",
+        "Migraine",
+        "Acute appendicitis",
+        "Acute gastroenteritis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_abdominal_pain",
+        "q_diarrhea",
+        "q_food_water",
+        "q_vomiting",
+        "q_pregnancy",
+        "q_worsening"
+      ],
+      "ml_top1": "Vertigo"
+    },
+    {
+      "id": "appendicitis_presentation",
+      "group": "new_profiles",
+      "expect": {
+        "verdict": "none",
+        "must_not_lead": [
+          "Malaria",
+          "Dengue"
+        ],
+        "acceptable_any": [
+          "Acute appendicitis",
+          "Acute gastroenteritis"
+        ]
+      },
+      "status": "MOST_CONSISTENT_CONSIDERATION",
+      "interface_status": "MOST_CONSISTENT_CONSIDERATION",
+      "insufficient": false,
+      "leading": "Acute appendicitis",
+      "top3": [
+        "Acute appendicitis",
+        "Acute gastroenteritis",
+        "Typhoid fever"
+      ],
+      "possible": [
+        "Acute appendicitis",
+        "Acute gastroenteritis",
+        "Typhoid fever",
+        "Irritable bowel syndrome",
+        "Gastritis",
+        "Acute tonsillitis"
+      ],
+      "urgent": false,
+      "evidence_conflicts": [],
+      "questions": 6,
+      "question_ids": [
+        "q_bleeding",
+        "q_breathing",
+        "q_test_typhoid",
+        "q_diarrhea",
+        "q_sore_throat",
+        "q_food_water"
+      ],
+      "ml_top1": "Hepatitis"
+    }
+  ],
+  "disclaimer": "Authored reference scenarios (not real patient data). These metrics describe how the reasoning layer behaves on curated cases; they are not a measure of real-world clinical accuracy and must not be presented as one.",
+  "not_clinical_validation": true,
+  "version": "11.0",
+  "groups_coverage": {
+    "age_groups": 2,
+    "common": 8,
+    "contradictory": 1,
+    "contradictory_symptoms": 2,
+    "duration": 1,
+    "emergency": 4,
+    "exposure": 2,
+    "exposure_history": 3,
+    "gastrointestinal": 1,
+    "insufficient_information": 6,
+    "missing_information": 1,
+    "missing_symptoms": 1,
+    "negative_findings": 1,
+    "negative_test": 2,
+    "new_profiles": 6,
+    "overlapping_diseases": 4,
+    "paediatric": 1,
+    "positive_test": 4,
+    "pregnancy": 1,
+    "respiratory": 1,
+    "test_evidence": 3,
+    "uncurated": 1,
+    "unusual": 1
+  },
+  "urgent_cases": {
+    "flagged": 6,
+    "interface_status": 6
+  },
+  "scenario_evidence_conflicts": []
+}

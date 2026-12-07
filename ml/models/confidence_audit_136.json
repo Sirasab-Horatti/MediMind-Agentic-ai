@@ -1,0 +1,14 @@
+{
+  "split": "group-aware (unique symptom set), 80/20",
+  "n_test": 4006,
+  "n_unique_groups_test": 3721,
+  "accuracy": 0.9865,
+  "macro_f1": 0.9864,
+  "brier_score": 0.0488,
+  "expected_calibration_error": 0.1152,
+  "mean_confidence": 0.8713,
+  "min_class_count_test": 42,
+  "max_class_count_test": 81,
+  "num_classes": 66,
+  "conclusion": "The stored model reports ~98% accuracy on a random row split, but its symptom sets are generated from disease signatures, so near-duplicate leakage inflates that figure. Under a group-aware split the model still scores well, but its softmax confidence is not calibrated for patient-facing use; MediMind therefore shows a qualitative evidence-strength label instead of a percentage."
+}

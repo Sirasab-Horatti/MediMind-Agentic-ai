@@ -1,0 +1,1932 @@
+{
+  "generated_by": "clinical_review_package_137",
+  "summary": {
+    "profiles": 50,
+    "approved_profiles": 0,
+    "approved_rules": 0,
+    "pending_rules": 244,
+    "profiles_missing_sources": 0,
+    "profiles_missing_labs": 37
+  },
+  "packages": [
+    {
+      "disease": "Malaria",
+      "icd11_code": "1F4Z",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 1,
+      "symptom_counts": {
+        "ASSOCIATED": 5,
+        "COMMON": 4,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:REQUIRES_INVESTIGATION": 1,
+        "PENDING_REVIEW:SUPPORTS": 6,
+        "PENDING_REVIEW:WEAKENS": 2
+      },
+      "approved_rules": 0,
+      "pending_rules": 9,
+      "sources": [
+        {
+          "name": "WHO guidelines for malaria (consolidated, MAGICapp edition)",
+          "authority_tier": 1
+        },
+        {
+          "name": "National Strategic Plan for Malaria Elimination in India 2023-2027 (NCVBDC malaria programme pages)",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Dengue",
+      "icd11_code": "1D2Z",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 2,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 5
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 7,
+        "PENDING_REVIEW:WEAKENS": 3,
+        "RETIRED:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 10,
+      "sources": [
+        {
+          "name": "WHO dengue guidelines for diagnosis, treatment, prevention and control",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Rising haematocrit with falling platelets during the critical phase",
+          "parameter_code": "platelets"
+        },
+        {
+          "finding": "Leucopenia is a common laboratory finding in dengue",
+          "parameter_code": "wbc"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Typhoid fever",
+      "icd11_code": "1A07",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 3,
+      "symptom_counts": {
+        "ASSOCIATED": 4,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 5,
+        "PENDING_REVIEW:WEAKENS": 2
+      },
+      "approved_rules": 0,
+      "pending_rules": 7,
+      "sources": [
+        {
+          "name": "CDC typhoid fever information",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Pneumonia",
+      "icd11_code": "CA40",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 4,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 6
+      },
+      "approved_rules": 0,
+      "pending_rules": 6,
+      "sources": [
+        {
+          "name": "WHO Cardiovascular diseases / Diabetes / Chronic respiratory diseases fact sheets",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Type 2 diabetes mellitus",
+      "icd11_code": "5A11",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 6,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "ADA Standards of Care in Diabetes",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "HbA1c >= 6.5% (48 mmol/mol)",
+          "parameter_code": "hba1c"
+        },
+        {
+          "finding": "Fasting plasma glucose >= 126 mg/dL (7.0 mmol/L)",
+          "parameter_code": "fasting_glucose"
+        },
+        {
+          "finding": "Random plasma glucose of 200 mg/dL or more with symptoms supports diabetes",
+          "parameter_code": "random_glucose"
+        },
+        {
+          "finding": "Raised fasting plasma glucose or HbA1c on repeated testing",
+          "parameter_code": "hba1c"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Ischaemic heart disease",
+      "icd11_code": "BA41",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 7,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "POSSIBLE": 1,
+        "RED_FLAG_ASSOCIATION": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "2023 ESC Guidelines for the management of acute coronary syndromes",
+          "authority_tier": 2
+        },
+        {
+          "name": "WHO Cardiovascular diseases / Diabetes / Chronic respiratory diseases fact sheets",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Dynamic or elevated high-sensitivity troponin pattern in acute settings",
+          "parameter_code": "troponin"
+        },
+        {
+          "finding": "Elevated LDL cholesterol is a major modifiable cardiovascular risk factor",
+          "parameter_code": "ldl_mg_dl"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": false,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_common_symptoms",
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Heart failure",
+      "icd11_code": "BAD0",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 8,
+      "symptom_counts": {
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "LVEF <= 40% defines heart failure with reduced ejection fraction",
+          "parameter_code": "ejection_fraction"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Urinary tract infection",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 9,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 7,
+        "PENDING_REVIEW:WEAKENS": 2
+      },
+      "approved_rules": 0,
+      "pending_rules": 9,
+      "sources": [
+        {
+          "name": "IDSA clinical practice guideline for uncomplicated cystitis and pyelonephritis",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Acute appendicitis",
+      "icd11_code": "DB10.0",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 10,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "COMMON": 4,
+        "POSSIBLE": 2
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:EXCLUDES": 1,
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "Appendicitis - NHS Health A to Z",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Influenza",
+      "icd11_code": "1E30",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 11,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "COMMON": 6
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "CDC influenza (flu) information for health professionals",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Gastro-oesophageal reflux disease",
+      "icd11_code": "DA22",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 12,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "COMMON": 3,
+        "POSSIBLE": 3
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:REQUIRES_INVESTIGATION": 1,
+        "PENDING_REVIEW:SUPPORTS": 2,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "American College of Gastroenterology clinical guidelines",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Migraine",
+      "icd11_code": "8A80",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 13,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "International Classification of Headache Disorders (ICHD-3) - Migraine criteria",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Acne vulgaris",
+      "icd11_code": "ED80",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:EXCLUDES": 1,
+        "PENDING_REVIEW:SUPPORTS": 3
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "Mayo Clinic patient education (diseases & conditions)",
+          "authority_tier": 4
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Acute bronchitis",
+      "icd11_code": "CA20",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 4,
+        "COMMON": 2
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 2,
+        "PENDING_REVIEW:WEAKENS": 2
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "Chest infections - adult (NICE Clinical Knowledge Summaries)",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Acute gastroenteritis",
+      "icd11_code": "1A40",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 4,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "Diarrhoeal disease fact sheet",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Acute sinusitis",
+      "icd11_code": "CA01",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 3,
+        "POSSIBLE": 2
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:EXCLUDES": 1,
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "Sinusitis (sinus infection) - NHS Health A to Z",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Acute tonsillitis",
+      "icd11_code": "CA03",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 3
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:EXCLUDES": 1,
+        "PENDING_REVIEW:SUPPORTS": 3
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "Tonsillitis - NHS Health A to Z",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Allergic rhinitis",
+      "icd11_code": "CA08",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "ARIA guidelines - Allergic Rhinitis and its Impact on Asthma",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Asthma",
+      "icd11_code": "CA23",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "COMMON": 4
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 3,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "Global Strategy for Asthma Management and Prevention (GINA)",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Benign paroxysmal positional vertigo",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "COMMON": 4
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 3,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "Vertigo - NHS Health A to Z",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "COVID-19",
+      "icd11_code": "RA01.0",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 4,
+        "COMMON": 5,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 5,
+        "PENDING_REVIEW:WEAKENS": 3
+      },
+      "approved_rules": 0,
+      "pending_rules": 8,
+      "sources": [
+        {
+          "name": "WHO technical guidance - clinical management of COVID-19",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Chickenpox",
+      "icd11_code": "1E90",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:EXCLUDES": 1,
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "Chickenpox (varicella) fact sheet",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Chikungunya",
+      "icd11_code": "1D40",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 4,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "National Guidelines for Clinical Management of Chikungunya Fever 2023",
+          "authority_tier": 1
+        },
+        {
+          "name": "Chikungunya fact sheet",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Chronic kidney disease",
+      "icd11_code": "GB61",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "POSSIBLE": 3
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Raised serum creatinine supports reduced kidney function",
+          "parameter_code": "creatinine"
+        },
+        {
+          "finding": "eGFR below 60 mL/min/1.73 m2 for 3 months or more defines CKD",
+          "parameter_code": "egfr"
+        },
+        {
+          "finding": "Raised urine albumin-to-creatinine ratio indicates kidney damage",
+          "parameter_code": "urine_acr"
+        },
+        {
+          "finding": "Reduced estimated glomerular filtration rate on repeated testing",
+          "parameter_code": "eGFR"
+        },
+        {
+          "finding": "Persistent albuminuria on repeated testing",
+          "parameter_code": "urine_acr"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": false,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_common_symptoms",
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Chronic obstructive pulmonary disease",
+      "icd11_code": "CA22",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "Global Strategy for Prevention, Diagnosis and Management of COPD (GOLD)",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Post-bronchodilator FEV1/FVC below 0.70 supports airflow obstruction",
+          "parameter_code": "fev1_fvc_ratio"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Cirrhosis",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 3,
+        "POSSIBLE": 2
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "AASLD practice guidance and guidelines",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Low platelets or raised bilirubin with impaired synthetic function",
+          "parameter_code": "platelets"
+        },
+        {
+          "finding": "Raised total bilirubin reflects impaired hepatic excretion",
+          "parameter_code": "total_bilirubin"
+        },
+        {
+          "finding": "Low serum albumin reflects impaired synthetic liver function",
+          "parameter_code": "albumin"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Common cold",
+      "icd11_code": "CA00",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 5
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 3,
+        "PENDING_REVIEW:WEAKENS": 3
+      },
+      "approved_rules": 0,
+      "pending_rules": 6,
+      "sources": [
+        {
+          "name": "NICE Clinical Knowledge Summaries - Common cold: Management",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Conjunctivitis",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "COMMON": 2,
+        "POSSIBLE": 2
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 2,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 3,
+      "sources": [
+        {
+          "name": "Conjunctivitis - NHS Health A to Z",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Depressive disorder",
+      "icd11_code": "6A70",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 4,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "DSM-5-TR classification (diagnostic criteria reference)",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Epilepsy",
+      "icd11_code": "8A60",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 2,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "ILAE classification and diagnostic guidance for epilepsies",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Essential hypertension",
+      "icd11_code": "BA00",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "POSSIBLE": 4
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:REQUIRES_INVESTIGATION": 1,
+        "PENDING_REVIEW:SUPPORTS": 3
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "WHO Cardiovascular diseases / Diabetes / Chronic respiratory diseases fact sheets",
+          "authority_tier": 1
+        },
+        {
+          "name": "2023 ESH/ISH Global Hypertension Practice Guidelines",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Clinic blood pressure >= 140/90 mmHg on repeated measurement",
+          "parameter_code": "systolic_bp"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": false,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_common_symptoms",
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Gastritis",
+      "icd11_code": "DA42",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 2,
+        "POSSIBLE": 2
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "American College of Gastroenterology clinical guidelines",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Generalised anxiety disorder",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 4,
+        "COMMON": 2,
+        "POSSIBLE": 2
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "DSM-5-TR classification (diagnostic criteria reference)",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Hyperthyroidism",
+      "icd11_code": "5A02",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 4,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "American Thyroid Association clinical practice guidelines",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Suppressed TSH with raised free T4 or T3",
+          "parameter_code": "tsh"
+        },
+        {
+          "finding": "Raised free T4 with suppressed TSH indicates thyrotoxicosis",
+          "parameter_code": "free_t4"
+        },
+        {
+          "finding": "Suppressed TSH with raised free T4 on testing",
+          "parameter_code": "tsh"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Hypothyroidism",
+      "icd11_code": "5A00",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 4,
+        "POSSIBLE": 2
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "American Thyroid Association clinical practice guidelines",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Raised TSH with low free T4 in overt hypothyroidism",
+          "parameter_code": "tsh"
+        },
+        {
+          "finding": "Low free T4 with raised TSH indicates overt hypothyroidism",
+          "parameter_code": "free_t4"
+        },
+        {
+          "finding": "Raised TSH with low free T4 on testing",
+          "parameter_code": "tsh"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Insomnia disorder",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "COMMON": 4
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:EXCLUDES": 1,
+        "PENDING_REVIEW:SUPPORTS": 2
+      },
+      "approved_rules": 0,
+      "pending_rules": 3,
+      "sources": [
+        {
+          "name": "Insomnia - NHS Health A to Z",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Iron deficiency anaemia",
+      "icd11_code": "3A00",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 3
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "WHO Anaemia fact sheet (nutrition)",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Haemoglobin below WHO cut-points for age/sex",
+          "parameter_code": "hemoglobin"
+        },
+        {
+          "finding": "Low serum ferritin consistent with depleted iron stores",
+          "parameter_code": "ferritin"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Irritable bowel syndrome",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 3
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "American College of Gastroenterology clinical guidelines",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Kidney stones",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 2,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:EXCLUDES": 1,
+        "PENDING_REVIEW:SUPPORTS": 3
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "NIDDK kidney stones health information",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Measles",
+      "icd11_code": "1F03",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 5
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:EXCLUDES": 1,
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "Measles fact sheet",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Osteoarthritis",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "2019 ACR/Arthritis Foundation guideline for the management of osteoarthritis",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Osteoporosis",
+      "icd11_code": "FB83",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 1,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "NIH Osteoporosis and Related Bone Diseases - health information",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Parkinson's disease",
+      "icd11_code": "8A00",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "COMMON": 3,
+        "POSSIBLE": 1
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "NICE NG71 - Parkinson's disease in adults",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Peptic ulcer disease",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 2,
+        "POSSIBLE": 3
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:EXCLUDES": 1,
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "American College of Gastroenterology clinical guidelines",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Psoriasis",
+      "icd11_code": "EA90",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 3,
+        "POSSIBLE": 2
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "AAD psoriasis clinical guidelines",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Pulmonary tuberculosis",
+      "icd11_code": "1B10",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "COMMON": 4
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 7,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 8,
+      "sources": [
+        {
+          "name": "WHO tuberculosis guidelines and module documents",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Scabies",
+      "icd11_code": "1G04",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 1,
+        "COMMON": 3
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:EXCLUDES": 1,
+        "PENDING_REVIEW:SUPPORTS": 3
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "Scabies - NHS Health A to Z",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Stroke",
+      "icd11_code": "8B20",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 3,
+        "POSSIBLE": 2,
+        "RED_FLAG_ASSOCIATION": 3
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:REQUIRES_INVESTIGATION": 1,
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "2019 AHA/ASA Guidelines for the Early Management of Acute Ischemic Stroke",
+          "authority_tier": 2
+        }
+      ],
+      "lab_findings": [],
+      "completeness": {
+        "has_common_symptoms": false,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": false
+      },
+      "missing": [
+        "has_common_symptoms",
+        "has_red_flag_links",
+        "has_lab_findings"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Viral hepatitis",
+      "icd11_code": "1E5Z",
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 4,
+        "COMMON": 2,
+        "POSSIBLE": 2
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4,
+        "PENDING_REVIEW:WEAKENS": 1
+      },
+      "approved_rules": 0,
+      "pending_rules": 5,
+      "sources": [
+        {
+          "name": "WHO hepatitis fact sheets and guidance",
+          "authority_tier": 1
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Raised ALT/AST with or without raised bilirubin",
+          "parameter_code": "alt"
+        },
+        {
+          "finding": "Raised AST alongside ALT supports hepatocellular injury",
+          "parameter_code": "ast"
+        },
+        {
+          "finding": "Raised total bilirubin may accompany acute hepatitis",
+          "parameter_code": "total_bilirubin"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    },
+    {
+      "disease": "Vitamin B12 deficiency anaemia",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "priority": 999,
+      "symptom_counts": {
+        "ASSOCIATED": 2,
+        "COMMON": 3,
+        "POSSIBLE": 3
+      },
+      "rule_counts": {
+        "PENDING_REVIEW:SUPPORTS": 4
+      },
+      "approved_rules": 0,
+      "pending_rules": 4,
+      "sources": [
+        {
+          "name": "WHO Anaemia fact sheet (nutrition)",
+          "authority_tier": 1
+        },
+        {
+          "name": "Mayo Clinic patient education (diseases & conditions)",
+          "authority_tier": 4
+        }
+      ],
+      "lab_findings": [
+        {
+          "finding": "Macrocytic anaemia with low serum B12",
+          "parameter_code": "hemoglobin"
+        },
+        {
+          "finding": "Low serum vitamin B12 on testing",
+          "parameter_code": "vitamin_b12"
+        }
+      ],
+      "completeness": {
+        "has_common_symptoms": true,
+        "has_red_flag_links": false,
+        "has_discriminating_rules": true,
+        "has_cited_sources": true,
+        "has_lab_findings": true
+      },
+      "missing": [
+        "has_red_flag_links"
+      ],
+      "review_action": "Clinician must verify the profile, symptom relationships, discriminating rules and sources before approving. No record was changed by this export."
+    }
+  ]
+}

@@ -1,0 +1,853 @@
+{
+  "generated_at": "2026-11-22T06:57:07.920560+00:00",
+  "suite_version": "evaluation-suite-9.1",
+  "dataset": {
+    "rows": 18674,
+    "classes": 66,
+    "train_rows": 14939,
+    "test_rows": 3735,
+    "split": "train_test_split(test_size=0.2, random_state=42, stratify=y)"
+  },
+  "identical_conditions": "All candidate pipelines are fitted on the same stratified train split and scored on the same held-out test split, using the same TF-IDF settings as the training script.",
+  "leakage": {
+    "exact_text_overlap_train_test": 25,
+    "test_rows_with_text_seen_in_train": 25,
+    "internal_duplicate_test_rows": 3,
+    "verdict": "WARNING: identical symptom strings appear in both splits; reported metrics may be optimistic."
+  },
+  "models": {
+    "baseline_logistic_regression": {
+      "model_name": "LogisticRegression",
+      "accuracy": 0.9802,
+      "precision_macro": 0.9814,
+      "recall_macro": 0.9808,
+      "f1_macro": 0.9805,
+      "precision_weighted": 0.9814,
+      "recall_weighted": 0.9802,
+      "f1_weighted": 0.9802,
+      "top3_accuracy": 1.0,
+      "ece_top1": 0.1119,
+      "brier_multiclass": 0.0571,
+      "calibration_note": "Probabilities are the model's own; ECE/Brier measure calibration on this held-out split only - they are NOT clinical probabilities.",
+      "per_class_worst": [
+        {
+          "label": "Urinary Infection",
+          "f1": 0.8696,
+          "support": 51
+        },
+        {
+          "label": "Urinary Tract Infection",
+          "f1": 0.8772,
+          "support": 64
+        },
+        {
+          "label": "Crohn's Disease",
+          "f1": 0.9123,
+          "support": 55
+        },
+        {
+          "label": "Hypertension",
+          "f1": 0.9231,
+          "support": 62
+        },
+        {
+          "label": "Liver Disease",
+          "f1": 0.9244,
+          "support": 61
+        },
+        {
+          "label": "Hepatitis",
+          "f1": 0.9298,
+          "support": 56
+        },
+        {
+          "label": "Peptic Ulcer",
+          "f1": 0.932,
+          "support": 53
+        },
+        {
+          "label": "Gastritis",
+          "f1": 0.9333,
+          "support": 60
+        },
+        {
+          "label": "Chronic Kidney Disease",
+          "f1": 0.9573,
+          "support": 58
+        },
+        {
+          "label": "Chickenpox",
+          "f1": 0.9623,
+          "support": 53
+        }
+      ],
+      "per_class_best": [
+        {
+          "label": "Psoriasis",
+          "f1": 1.0,
+          "support": 56
+        },
+        {
+          "label": "Scabies",
+          "f1": 1.0,
+          "support": 48
+        },
+        {
+          "label": "Stroke",
+          "f1": 1.0,
+          "support": 61
+        },
+        {
+          "label": "Tonsillitis",
+          "f1": 1.0,
+          "support": 65
+        },
+        {
+          "label": "Whooping Cough",
+          "f1": 1.0,
+          "support": 46
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Urinary Tract Infection",
+          "predicted": "Urinary Infection",
+          "count": 14
+        },
+        {
+          "true": "Liver Disease",
+          "predicted": "Hepatitis",
+          "count": 4
+        },
+        {
+          "true": "Peptic Ulcer",
+          "predicted": "Gastritis",
+          "count": 4
+        },
+        {
+          "true": "Anemia",
+          "predicted": "Hypertension",
+          "count": 3
+        },
+        {
+          "true": "Cholera",
+          "predicted": "Food Poisoning",
+          "count": 3
+        },
+        {
+          "true": "Heart Attack",
+          "predicted": "Hypertension",
+          "count": 3
+        },
+        {
+          "true": "Typhoid",
+          "predicted": "Crohn's Disease",
+          "count": 3
+        },
+        {
+          "true": "Allergic Rhinitis",
+          "predicted": "Common Cold",
+          "count": 2
+        },
+        {
+          "true": "Chronic Kidney Disease",
+          "predicted": "Liver Disease",
+          "count": 2
+        },
+        {
+          "true": "Crohn's Disease",
+          "predicted": "Chickenpox",
+          "count": 2
+        }
+      ],
+      "train_seconds": 0.16,
+      "model_key": "baseline_logistic_regression"
+    },
+    "balanced_logistic_regression": {
+      "model_name": "LogisticRegression",
+      "accuracy": 0.9815,
+      "precision_macro": 0.9826,
+      "recall_macro": 0.9821,
+      "f1_macro": 0.9818,
+      "precision_weighted": 0.9827,
+      "recall_weighted": 0.9815,
+      "f1_weighted": 0.9816,
+      "top3_accuracy": 1.0,
+      "ece_top1": 0.112,
+      "brier_multiclass": 0.0566,
+      "calibration_note": "Probabilities are the model's own; ECE/Brier measure calibration on this held-out split only - they are NOT clinical probabilities.",
+      "per_class_worst": [
+        {
+          "label": "Urinary Infection",
+          "f1": 0.8696,
+          "support": 51
+        },
+        {
+          "label": "Urinary Tract Infection",
+          "f1": 0.8772,
+          "support": 64
+        },
+        {
+          "label": "Crohn's Disease",
+          "f1": 0.9123,
+          "support": 55
+        },
+        {
+          "label": "Liver Disease",
+          "f1": 0.9244,
+          "support": 61
+        },
+        {
+          "label": "Hepatitis",
+          "f1": 0.9298,
+          "support": 56
+        },
+        {
+          "label": "Hypertension",
+          "f1": 0.9385,
+          "support": 62
+        },
+        {
+          "label": "Gastritis",
+          "f1": 0.9412,
+          "support": 60
+        },
+        {
+          "label": "Peptic Ulcer",
+          "f1": 0.9423,
+          "support": 53
+        },
+        {
+          "label": "Chronic Kidney Disease",
+          "f1": 0.9573,
+          "support": 58
+        },
+        {
+          "label": "Chickenpox",
+          "f1": 0.9623,
+          "support": 53
+        }
+      ],
+      "per_class_best": [
+        {
+          "label": "Psoriasis",
+          "f1": 1.0,
+          "support": 56
+        },
+        {
+          "label": "Scabies",
+          "f1": 1.0,
+          "support": 48
+        },
+        {
+          "label": "Stroke",
+          "f1": 1.0,
+          "support": 61
+        },
+        {
+          "label": "Tonsillitis",
+          "f1": 1.0,
+          "support": 65
+        },
+        {
+          "label": "Whooping Cough",
+          "f1": 1.0,
+          "support": 46
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Urinary Tract Infection",
+          "predicted": "Urinary Infection",
+          "count": 14
+        },
+        {
+          "true": "Liver Disease",
+          "predicted": "Hepatitis",
+          "count": 4
+        },
+        {
+          "true": "Anemia",
+          "predicted": "Hypertension",
+          "count": 3
+        },
+        {
+          "true": "Cholera",
+          "predicted": "Food Poisoning",
+          "count": 3
+        },
+        {
+          "true": "Peptic Ulcer",
+          "predicted": "Gastritis",
+          "count": 3
+        },
+        {
+          "true": "Typhoid",
+          "predicted": "Crohn's Disease",
+          "count": 3
+        },
+        {
+          "true": "Allergic Rhinitis",
+          "predicted": "Common Cold",
+          "count": 2
+        },
+        {
+          "true": "Chronic Kidney Disease",
+          "predicted": "Liver Disease",
+          "count": 2
+        },
+        {
+          "true": "Crohn's Disease",
+          "predicted": "Chickenpox",
+          "count": 2
+        },
+        {
+          "true": "Eczema",
+          "predicted": "Dermatitis",
+          "count": 2
+        }
+      ],
+      "train_seconds": 0.15,
+      "model_key": "balanced_logistic_regression"
+    },
+    "calibrated_linear_svc": {
+      "model_name": "CalibratedClassifierCV",
+      "accuracy": 0.9799,
+      "precision_macro": 0.9807,
+      "recall_macro": 0.9803,
+      "f1_macro": 0.9802,
+      "precision_weighted": 0.9807,
+      "recall_weighted": 0.9799,
+      "f1_weighted": 0.9799,
+      "top3_accuracy": 1.0,
+      "ece_top1": 0.0331,
+      "brier_multiclass": 0.0312,
+      "calibration_note": "Probabilities are the model's own; ECE/Brier measure calibration on this held-out split only - they are NOT clinical probabilities.",
+      "per_class_worst": [
+        {
+          "label": "Urinary Infection",
+          "f1": 0.8496,
+          "support": 51
+        },
+        {
+          "label": "Urinary Tract Infection",
+          "f1": 0.8621,
+          "support": 64
+        },
+        {
+          "label": "Crohn's Disease",
+          "f1": 0.8909,
+          "support": 55
+        },
+        {
+          "label": "Peptic Ulcer",
+          "f1": 0.9126,
+          "support": 53
+        },
+        {
+          "label": "Gastritis",
+          "f1": 0.918,
+          "support": 60
+        },
+        {
+          "label": "Hypertension",
+          "f1": 0.9302,
+          "support": 62
+        },
+        {
+          "label": "Liver Disease",
+          "f1": 0.9333,
+          "support": 61
+        },
+        {
+          "label": "Hepatitis",
+          "f1": 0.9474,
+          "support": 56
+        },
+        {
+          "label": "Chickenpox",
+          "f1": 0.9524,
+          "support": 53
+        },
+        {
+          "label": "Typhoid",
+          "f1": 0.9541,
+          "support": 56
+        }
+      ],
+      "per_class_best": [
+        {
+          "label": "Rabies",
+          "f1": 1.0,
+          "support": 61
+        },
+        {
+          "label": "Scabies",
+          "f1": 1.0,
+          "support": 48
+        },
+        {
+          "label": "Stroke",
+          "f1": 1.0,
+          "support": 61
+        },
+        {
+          "label": "Vertigo",
+          "f1": 1.0,
+          "support": 58
+        },
+        {
+          "label": "Whooping Cough",
+          "f1": 1.0,
+          "support": 46
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Urinary Tract Infection",
+          "predicted": "Urinary Infection",
+          "count": 14
+        },
+        {
+          "true": "Peptic Ulcer",
+          "predicted": "Gastritis",
+          "count": 5
+        },
+        {
+          "true": "Anemia",
+          "predicted": "Hypertension",
+          "count": 3
+        },
+        {
+          "true": "Gastritis",
+          "predicted": "Peptic Ulcer",
+          "count": 3
+        },
+        {
+          "true": "Liver Disease",
+          "predicted": "Hepatitis",
+          "count": 3
+        },
+        {
+          "true": "Typhoid",
+          "predicted": "Crohn's Disease",
+          "count": 3
+        },
+        {
+          "true": "Cholera",
+          "predicted": "Food Poisoning",
+          "count": 2
+        },
+        {
+          "true": "Chronic Kidney Disease",
+          "predicted": "Liver Disease",
+          "count": 2
+        },
+        {
+          "true": "Crohn's Disease",
+          "predicted": "Chickenpox",
+          "count": 2
+        },
+        {
+          "true": "Liver Disease",
+          "predicted": "Chronic Kidney Disease",
+          "count": 2
+        }
+      ],
+      "train_seconds": 0.2,
+      "model_key": "calibrated_linear_svc"
+    },
+    "complement_naive_bayes": {
+      "model_name": "ComplementNB",
+      "accuracy": 0.9558,
+      "precision_macro": 0.9567,
+      "recall_macro": 0.9561,
+      "f1_macro": 0.9556,
+      "precision_weighted": 0.9563,
+      "recall_weighted": 0.9558,
+      "f1_weighted": 0.9552,
+      "top3_accuracy": 0.9987,
+      "ece_top1": 0.5224,
+      "brier_multiclass": 0.432,
+      "calibration_note": "Probabilities are the model's own; ECE/Brier measure calibration on this held-out split only - they are NOT clinical probabilities.",
+      "per_class_worst": [
+        {
+          "label": "Urinary Infection",
+          "f1": 0.7423,
+          "support": 51
+        },
+        {
+          "label": "Urinary Tract Infection",
+          "f1": 0.8281,
+          "support": 64
+        },
+        {
+          "label": "Crohn's Disease",
+          "f1": 0.8491,
+          "support": 55
+        },
+        {
+          "label": "Gastritis",
+          "f1": 0.8649,
+          "support": 60
+        },
+        {
+          "label": "Hepatitis",
+          "f1": 0.8679,
+          "support": 56
+        },
+        {
+          "label": "Malaria",
+          "f1": 0.8807,
+          "support": 60
+        },
+        {
+          "label": "Peptic Ulcer",
+          "f1": 0.8909,
+          "support": 53
+        },
+        {
+          "label": "Typhoid",
+          "f1": 0.8932,
+          "support": 56
+        },
+        {
+          "label": "Hypertension",
+          "f1": 0.8976,
+          "support": 62
+        },
+        {
+          "label": "Chronic Kidney Disease",
+          "f1": 0.9217,
+          "support": 58
+        }
+      ],
+      "per_class_best": [
+        {
+          "label": "Anxiety Disorder",
+          "f1": 0.9922,
+          "support": 64
+        },
+        {
+          "label": "Alzheimer's Disease",
+          "f1": 1.0,
+          "support": 51
+        },
+        {
+          "label": "Conjunctivitis",
+          "f1": 1.0,
+          "support": 62
+        },
+        {
+          "label": "Fungal Infection",
+          "f1": 1.0,
+          "support": 48
+        },
+        {
+          "label": "Hyperthyroidism",
+          "f1": 1.0,
+          "support": 59
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Urinary Infection",
+          "predicted": "Urinary Tract Infection",
+          "count": 11
+        },
+        {
+          "true": "Urinary Tract Infection",
+          "predicted": "Urinary Infection",
+          "count": 10
+        },
+        {
+          "true": "Gastritis",
+          "predicted": "Peptic Ulcer",
+          "count": 8
+        },
+        {
+          "true": "Cholera",
+          "predicted": "Food Poisoning",
+          "count": 3
+        },
+        {
+          "true": "Gastritis",
+          "predicted": "Gallstones",
+          "count": 3
+        },
+        {
+          "true": "Liver Disease",
+          "predicted": "Hepatitis",
+          "count": 3
+        },
+        {
+          "true": "Pneumonia",
+          "predicted": "Asthma",
+          "count": 3
+        },
+        {
+          "true": "Anemia",
+          "predicted": "Hypertension",
+          "count": 2
+        },
+        {
+          "true": "COVID-19",
+          "predicted": "Tonsillitis",
+          "count": 2
+        },
+        {
+          "true": "Heart Attack",
+          "predicted": "Hypertension",
+          "count": 2
+        }
+      ],
+      "train_seconds": 0.14,
+      "model_key": "complement_naive_bayes"
+    },
+    "sgd_log_loss": {
+      "model_name": "SGDClassifier",
+      "accuracy": 0.9797,
+      "precision_macro": 0.9811,
+      "recall_macro": 0.9803,
+      "f1_macro": 0.9801,
+      "precision_weighted": 0.9811,
+      "recall_weighted": 0.9797,
+      "f1_weighted": 0.9797,
+      "top3_accuracy": 1.0,
+      "ece_top1": 0.3294,
+      "brier_multiclass": 0.1497,
+      "calibration_note": "Probabilities are the model's own; ECE/Brier measure calibration on this held-out split only - they are NOT clinical probabilities.",
+      "per_class_worst": [
+        {
+          "label": "Urinary Infection",
+          "f1": 0.8696,
+          "support": 51
+        },
+        {
+          "label": "Urinary Tract Infection",
+          "f1": 0.8772,
+          "support": 64
+        },
+        {
+          "label": "Hypertension",
+          "f1": 0.916,
+          "support": 62
+        },
+        {
+          "label": "Gastritis",
+          "f1": 0.918,
+          "support": 60
+        },
+        {
+          "label": "Peptic Ulcer",
+          "f1": 0.9216,
+          "support": 53
+        },
+        {
+          "label": "Liver Disease",
+          "f1": 0.9231,
+          "support": 61
+        },
+        {
+          "label": "Crohn's Disease",
+          "f1": 0.931,
+          "support": 55
+        },
+        {
+          "label": "Hepatitis",
+          "f1": 0.931,
+          "support": 56
+        },
+        {
+          "label": "Chronic Kidney Disease",
+          "f1": 0.9483,
+          "support": 58
+        },
+        {
+          "label": "Typhoid",
+          "f1": 0.963,
+          "support": 56
+        }
+      ],
+      "per_class_best": [
+        {
+          "label": "Parkinson's Disease",
+          "f1": 1.0,
+          "support": 55
+        },
+        {
+          "label": "Psoriasis",
+          "f1": 1.0,
+          "support": 56
+        },
+        {
+          "label": "Scabies",
+          "f1": 1.0,
+          "support": 48
+        },
+        {
+          "label": "Tonsillitis",
+          "f1": 1.0,
+          "support": 65
+        },
+        {
+          "label": "Whooping Cough",
+          "f1": 1.0,
+          "support": 46
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Urinary Tract Infection",
+          "predicted": "Urinary Infection",
+          "count": 14
+        },
+        {
+          "true": "Liver Disease",
+          "predicted": "Hepatitis",
+          "count": 5
+        },
+        {
+          "true": "Peptic Ulcer",
+          "predicted": "Gastritis",
+          "count": 5
+        },
+        {
+          "true": "Anemia",
+          "predicted": "Hypertension",
+          "count": 3
+        },
+        {
+          "true": "Cholera",
+          "predicted": "Food Poisoning",
+          "count": 3
+        },
+        {
+          "true": "Heart Attack",
+          "predicted": "Hypertension",
+          "count": 3
+        },
+        {
+          "true": "Typhoid",
+          "predicted": "Crohn's Disease",
+          "count": 3
+        },
+        {
+          "true": "Allergic Rhinitis",
+          "predicted": "Common Cold",
+          "count": 2
+        },
+        {
+          "true": "Chronic Kidney Disease",
+          "predicted": "Liver Disease",
+          "count": 2
+        },
+        {
+          "true": "Eczema",
+          "predicted": "Dermatitis",
+          "count": 2
+        }
+      ],
+      "train_seconds": 0.13,
+      "model_key": "sgd_log_loss"
+    }
+  },
+  "ranking_by_f1_macro": [
+    {
+      "model_key": "balanced_logistic_regression",
+      "f1_macro": 0.9818,
+      "accuracy": 0.9815,
+      "top3_accuracy": 1.0
+    },
+    {
+      "model_key": "baseline_logistic_regression",
+      "f1_macro": 0.9805,
+      "accuracy": 0.9802,
+      "top3_accuracy": 1.0
+    },
+    {
+      "model_key": "calibrated_linear_svc",
+      "f1_macro": 0.9802,
+      "accuracy": 0.9799,
+      "top3_accuracy": 1.0
+    },
+    {
+      "model_key": "sgd_log_loss",
+      "f1_macro": 0.9801,
+      "accuracy": 0.9797,
+      "top3_accuracy": 1.0
+    },
+    {
+      "model_key": "complement_naive_bayes",
+      "f1_macro": 0.9556,
+      "accuracy": 0.9558,
+      "top3_accuracy": 0.9987
+    }
+  ],
+  "deployed_artifact": {
+    "model_name": "logistic_regression",
+    "trained_at": "2026-09-24T15:15:06.395882+00:00",
+    "artifact_metrics": {
+      "accuracy": 0.9801874163319947,
+      "precision": 0.9814132650322944,
+      "recall": 0.9807627678950189,
+      "f1": 0.980541202509635
+    },
+    "test_accuracy": 0.9802,
+    "test_f1_macro": 0.9805,
+    "note": "The artifact was trained on the 80% split used here, so it had the same training data as the candidates; it is NOT refitted and is reported for reference only."
+  },
+  "best_candidate": "balanced_logistic_regression",
+  "promotion": {
+    "promoted": false,
+    "decision": "none",
+    "reason": "No model is promoted automatically. Any replacement requires review of this report plus prospective validation; metrics here come from a single held-out split."
+  },
+  "knowledge_label_coverage": {
+    "dataset_labels": 66,
+    "resolved_to_curated_disease": 33,
+    "unresolved": 33,
+    "unresolved_labels": [
+      "Alzheimer's Disease",
+      "Appendicitis",
+      "Bronchitis",
+      "COVID-19",
+      "Cataract",
+      "Chickenpox",
+      "Cholera",
+      "Common Cold",
+      "Conjunctivitis",
+      "Crohn's Disease",
+      "Dermatitis",
+      "Eczema",
+      "Endometriosis",
+      "Food Poisoning",
+      "Fungal Infection",
+      "Gallstones",
+      "Glaucoma",
+      "Insomnia",
+      "Liver Disease",
+      "Malaria",
+      "Measles",
+      "Mumps",
+      "Obesity",
+      "Otitis Media",
+      "Ovarian Cyst",
+      "PCOS",
+      "Pancreatitis",
+      "Rabies",
+      "Scabies",
+      "Sinusitis",
+      "Tonsillitis",
+      "Vertigo",
+      "Whooping Cough"
+    ],
+    "note": "Only explicit mappings/aliases count as resolved; labels are never forced onto a disease to inflate coverage."
+  },
+  "limitations": [
+    "One synthetic, likely augmented dataset; results do not establish clinical validity.",
+    "A single random split - no cross-validation or external validation here.",
+    "Dataset labels include near-duplicates that the curated knowledge base may model once.",
+    "Calibration metrics are measured on this split only."
+  ]
+}

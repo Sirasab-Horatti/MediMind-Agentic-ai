@@ -1,0 +1,353 @@
+{
+  "generated_at": "2026-11-27T15:39:46.789069+00:00",
+  "audit_version": "clinical-knowledge-audit-9.4",
+  "requested_by": null,
+  "sources": {
+    "total": 51,
+    "active": 49,
+    "authority_tiers": {
+      "1": 17,
+      "2": 31,
+      "3": 1,
+      "4": 2
+    },
+    "missing_official_url": [],
+    "invalid_official_url": [],
+    "missing_publication_date": [
+      "who_gho",
+      "icmr_guidelines",
+      "mayo_clinic_education",
+      "hopkins_medicine_education",
+      "acg_clinical_guidelines",
+      "who_hepatitis",
+      "aasld_practice_guidance",
+      "nih_osteoporosis",
+      "aad_psoriasis_guideline",
+      "who_mental_health",
+      "niddk_kidney_stones",
+      "ata_thyroid_guidelines",
+      "cdc_typhoid",
+      "nhs_paracetamol_children",
+      "nice_bnf_paracetamol"
+    ],
+    "stale_publication": [
+      {
+        "source_key": "acc_aha_2017_hypertension",
+        "publication_date": "2017-11-01",
+        "age_years": 9.1
+      },
+      {
+        "source_key": "ihs_ichd3_migraine",
+        "publication_date": "2018-01-01",
+        "age_years": 8.9
+      },
+      {
+        "source_key": "ehra_2020_qtc",
+        "publication_date": "2020-01-01",
+        "age_years": 6.9
+      },
+      {
+        "source_key": "aha_acc_2007_ecg",
+        "publication_date": "2007-04-01",
+        "age_years": 19.7
+      },
+      {
+        "source_key": "nhlbi_atp3_lipids",
+        "publication_date": "2004-01-01",
+        "age_years": 22.9
+      },
+      {
+        "source_key": "ettehad_2016_bp_lowering",
+        "publication_date": "2016-05-01",
+        "age_years": 10.6
+      },
+      {
+        "source_key": "aria_2019_rhinitis",
+        "publication_date": "2019-01-01",
+        "age_years": 7.9
+      },
+      {
+        "source_key": "aha_asa_2019_stroke",
+        "publication_date": "2019-12-01",
+        "age_years": 7.0
+      },
+      {
+        "source_key": "ilae_epilepsy",
+        "publication_date": "2017-03-01",
+        "age_years": 9.7
+      },
+      {
+        "source_key": "nice_ng71_parkinsons",
+        "publication_date": "2017-07-01",
+        "age_years": 9.4
+      },
+      {
+        "source_key": "acr_oa_2019",
+        "publication_date": "2019-11-01",
+        "age_years": 7.1
+      },
+      {
+        "source_key": "idsa_uti_guideline",
+        "publication_date": "2010-03-01",
+        "age_years": 16.7
+      },
+      {
+        "source_key": "who_dengue_guidelines",
+        "publication_date": "2009-01-01",
+        "age_years": 17.9
+      },
+      {
+        "source_key": "nhs_common_cold",
+        "publication_date": "2017-10-18",
+        "age_years": 9.1
+      },
+      {
+        "source_key": "nhs_sore_throat",
+        "publication_date": "2017-10-18",
+        "age_years": 9.1
+      },
+      {
+        "source_key": "nhs_headaches",
+        "publication_date": "2018-01-08",
+        "age_years": 8.9
+      },
+      {
+        "source_key": "nhs_hay_fever",
+        "publication_date": "2017-10-23",
+        "age_years": 9.1
+      }
+    ],
+    "never_verified": [
+      "who_icd11_mms",
+      "who_ncd_fact_sheets",
+      "who_gho",
+      "who_anaemia_fact",
+      "who_tb_guidelines",
+      "mohfw_india_npccds",
+      "icmr_guidelines",
+      "who_ish_2023_hypertension",
+      "acc_aha_2017_hypertension",
+      "ada_standards_diabetes",
+      "acc_aha_hfsa_2022_heart_failure",
+      "esc_2023_acs",
+      "gina_2024_asthma",
+      "kdigo_2024_ckd",
+      "ihs_ichd3_migraine",
+      "ehra_2020_qtc",
+      "aha_acc_2007_ecg",
+      "nhlbi_atp3_lipids",
+      "ettehad_2016_bp_lowering",
+      "mayo_clinic_education",
+      "hopkins_medicine_education",
+      "gold_2024_copd",
+      "aria_2019_rhinitis",
+      "cdc_influenza",
+      "who_covid19",
+      "aha_asa_2019_stroke",
+      "ilae_epilepsy",
+      "nice_ng71_parkinsons",
+      "acg_clinical_guidelines",
+      "who_hepatitis",
+      "aasld_practice_guidance",
+      "acr_oa_2019",
+      "nih_osteoporosis",
+      "aad_psoriasis_guideline",
+      "who_mental_health",
+      "apa_dsm5tr",
+      "niddk_kidney_stones",
+      "idsa_uti_guideline",
+      "ata_thyroid_guidelines",
+      "who_dengue_guidelines",
+      "cdc_typhoid",
+      "nhs_paracetamol_children",
+      "nice_bnf_paracetamol"
+    ]
+  },
+  "disease_mappings": {
+    "diseases": 35,
+    "symptom_mappings": 223,
+    "without_symptom_mapping": [],
+    "fewer_than_three_symptoms": [],
+    "fewer_than_three_symptoms_count": 0,
+    "without_guideline_link": [],
+    "without_guideline_link_count": 0,
+    "without_evidence_link": [],
+    "without_evidence_link_count": 0,
+    "unknown_symptom_names": []
+  },
+  "medicines": {
+    "total": 2,
+    "by_status": {
+      "PENDING_CLINICAL_REVIEW": 2
+    },
+    "approved": 0,
+    "pending_clinical_review": 2,
+    "patient_visible": [],
+    "approved_without_source": [],
+    "approval_reviewer_gaps": [],
+    "missing_contraindications": [],
+    "missing_interaction_rules": [
+      "MED-SALINE-NASAL"
+    ],
+    "unverified_dosage_text": [],
+    "stale_evidence": [],
+    "review_history_rows": 0,
+    "dosage_policy": "Dosage text is never generated. It is shown only when verified against a cited source and approved by a clinical reviewer."
+  },
+  "conflicts": {
+    "total_registered": 1,
+    "open": 0,
+    "resolved": 1,
+    "open_topics": []
+  },
+  "reviewers": {
+    "doctor_accounts": 2,
+    "verified_clinical_reviewers": 0,
+    "unverified_doctors": [
+      {
+        "id": 6,
+        "name": "Dr. Ananya Iyer"
+      },
+      {
+        "id": 7,
+        "name": "Dr T"
+      }
+    ],
+    "policy": "Only a DOCTOR with an administrator-verified credential may approve clinical medicine content. ADMIN accounts are excluded from clinical approval regardless of their permissions."
+  },
+  "findings": [
+    {
+      "severity": "MEDIUM",
+      "category": "medicine_interaction",
+      "detail": "Medicine entries have no interaction rules; interaction checks are incomplete.",
+      "affected_count": 1,
+      "items": [
+        "MED-SALINE-NASAL"
+      ]
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "source_freshness",
+      "detail": "Sources were published more than 5 years ago and need review.",
+      "affected_count": 17,
+      "items": [
+        "acc_aha_2017_hypertension",
+        "ihs_ichd3_migraine",
+        "ehra_2020_qtc",
+        "aha_acc_2007_ecg",
+        "nhlbi_atp3_lipids",
+        "ettehad_2016_bp_lowering",
+        "aria_2019_rhinitis",
+        "aha_asa_2019_stroke",
+        "ilae_epilepsy",
+        "nice_ng71_parkinsons",
+        "acr_oa_2019",
+        "idsa_uti_guideline",
+        "who_dengue_guidelines",
+        "nhs_common_cold",
+        "nhs_sore_throat",
+        "nhs_headaches",
+        "nhs_hay_fever"
+      ]
+    },
+    {
+      "severity": "LOW",
+      "category": "source_metadata",
+      "detail": "Sources have no publication date, so freshness cannot be assessed.",
+      "affected_count": 15,
+      "items": [
+        "who_gho",
+        "icmr_guidelines",
+        "mayo_clinic_education",
+        "hopkins_medicine_education",
+        "acg_clinical_guidelines",
+        "who_hepatitis",
+        "aasld_practice_guidance",
+        "nih_osteoporosis",
+        "aad_psoriasis_guideline",
+        "who_mental_health",
+        "niddk_kidney_stones",
+        "ata_thyroid_guidelines",
+        "cdc_typhoid",
+        "nhs_paracetamol_children",
+        "nice_bnf_paracetamol"
+      ]
+    },
+    {
+      "severity": "LOW",
+      "category": "source_verification",
+      "detail": "Sources have never been recorded as verified.",
+      "affected_count": 43,
+      "items": [
+        "who_icd11_mms",
+        "who_ncd_fact_sheets",
+        "who_gho",
+        "who_anaemia_fact",
+        "who_tb_guidelines",
+        "mohfw_india_npccds",
+        "icmr_guidelines",
+        "who_ish_2023_hypertension",
+        "acc_aha_2017_hypertension",
+        "ada_standards_diabetes",
+        "acc_aha_hfsa_2022_heart_failure",
+        "esc_2023_acs",
+        "gina_2024_asthma",
+        "kdigo_2024_ckd",
+        "ihs_ichd3_migraine",
+        "ehra_2020_qtc",
+        "aha_acc_2007_ecg",
+        "nhlbi_atp3_lipids",
+        "ettehad_2016_bp_lowering",
+        "mayo_clinic_education",
+        "hopkins_medicine_education",
+        "gold_2024_copd",
+        "aria_2019_rhinitis",
+        "cdc_influenza",
+        "who_covid19",
+        "aha_asa_2019_stroke",
+        "ilae_epilepsy",
+        "nice_ng71_parkinsons",
+        "acg_clinical_guidelines",
+        "who_hepatitis",
+        "aasld_practice_guidance",
+        "acr_oa_2019",
+        "nih_osteoporosis",
+        "aad_psoriasis_guideline",
+        "who_mental_health",
+        "apa_dsm5tr",
+        "niddk_kidney_stones",
+        "idsa_uti_guideline",
+        "ata_thyroid_guidelines",
+        "who_dengue_guidelines",
+        "cdc_typhoid",
+        "nhs_paracetamol_children",
+        "nice_bnf_paracetamol"
+      ]
+    },
+    {
+      "severity": "LOW",
+      "category": "reviewer_qualification",
+      "detail": "Doctor accounts are not yet verified as clinical reviewers (they cannot approve).",
+      "affected_count": 2,
+      "items": [
+        {
+          "id": 6,
+          "name": "Dr. Ananya Iyer"
+        },
+        {
+          "id": 7,
+          "name": "Dr T"
+        }
+      ]
+    }
+  ],
+  "high_severity_count": 0,
+  "medium_severity_count": 2,
+  "low_severity_count": 3,
+  "policy_note": "This audit checks documentation and provenance completeness. It does not establish clinical correctness and is not a substitute for review by a qualified healthcare professional.",
+  "limitations": [
+    "Publication dates are only as accurate as the seeded metadata.",
+    "Presence of a citation is not proof that the recommendation matches it.",
+    "Absence of a finding does not mean the content is clinically correct."
+  ]
+}

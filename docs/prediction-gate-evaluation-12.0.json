@@ -1,0 +1,96 @@
+{
+  "summary": {
+    "engine": "assessment-gate-12.0",
+    "scenarios": 8,
+    "passed": 8,
+    "failed": 0,
+    "abstention_on_non_specific_inputs": "4/4",
+    "max_questions_in_a_round": 6,
+    "emergency_immediate": true,
+    "conditions_named": 1,
+    "candidate_leaks": 0,
+    "generated_at": "2026-11-29T05:35:42.858114+00:00"
+  },
+  "results": [
+    {
+      "scenario": "1. Fever + headache",
+      "expected": "questions, no condition",
+      "status": "NEEDS_MORE_INFORMATION",
+      "stage": "QUESTIONS",
+      "questions": 6,
+      "condition_named": false,
+      "candidate_leak": false,
+      "passed": true
+    },
+    {
+      "scenario": "6. Headache alone",
+      "expected": "headache questions, no condition",
+      "status": "NEEDS_MORE_INFORMATION",
+      "stage": "QUESTIONS",
+      "questions": 6,
+      "condition_named": false,
+      "candidate_leak": false,
+      "passed": true
+    },
+    {
+      "scenario": "2/3. Fever + headache + joint pain + mosquito + travel, no reports",
+      "expected": "honest insufficient information (no approved rule)",
+      "status": "INSUFFICIENT_INFORMATION",
+      "stage": "ASSESSMENT",
+      "questions": 0,
+      "condition_named": false,
+      "candidate_leak": false,
+      "passed": true
+    },
+    {
+      "scenario": "5. Chest pain + severe breathing difficulty",
+      "expected": "immediate emergency, zero questions",
+      "status": "EMERGENCY",
+      "stage": "ASSESSMENT",
+      "questions": 0,
+      "condition_named": false,
+      "candidate_leak": false,
+      "passed": true
+    },
+    {
+      "scenario": "4a. Fever + headache + unreadable report",
+      "expected": "report contributes nothing; insufficient information",
+      "status": "INSUFFICIENT_INFORMATION",
+      "stage": "ASSESSMENT",
+      "questions": 0,
+      "condition_named": false,
+      "candidate_leak": false,
+      "passed": true
+    },
+    {
+      "scenario": "4b. Fever + headache + confirmed positive malaria test",
+      "expected": "possible condition only after confirmation",
+      "status": "POSSIBLE_CONDITION",
+      "stage": "ASSESSMENT",
+      "questions": 0,
+      "condition_named": true,
+      "candidate_leak": false,
+      "passed": true
+    },
+    {
+      "scenario": "Skipped answer stays unknown",
+      "expected": "skipped recorded, no condition",
+      "status": "NEEDS_MORE_INFORMATION",
+      "stage": "QUESTIONS",
+      "questions": 5,
+      "condition_named": false,
+      "candidate_leak": false,
+      "passed": true
+    },
+    {
+      "scenario": "Legacy /prediction/predict",
+      "expected": "no patient-facing condition",
+      "status": "INSUFFICIENT_INFORMATION",
+      "stage": "n/a",
+      "questions": 0,
+      "condition_named": false,
+      "candidate_leak": false,
+      "passed": true
+    }
+  ]
+}

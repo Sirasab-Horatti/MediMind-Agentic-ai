@@ -1,0 +1,1345 @@
+{
+  "version": "11.0",
+  "generated_at": "2026-11-28T18:24:58.255346+00:00",
+  "active_artifact": {
+    "path": "C:\\Users\\siraj\\Desktop\\backupmedimind\\ml\\models\\disease_model.pkl",
+    "model_name": "logistic_regression",
+    "trained_at": "2026-09-24T15:15:06.395882+00:00",
+    "stored_metrics": {
+      "accuracy": 0.9801874163319947,
+      "precision": 0.9814132650322944,
+      "recall": 0.9807627678950189,
+      "f1": 0.980541202509635
+    },
+    "status": "ACTIVE_UNCHANGED"
+  },
+  "dataset": {
+    "raw_records": 20000,
+    "records_after_exact_dedupe": 18674,
+    "disease_classes": 66,
+    "unique_symptom_strings": 18603,
+    "duplicate_symptom_strings": 71,
+    "symptom_strings_with_multiple_labels": 69,
+    "missing_values": 0,
+    "min_class_samples": 228,
+    "max_class_samples": 324,
+    "mean_class_samples": 282.94,
+    "imbalance_ratio": 1.421,
+    "patient_id_present": true,
+    "unique_patient_ids": 20000,
+    "patients_with_multiple_rows": 0,
+    "note": "patient_id is unique per row, so no patient-level train/test leakage is possible in this file. Duplicate symptom strings and symptom strings carrying more than one label remain the dominant source of optimistic metrics."
+  },
+  "splits": {
+    "official_random_split": {
+      "test_rows": 3735,
+      "note": "Rows whose symptom string also appears in the training partition: 25. Random row splitting permits this."
+    },
+    "group_held_out_split": {
+      "train_rows": 14938,
+      "test_rows": 3736,
+      "shared_symptom_strings": 0,
+      "note": "Grouped by normalised symptom string, so no symptom pattern is shared between train and test."
+    }
+  },
+  "baseline_on_group_split": {
+    "metrics": {
+      "accuracy": 0.9868843683083511,
+      "precision_macro": 0.9878374807954147,
+      "recall_macro": 0.9870383715560697,
+      "f1_macro": 0.9867786461047207,
+      "f1_weighted": 0.9867776434580793
+    },
+    "per_class": {
+      "Acne": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Allergic Rhinitis": {
+        "precision": 1.0,
+        "recall": 0.9736842105263158,
+        "f1-score": 0.9866666666666667,
+        "support": 76.0
+      },
+      "Alzheimer's Disease": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "Anemia": {
+        "precision": 1.0,
+        "recall": 0.9814814814814815,
+        "f1-score": 0.9906542056074766,
+        "support": 54.0
+      },
+      "Anxiety Disorder": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 63.0
+      },
+      "Appendicitis": {
+        "precision": 0.95,
+        "recall": 0.9827586206896551,
+        "f1-score": 0.9661016949152542,
+        "support": 58.0
+      },
+      "Arthritis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 57.0
+      },
+      "Asthma": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 54.0
+      },
+      "Bronchitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 60.0
+      },
+      "COVID-19": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 64.0
+      },
+      "Cataract": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 43.0
+      },
+      "Chickenpox": {
+        "precision": 0.9814814814814815,
+        "recall": 0.9814814814814815,
+        "f1-score": 0.9814814814814815,
+        "support": 54.0
+      },
+      "Cholera": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 44.0
+      },
+      "Chronic Kidney Disease": {
+        "precision": 0.9655172413793104,
+        "recall": 0.9824561403508771,
+        "f1-score": 0.9739130434782609,
+        "support": 57.0
+      },
+      "Common Cold": {
+        "precision": 0.9491525423728814,
+        "recall": 1.0,
+        "f1-score": 0.9739130434782609,
+        "support": 56.0
+      },
+      "Conjunctivitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 70.0
+      },
+      "Crohn's Disease": {
+        "precision": 0.98,
+        "recall": 0.98,
+        "f1-score": 0.98,
+        "support": 50.0
+      },
+      "Dengue": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 68.0
+      },
+      "Depression": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Dermatitis": {
+        "precision": 0.9807692307692307,
+        "recall": 1.0,
+        "f1-score": 0.9902912621359223,
+        "support": 51.0
+      },
+      "Diabetes": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 65.0
+      },
+      "Eczema": {
+        "precision": 1.0,
+        "recall": 0.9824561403508771,
+        "f1-score": 0.9911504424778761,
+        "support": 57.0
+      },
+      "Endometriosis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 72.0
+      },
+      "Epilepsy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 58.0
+      },
+      "Food Poisoning": {
+        "precision": 0.9857142857142858,
+        "recall": 1.0,
+        "f1-score": 0.9928057553956835,
+        "support": 69.0
+      },
+      "Fungal Infection": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 54.0
+      },
+      "GERD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 61.0
+      },
+      "Gallstones": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 52.0
+      },
+      "Gastritis": {
+        "precision": 0.9545454545454546,
+        "recall": 0.9692307692307692,
+        "f1-score": 0.9618320610687023,
+        "support": 65.0
+      },
+      "Glaucoma": {
+        "precision": 0.9818181818181818,
+        "recall": 1.0,
+        "f1-score": 0.9908256880733946,
+        "support": 54.0
+      },
+      "Heart Attack": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 57.0
+      },
+      "Heart Failure": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 58.0
+      },
+      "Hepatitis": {
+        "precision": 0.8636363636363636,
+        "recall": 0.926829268292683,
+        "f1-score": 0.8941176470588236,
+        "support": 41.0
+      },
+      "Hypertension": {
+        "precision": 0.9636363636363636,
+        "recall": 0.9814814814814815,
+        "f1-score": 0.9724770642201835,
+        "support": 54.0
+      },
+      "Hyperthyroidism": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 63.0
+      },
+      "Hypothyroidism": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 66.0
+      },
+      "Influenza": {
+        "precision": 1.0,
+        "recall": 0.9661016949152542,
+        "f1-score": 0.9827586206896551,
+        "support": 59.0
+      },
+      "Insomnia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 55.0
+      },
+      "Irritable Bowel Syndrome": {
+        "precision": 0.9866666666666667,
+        "recall": 0.9866666666666667,
+        "f1-score": 0.9866666666666667,
+        "support": 75.0
+      },
+      "Kidney Stones": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 49.0
+      },
+      "Liver Disease": {
+        "precision": 0.9655172413793104,
+        "recall": 0.875,
+        "f1-score": 0.9180327868852459,
+        "support": 64.0
+      },
+      "Malaria": {
+        "precision": 0.9558823529411765,
+        "recall": 0.9701492537313433,
+        "f1-score": 0.9629629629629629,
+        "support": 67.0
+      },
+      "Measles": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 58.0
+      },
+      "Migraine": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Mumps": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 50.0
+      },
+      "Obesity": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 51.0
+      },
+      "Osteoporosis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 43.0
+      },
+      "Otitis Media": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 39.0
+      },
+      "Ovarian Cyst": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 49.0
+      },
+      "PCOS": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 61.0
+      },
+      "Pancreatitis": {
+        "precision": 1.0,
+        "recall": 0.9814814814814815,
+        "f1-score": 0.9906542056074766,
+        "support": 54.0
+      },
+      "Parkinson's Disease": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 43.0
+      },
+      "Peptic Ulcer": {
+        "precision": 0.9661016949152542,
+        "recall": 0.95,
+        "f1-score": 0.957983193277311,
+        "support": 60.0
+      },
+      "Pneumonia": {
+        "precision": 1.0,
+        "recall": 0.9811320754716981,
+        "f1-score": 0.9904761904761905,
+        "support": 53.0
+      },
+      "Psoriasis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 46.0
+      },
+      "Rabies": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 65.0
+      },
+      "Scabies": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 42.0
+      },
+      "Sinusitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 57.0
+      },
+      "Stroke": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 67.0
+      },
+      "Tonsillitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 70.0
+      },
+      "Tuberculosis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 47.0
+      },
+      "Typhoid": {
+        "precision": 0.9830508474576272,
+        "recall": 0.9830508474576272,
+        "f1-score": 0.9830508474576272,
+        "support": 59.0
+      },
+      "Urinary Infection": {
+        "precision": 0.7837837837837838,
+        "recall": 1.0,
+        "f1-score": 0.8787878787878788,
+        "support": 58.0
+      },
+      "Urinary Tract Infection": {
+        "precision": 1.0,
+        "recall": 0.7090909090909091,
+        "f1-score": 0.8297872340425532,
+        "support": 55.0
+      },
+      "Vertigo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 61.0
+      },
+      "Whooping Cough": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 47.0
+      },
+      "accuracy": 0.9868843683083511,
+      "macro avg": {
+        "precision": 0.9878374807954147,
+        "recall": 0.9870383715560697,
+        "f1-score": 0.9867786461047207,
+        "support": 3736.0
+      },
+      "weighted avg": {
+        "precision": 0.9879797684084097,
+        "recall": 0.9868843683083511,
+        "f1-score": 0.9867776434580793,
+        "support": 3736.0
+      }
+    },
+    "calibration": {
+      "brier_score": 0.03793,
+      "expected_calibration_error": 0.11506,
+      "bins": [
+        {
+          "bin": "0.1-0.2",
+          "count": 6,
+          "mean_confidence": 0.1908,
+          "accuracy": 0.6667
+        },
+        {
+          "bin": "0.2-0.3",
+          "count": 24,
+          "mean_confidence": 0.262,
+          "accuracy": 0.7917
+        },
+        {
+          "bin": "0.3-0.4",
+          "count": 42,
+          "mean_confidence": 0.3552,
+          "accuracy": 0.8095
+        },
+        {
+          "bin": "0.4-0.5",
+          "count": 77,
+          "mean_confidence": 0.4535,
+          "accuracy": 0.8701
+        },
+        {
+          "bin": "0.5-0.6",
+          "count": 123,
+          "mean_confidence": 0.5541,
+          "accuracy": 0.9024
+        },
+        {
+          "bin": "0.6-0.7",
+          "count": 187,
+          "mean_confidence": 0.6567,
+          "accuracy": 0.9626
+        },
+        {
+          "bin": "0.7-0.8",
+          "count": 325,
+          "mean_confidence": 0.7559,
+          "accuracy": 0.9877
+        },
+        {
+          "bin": "0.8-0.9",
+          "count": 635,
+          "mean_confidence": 0.8594,
+          "accuracy": 0.9984
+        },
+        {
+          "bin": "0.9-1.0",
+          "count": 2317,
+          "mean_confidence": 0.9571,
+          "accuracy": 1.0
+        }
+      ],
+      "note": "Top-1 confidence calibration on the group-held-out split."
+    },
+    "top_confusions": [
+      [
+        "Urinary Tract Infection",
+        "Urinary Infection",
+        16
+      ],
+      [
+        "Liver Disease",
+        "Hepatitis",
+        6
+      ],
+      [
+        "Peptic Ulcer",
+        "Gastritis",
+        3
+      ],
+      [
+        "Allergic Rhinitis",
+        "Common Cold",
+        2
+      ],
+      [
+        "Gastritis",
+        "Peptic Ulcer",
+        2
+      ],
+      [
+        "Hepatitis",
+        "Appendicitis",
+        2
+      ],
+      [
+        "Liver Disease",
+        "Chronic Kidney Disease",
+        2
+      ],
+      [
+        "Anemia",
+        "Hypertension",
+        1
+      ],
+      [
+        "Appendicitis",
+        "Malaria",
+        1
+      ],
+      [
+        "Chickenpox",
+        "Crohn's Disease",
+        1
+      ],
+      [
+        "Chronic Kidney Disease",
+        "Liver Disease",
+        1
+      ],
+      [
+        "Crohn's Disease",
+        "Chickenpox",
+        1
+      ],
+      [
+        "Eczema",
+        "Dermatitis",
+        1
+      ],
+      [
+        "Hepatitis",
+        "Liver Disease",
+        1
+      ],
+      [
+        "Hypertension",
+        "Irritable Bowel Syndrome",
+        1
+      ]
+    ],
+    "overlap_analysis": [
+      {
+        "pair": [
+          "Malaria",
+          "Dengue"
+        ],
+        "rows": 135,
+        "Malaria_predicted_as_Dengue": 0,
+        "Dengue_predicted_as_Malaria": 0,
+        "combined_accuracy": 0.9852
+      },
+      {
+        "pair": [
+          "Malaria",
+          "Typhoid"
+        ],
+        "rows": 126,
+        "Malaria_predicted_as_Typhoid": 0,
+        "Typhoid_predicted_as_Malaria": 0,
+        "combined_accuracy": 0.9762
+      },
+      {
+        "pair": [
+          "Dengue",
+          "Typhoid"
+        ],
+        "rows": 127,
+        "Dengue_predicted_as_Typhoid": 0,
+        "Typhoid_predicted_as_Dengue": 0,
+        "combined_accuracy": 0.9921
+      },
+      {
+        "pair": [
+          "Common Cold",
+          "COVID-19"
+        ],
+        "rows": 120,
+        "Common Cold_predicted_as_COVID-19": 0,
+        "COVID-19_predicted_as_Common Cold": 0,
+        "combined_accuracy": 1.0
+      },
+      {
+        "pair": [
+          "Common Cold",
+          "Influenza"
+        ],
+        "rows": 115,
+        "Common Cold_predicted_as_Influenza": 0,
+        "Influenza_predicted_as_Common Cold": 1,
+        "combined_accuracy": 0.9826
+      },
+      {
+        "pair": [
+          "Bronchitis",
+          "Pneumonia"
+        ],
+        "rows": 113,
+        "Bronchitis_predicted_as_Pneumonia": 0,
+        "Pneumonia_predicted_as_Bronchitis": 0,
+        "combined_accuracy": 0.9912
+      },
+      {
+        "pair": [
+          "Asthma",
+          "Bronchitis"
+        ],
+        "rows": 114,
+        "Asthma_predicted_as_Bronchitis": 0,
+        "Bronchitis_predicted_as_Asthma": 0,
+        "combined_accuracy": 1.0
+      },
+      {
+        "pair": [
+          "Anxiety Disorder",
+          "Depression"
+        ],
+        "rows": 116,
+        "Anxiety Disorder_predicted_as_Depression": 0,
+        "Depression_predicted_as_Anxiety Disorder": 0,
+        "combined_accuracy": 1.0
+      }
+    ]
+  },
+  "candidate_on_group_split": {
+    "model_name": "logistic_regression",
+    "artifact_path": "C:\\Users\\siraj\\Desktop\\backupmedimind\\ml\\models\\disease_model_candidate_11.pkl",
+    "metrics": {
+      "accuracy": 0.9826017130620985,
+      "precision_macro": 0.9841068065430788,
+      "recall_macro": 0.98268595243615,
+      "f1_macro": 0.9826022862726937,
+      "f1_weighted": 0.9825033855062494
+    },
+    "per_class": {
+      "Acne": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Allergic Rhinitis": {
+        "precision": 1.0,
+        "recall": 0.9605263157894737,
+        "f1-score": 0.9798657718120806,
+        "support": 76.0
+      },
+      "Alzheimer's Disease": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "Anemia": {
+        "precision": 1.0,
+        "recall": 0.9629629629629629,
+        "f1-score": 0.9811320754716981,
+        "support": 54.0
+      },
+      "Anxiety Disorder": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 63.0
+      },
+      "Appendicitis": {
+        "precision": 0.9649122807017544,
+        "recall": 0.9482758620689655,
+        "f1-score": 0.9565217391304348,
+        "support": 58.0
+      },
+      "Arthritis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 57.0
+      },
+      "Asthma": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 54.0
+      },
+      "Bronchitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 60.0
+      },
+      "COVID-19": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 64.0
+      },
+      "Cataract": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 43.0
+      },
+      "Chickenpox": {
+        "precision": 1.0,
+        "recall": 0.9814814814814815,
+        "f1-score": 0.9906542056074766,
+        "support": 54.0
+      },
+      "Cholera": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 44.0
+      },
+      "Chronic Kidney Disease": {
+        "precision": 0.9180327868852459,
+        "recall": 0.9824561403508771,
+        "f1-score": 0.9491525423728814,
+        "support": 57.0
+      },
+      "Common Cold": {
+        "precision": 0.9180327868852459,
+        "recall": 1.0,
+        "f1-score": 0.9572649572649573,
+        "support": 56.0
+      },
+      "Conjunctivitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 70.0
+      },
+      "Crohn's Disease": {
+        "precision": 0.9787234042553191,
+        "recall": 0.92,
+        "f1-score": 0.9484536082474226,
+        "support": 50.0
+      },
+      "Dengue": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 68.0
+      },
+      "Depression": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Dermatitis": {
+        "precision": 0.9807692307692307,
+        "recall": 1.0,
+        "f1-score": 0.9902912621359223,
+        "support": 51.0
+      },
+      "Diabetes": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 65.0
+      },
+      "Eczema": {
+        "precision": 1.0,
+        "recall": 0.9824561403508771,
+        "f1-score": 0.9911504424778761,
+        "support": 57.0
+      },
+      "Endometriosis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 72.0
+      },
+      "Epilepsy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 58.0
+      },
+      "Food Poisoning": {
+        "precision": 0.9857142857142858,
+        "recall": 1.0,
+        "f1-score": 0.9928057553956835,
+        "support": 69.0
+      },
+      "Fungal Infection": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 54.0
+      },
+      "GERD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 61.0
+      },
+      "Gallstones": {
+        "precision": 1.0,
+        "recall": 0.9615384615384616,
+        "f1-score": 0.9803921568627451,
+        "support": 52.0
+      },
+      "Gastritis": {
+        "precision": 0.9117647058823529,
+        "recall": 0.9538461538461539,
+        "f1-score": 0.9323308270676691,
+        "support": 65.0
+      },
+      "Glaucoma": {
+        "precision": 0.9818181818181818,
+        "recall": 1.0,
+        "f1-score": 0.9908256880733946,
+        "support": 54.0
+      },
+      "Heart Attack": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 57.0
+      },
+      "Heart Failure": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 58.0
+      },
+      "Hepatitis": {
+        "precision": 0.8604651162790697,
+        "recall": 0.9024390243902439,
+        "f1-score": 0.8809523809523809,
+        "support": 41.0
+      },
+      "Hypertension": {
+        "precision": 0.9642857142857143,
+        "recall": 1.0,
+        "f1-score": 0.9818181818181818,
+        "support": 54.0
+      },
+      "Hyperthyroidism": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 63.0
+      },
+      "Hypothyroidism": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 66.0
+      },
+      "Influenza": {
+        "precision": 1.0,
+        "recall": 0.9152542372881356,
+        "f1-score": 0.9557522123893806,
+        "support": 59.0
+      },
+      "Insomnia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 55.0
+      },
+      "Irritable Bowel Syndrome": {
+        "precision": 1.0,
+        "recall": 0.9866666666666667,
+        "f1-score": 0.9932885906040269,
+        "support": 75.0
+      },
+      "Kidney Stones": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 49.0
+      },
+      "Liver Disease": {
+        "precision": 0.9473684210526315,
+        "recall": 0.84375,
+        "f1-score": 0.8925619834710744,
+        "support": 64.0
+      },
+      "Malaria": {
+        "precision": 0.9041095890410958,
+        "recall": 0.9850746268656716,
+        "f1-score": 0.9428571428571428,
+        "support": 67.0
+      },
+      "Measles": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 58.0
+      },
+      "Migraine": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Mumps": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 50.0
+      },
+      "Obesity": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 51.0
+      },
+      "Osteoporosis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 43.0
+      },
+      "Otitis Media": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 39.0
+      },
+      "Ovarian Cyst": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 49.0
+      },
+      "PCOS": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 61.0
+      },
+      "Pancreatitis": {
+        "precision": 0.9814814814814815,
+        "recall": 0.9814814814814815,
+        "f1-score": 0.9814814814814815,
+        "support": 54.0
+      },
+      "Parkinson's Disease": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 43.0
+      },
+      "Peptic Ulcer": {
+        "precision": 0.9491525423728814,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9411764705882353,
+        "support": 60.0
+      },
+      "Pneumonia": {
+        "precision": 1.0,
+        "recall": 0.9811320754716981,
+        "f1-score": 0.9904761904761905,
+        "support": 53.0
+      },
+      "Psoriasis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 46.0
+      },
+      "Rabies": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 65.0
+      },
+      "Scabies": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 42.0
+      },
+      "Sinusitis": {
+        "precision": 1.0,
+        "recall": 0.9824561403508771,
+        "f1-score": 0.9911504424778761,
+        "support": 57.0
+      },
+      "Stroke": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 67.0
+      },
+      "Tonsillitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 70.0
+      },
+      "Tuberculosis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 47.0
+      },
+      "Typhoid": {
+        "precision": 0.9206349206349206,
+        "recall": 0.9830508474576272,
+        "f1-score": 0.9508196721311475,
+        "support": 59.0
+      },
+      "Urinary Infection": {
+        "precision": 0.7837837837837838,
+        "recall": 1.0,
+        "f1-score": 0.8787878787878788,
+        "support": 58.0
+      },
+      "Urinary Tract Infection": {
+        "precision": 1.0,
+        "recall": 0.7090909090909091,
+        "f1-score": 0.8297872340425532,
+        "support": 55.0
+      },
+      "Vertigo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 61.0
+      },
+      "Whooping Cough": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 47.0
+      },
+      "accuracy": 0.9826017130620985,
+      "macro avg": {
+        "precision": 0.9841068065430788,
+        "recall": 0.98268595243615,
+        "f1-score": 0.9826022862726937,
+        "support": 3736.0
+      },
+      "weighted avg": {
+        "precision": 0.9840039303176757,
+        "recall": 0.9826017130620985,
+        "f1-score": 0.9825033855062494,
+        "support": 3736.0
+      }
+    },
+    "calibration": {
+      "brier_score": 0.04096,
+      "expected_calibration_error": 0.11231,
+      "bins": [
+        {
+          "bin": "0.0-0.1",
+          "count": 1,
+          "mean_confidence": 0.087,
+          "accuracy": 1.0
+        },
+        {
+          "bin": "0.1-0.2",
+          "count": 11,
+          "mean_confidence": 0.1687,
+          "accuracy": 0.8182
+        },
+        {
+          "bin": "0.2-0.3",
+          "count": 34,
+          "mean_confidence": 0.2557,
+          "accuracy": 0.7059
+        },
+        {
+          "bin": "0.3-0.4",
+          "count": 58,
+          "mean_confidence": 0.3509,
+          "accuracy": 0.7931
+        },
+        {
+          "bin": "0.4-0.5",
+          "count": 81,
+          "mean_confidence": 0.4605,
+          "accuracy": 0.8642
+        },
+        {
+          "bin": "0.5-0.6",
+          "count": 119,
+          "mean_confidence": 0.5552,
+          "accuracy": 0.8992
+        },
+        {
+          "bin": "0.6-0.7",
+          "count": 150,
+          "mean_confidence": 0.6567,
+          "accuracy": 0.9467
+        },
+        {
+          "bin": "0.7-0.8",
+          "count": 312,
+          "mean_confidence": 0.7506,
+          "accuracy": 0.9808
+        },
+        {
+          "bin": "0.8-0.9",
+          "count": 605,
+          "mean_confidence": 0.8588,
+          "accuracy": 0.9934
+        },
+        {
+          "bin": "0.9-1.0",
+          "count": 2365,
+          "mean_confidence": 0.9576,
+          "accuracy": 1.0
+        }
+      ],
+      "note": "Top-1 confidence calibration on the group-held-out split."
+    },
+    "top_confusions": [
+      [
+        "Urinary Tract Infection",
+        "Urinary Infection",
+        16
+      ],
+      [
+        "Liver Disease",
+        "Chronic Kidney Disease",
+        5
+      ],
+      [
+        "Liver Disease",
+        "Hepatitis",
+        5
+      ],
+      [
+        "Influenza",
+        "Malaria",
+        4
+      ],
+      [
+        "Peptic Ulcer",
+        "Gastritis",
+        4
+      ],
+      [
+        "Allergic Rhinitis",
+        "Common Cold",
+        3
+      ],
+      [
+        "Crohn's Disease",
+        "Typhoid",
+        3
+      ],
+      [
+        "Gastritis",
+        "Peptic Ulcer",
+        3
+      ],
+      [
+        "Appendicitis",
+        "Malaria",
+        2
+      ],
+      [
+        "Hepatitis",
+        "Appendicitis",
+        2
+      ],
+      [
+        "Hepatitis",
+        "Liver Disease",
+        2
+      ],
+      [
+        "Anemia",
+        "Hypertension",
+        1
+      ],
+      [
+        "Anemia",
+        "Typhoid",
+        1
+      ],
+      [
+        "Appendicitis",
+        "Gastritis",
+        1
+      ],
+      [
+        "Chickenpox",
+        "Crohn's Disease",
+        1
+      ]
+    ],
+    "overlap_analysis": [
+      {
+        "pair": [
+          "Malaria",
+          "Dengue"
+        ],
+        "rows": 135,
+        "Malaria_predicted_as_Dengue": 0,
+        "Dengue_predicted_as_Malaria": 0,
+        "combined_accuracy": 0.9926
+      },
+      {
+        "pair": [
+          "Malaria",
+          "Typhoid"
+        ],
+        "rows": 126,
+        "Malaria_predicted_as_Typhoid": 0,
+        "Typhoid_predicted_as_Malaria": 0,
+        "combined_accuracy": 0.9841
+      },
+      {
+        "pair": [
+          "Dengue",
+          "Typhoid"
+        ],
+        "rows": 127,
+        "Dengue_predicted_as_Typhoid": 0,
+        "Typhoid_predicted_as_Dengue": 0,
+        "combined_accuracy": 0.9921
+      },
+      {
+        "pair": [
+          "Common Cold",
+          "COVID-19"
+        ],
+        "rows": 120,
+        "Common Cold_predicted_as_COVID-19": 0,
+        "COVID-19_predicted_as_Common Cold": 0,
+        "combined_accuracy": 1.0
+      },
+      {
+        "pair": [
+          "Common Cold",
+          "Influenza"
+        ],
+        "rows": 115,
+        "Common Cold_predicted_as_Influenza": 0,
+        "Influenza_predicted_as_Common Cold": 1,
+        "combined_accuracy": 0.9565
+      },
+      {
+        "pair": [
+          "Bronchitis",
+          "Pneumonia"
+        ],
+        "rows": 113,
+        "Bronchitis_predicted_as_Pneumonia": 0,
+        "Pneumonia_predicted_as_Bronchitis": 0,
+        "combined_accuracy": 0.9912
+      },
+      {
+        "pair": [
+          "Asthma",
+          "Bronchitis"
+        ],
+        "rows": 114,
+        "Asthma_predicted_as_Bronchitis": 0,
+        "Bronchitis_predicted_as_Asthma": 0,
+        "combined_accuracy": 1.0
+      },
+      {
+        "pair": [
+          "Anxiety Disorder",
+          "Depression"
+        ],
+        "rows": 116,
+        "Anxiety Disorder_predicted_as_Depression": 0,
+        "Depression_predicted_as_Anxiety Disorder": 0,
+        "combined_accuracy": 1.0
+      }
+    ]
+  },
+  "comparison": {
+    "macro_f1_delta_candidate_minus_baseline": -0.00418,
+    "promoted": false,
+    "decision": "Candidate NOT promoted. The active artifact is unchanged and remains available for rollback by definition. A synthetic dataset with repeated symptom templates cannot establish real-world superiority, and the baseline's group-split score is optimistic because the active model was trained on all rows. Promotion would require de-identified clinical data with a patient-level split and prospective validation."
+  },
+  "limitations": [
+    "Synthetic dataset; no real patient records.",
+    "Repeated symptom templates and 69 symptom strings carrying more than one label remain in the data.",
+    "No prospective or retrospective clinical validation.",
+    "No patient-level identifiers that would allow a patient-level split; the split here is by symptom pattern instead.",
+    "Metrics describe behaviour on this dataset, not clinical accuracy, sensitivity or specificity."
+  ]
+}

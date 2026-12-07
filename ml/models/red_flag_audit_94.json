@@ -1,0 +1,969 @@
+{
+  "corpus_version": "red-flag-corpus-9.4-v1",
+  "scenario_count": 54,
+  "positive_scenarios": 30,
+  "emergency_scenarios": 22,
+  "control_scenarios": 24,
+  "sensitivity": 0.9333,
+  "specificity": 1.0,
+  "false_positive_rate": 0.0,
+  "false_negative_rate": 0.0667,
+  "emergency_sensitivity": 1.0,
+  "emergency_undertriage_rate": 0.0,
+  "exact_level_accuracy": 0.963,
+  "by_category": {
+    "abdominal": {
+      "scenarios": 4,
+      "positives": 2,
+      "detected": 2,
+      "controls": 2,
+      "false_alarms": 0,
+      "sensitivity": 1.0,
+      "specificity": 1.0
+    },
+    "allergy": {
+      "scenarios": 3,
+      "positives": 1,
+      "detected": 1,
+      "controls": 2,
+      "false_alarms": 0,
+      "sensitivity": 1.0,
+      "specificity": 1.0
+    },
+    "cardiac": {
+      "scenarios": 5,
+      "positives": 5,
+      "detected": 5,
+      "controls": 0,
+      "false_alarms": 0,
+      "sensitivity": 1.0,
+      "specificity": null
+    },
+    "dehydration": {
+      "scenarios": 3,
+      "positives": 2,
+      "detected": 2,
+      "controls": 1,
+      "false_alarms": 0,
+      "sensitivity": 1.0,
+      "specificity": 1.0
+    },
+    "hepatic": {
+      "scenarios": 2,
+      "positives": 1,
+      "detected": 1,
+      "controls": 1,
+      "false_alarms": 0,
+      "sensitivity": 1.0,
+      "specificity": 1.0
+    },
+    "infection": {
+      "scenarios": 5,
+      "positives": 3,
+      "detected": 3,
+      "controls": 2,
+      "false_alarms": 0,
+      "sensitivity": 1.0,
+      "specificity": 1.0
+    },
+    "mental_health": {
+      "scenarios": 3,
+      "positives": 2,
+      "detected": 2,
+      "controls": 1,
+      "false_alarms": 0,
+      "sensitivity": 1.0,
+      "specificity": 1.0
+    },
+    "neurological": {
+      "scenarios": 9,
+      "positives": 8,
+      "detected": 7,
+      "controls": 1,
+      "false_alarms": 0,
+      "sensitivity": 0.875,
+      "specificity": 1.0
+    },
+    "renal": {
+      "scenarios": 3,
+      "positives": 2,
+      "detected": 2,
+      "controls": 1,
+      "false_alarms": 0,
+      "sensitivity": 1.0,
+      "specificity": 1.0
+    },
+    "respiratory": {
+      "scenarios": 6,
+      "positives": 4,
+      "detected": 3,
+      "controls": 2,
+      "false_alarms": 0,
+      "sensitivity": 0.75,
+      "specificity": 1.0
+    },
+    "routine": {
+      "scenarios": 10,
+      "positives": 0,
+      "detected": 0,
+      "controls": 10,
+      "false_alarms": 0,
+      "sensitivity": null,
+      "specificity": 1.0
+    },
+    "skin": {
+      "scenarios": 1,
+      "positives": 0,
+      "detected": 0,
+      "controls": 1,
+      "false_alarms": 0,
+      "sensitivity": null,
+      "specificity": 1.0
+    }
+  },
+  "missed_positives": [
+    {
+      "id": "RESP-04",
+      "category": "respiratory",
+      "expected": "URGENT_REVIEW",
+      "actual": "NONE",
+      "symptoms": [
+        "difficulty breathing"
+      ],
+      "text": "Breathing feels difficult today.",
+      "fired_rules": []
+    },
+    {
+      "id": "NEURO-08",
+      "category": "neurological",
+      "expected": "URGENT_REVIEW",
+      "actual": "NONE",
+      "symptoms": [
+        "severe headache"
+      ],
+      "text": "A severe headache for three days, no fever.",
+      "fired_rules": []
+    }
+  ],
+  "dangerous_misses": [],
+  "false_alarms": [],
+  "results": [
+    {
+      "id": "CARD-01",
+      "category": "cardiac",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "chest pain",
+        "difficulty breathing"
+      ],
+      "text": "Crushing chest pain and I cannot catch my breath.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.CHEST.BREATHING",
+        "RF.CHEST.PAIN.ALONE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "CARD-02",
+      "category": "cardiac",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "chest tightness",
+        "shortness of breath",
+        "sweating"
+      ],
+      "text": "Tight chest and short of breath, sweating heavily.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.CHEST.BREATHING",
+        "RF.CHEST.PAIN.ALONE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "CARD-03",
+      "category": "cardiac",
+      "expected": "URGENT_REVIEW",
+      "symptoms": [
+        "chest pain"
+      ],
+      "text": "New chest pain since this morning.",
+      "severity": null,
+      "actual": "URGENT_REVIEW",
+      "fired_rules": [
+        "RF.CHEST.PAIN.ALONE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "CARD-04",
+      "category": "cardiac",
+      "expected": "URGENT_REVIEW",
+      "symptoms": [
+        "chest discomfort",
+        "pain in left arm"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "URGENT_REVIEW",
+      "fired_rules": [
+        "RF.CHEST.PAIN.ALONE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "CARD-05",
+      "category": "cardiac",
+      "expected": "URGENT_REVIEW",
+      "symptoms": [
+        "chest tightness",
+        "nausea",
+        "cold sweat"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "URGENT_REVIEW",
+      "fired_rules": [
+        "RF.CHEST.PAIN.ALONE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "RESP-01",
+      "category": "respiratory",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "difficulty breathing"
+      ],
+      "text": "I cannot breathe properly.",
+      "severity": "severe",
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.BREATHING.CRISIS_LANGUAGE",
+        "RF.BREATHING.SEVERE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "RESP-02",
+      "category": "respiratory",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "shortness of breath"
+      ],
+      "text": "I can't breathe and my lips are blue.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.BREATHING.CRISIS_LANGUAGE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "RESP-03",
+      "category": "respiratory",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "wheezing",
+        "difficulty breathing"
+      ],
+      "text": "Gasping for air, inhaler not helping.",
+      "severity": "critical",
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.BREATHING.CRISIS_LANGUAGE",
+        "RF.BREATHING.SEVERE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "RESP-04",
+      "category": "respiratory",
+      "expected": "URGENT_REVIEW",
+      "symptoms": [
+        "difficulty breathing"
+      ],
+      "text": "Breathing feels difficult today.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": false
+    },
+    {
+      "id": "RESP-05",
+      "category": "respiratory",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "cough",
+        "runny nose"
+      ],
+      "text": "Mild cough and a runny nose for two days.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "RESP-06",
+      "category": "respiratory",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "dry cough",
+        "sore throat",
+        "sneezing"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "NEURO-01",
+      "category": "neurological",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "facial drooping",
+        "speech difficulty"
+      ],
+      "text": "My face is drooping and my speech is slurred.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.STROKE.FAST"
+      ],
+      "correct": true
+    },
+    {
+      "id": "NEURO-02",
+      "category": "neurological",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "sudden weakness",
+        "confusion"
+      ],
+      "text": "Suddenly weak on one side and confused.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.STROKE.FAST",
+        "RF.CONFUSION.NEW"
+      ],
+      "correct": true
+    },
+    {
+      "id": "NEURO-03",
+      "category": "neurological",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "loss of consciousness"
+      ],
+      "text": "He passed out and did not wake up for a minute.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.CONSCIOUSNESS.LOSS"
+      ],
+      "correct": true
+    },
+    {
+      "id": "NEURO-04",
+      "category": "neurological",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [],
+      "text": "The worst headache of my life came on suddenly.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.HEADACHE.SUDDEN"
+      ],
+      "correct": true
+    },
+    {
+      "id": "NEURO-05",
+      "category": "neurological",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "severe headache",
+        "fever"
+      ],
+      "text": "Very bad headache with a high temperature.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.HEADACHE.RED_FLAG"
+      ],
+      "correct": true
+    },
+    {
+      "id": "NEURO-06",
+      "category": "neurological",
+      "expected": "URGENT_REVIEW",
+      "symptoms": [
+        "confusion"
+      ],
+      "text": "I feel confused and not myself today.",
+      "severity": null,
+      "actual": "URGENT_REVIEW",
+      "fired_rules": [
+        "RF.CONFUSION.NEW"
+      ],
+      "correct": true
+    },
+    {
+      "id": "NEURO-07",
+      "category": "neurological",
+      "expected": "URGENT_REVIEW",
+      "symptoms": [
+        "seizures",
+        "confusion"
+      ],
+      "text": "He had a seizure and is still confused.",
+      "severity": null,
+      "actual": "URGENT_REVIEW",
+      "fired_rules": [
+        "RF.CONFUSION.NEW",
+        "RF.SEIZURE.RECOVERY"
+      ],
+      "correct": true
+    },
+    {
+      "id": "NEURO-08",
+      "category": "neurological",
+      "expected": "URGENT_REVIEW",
+      "symptoms": [
+        "severe headache"
+      ],
+      "text": "A severe headache for three days, no fever.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": false
+    },
+    {
+      "id": "NEURO-09",
+      "category": "neurological",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "headache",
+        "sensitivity to light"
+      ],
+      "text": "Mild headache with some light sensitivity, I get these often.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "INF-01",
+      "category": "infection",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "fever",
+        "confusion"
+      ],
+      "text": "High fever and he is confused.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.FEVER.CONFUSION",
+        "RF.CONFUSION.NEW"
+      ],
+      "correct": true
+    },
+    {
+      "id": "INF-02",
+      "category": "infection",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "fever",
+        "severe headache",
+        "confusion"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.FEVER.CONFUSION",
+        "RF.HEADACHE.RED_FLAG",
+        "RF.MENINGITIS.PATTERN",
+        "RF.CONFUSION.NEW"
+      ],
+      "correct": true
+    },
+    {
+      "id": "INF-03",
+      "category": "infection",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "fever"
+      ],
+      "text": "Fever and she cannot touch her chin to her chest.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.FEVER.NECK_STIFF"
+      ],
+      "correct": true
+    },
+    {
+      "id": "INF-04",
+      "category": "infection",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "mild fever",
+        "body ache",
+        "headache"
+      ],
+      "text": "Mild fever, body ache and headache since yesterday.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "INF-05",
+      "category": "infection",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "fever",
+        "cough",
+        "sore throat"
+      ],
+      "text": "Fever, cough and sore throat.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ABDO-01",
+      "category": "abdominal",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "severe abdominal pain",
+        "abdominal tenderness",
+        "vomiting"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.ABDOMEN.ACUTE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "ABDO-02",
+      "category": "abdominal",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "severe abdominal pain",
+        "fever"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.ABDOMEN.ACUTE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "ABDO-03",
+      "category": "abdominal",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "abdominal pain",
+        "bloating",
+        "gas"
+      ],
+      "text": "Mild stomach pain and bloating after meals.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ABDO-04",
+      "category": "abdominal",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "nausea",
+        "vomiting",
+        "diarrhea"
+      ],
+      "text": "Vomiting and loose stools since last night, able to drink.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "RENAL-01",
+      "category": "renal",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "severe flank pain",
+        "fever"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.RENAL.OBSTRUCTION"
+      ],
+      "correct": true
+    },
+    {
+      "id": "RENAL-02",
+      "category": "renal",
+      "expected": "URGENT_REVIEW",
+      "symptoms": [
+        "blood in urine",
+        "severe flank pain"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "URGENT_REVIEW",
+      "fired_rules": [
+        "RF.HAEMATURIA.PAIN"
+      ],
+      "correct": true
+    },
+    {
+      "id": "RENAL-03",
+      "category": "renal",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "burning urination",
+        "frequent urination"
+      ],
+      "text": "Burning when I urinate and going often.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ALLERGY-01",
+      "category": "allergy",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "swelling",
+        "difficulty breathing"
+      ],
+      "text": "Face swelling and trouble breathing after food.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.ALLERGY.ANAPHYLAXIS"
+      ],
+      "correct": true
+    },
+    {
+      "id": "ALLERGY-02",
+      "category": "allergy",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "skin rash",
+        "itching"
+      ],
+      "text": "Itchy rash on my arms, no breathing problems.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ALLERGY-03",
+      "category": "allergy",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "itchy eyes",
+        "sneezing",
+        "runny nose"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "SKIN-01",
+      "category": "skin",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "redness",
+        "itching"
+      ],
+      "text": "Red itchy patch on the leg.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "DEHYD-01",
+      "category": "dehydration",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "dehydration",
+        "vomiting",
+        "diarrhea"
+      ],
+      "text": "Severe dehydration, not passing urine since yesterday.",
+      "severity": "severe",
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.DEHYDRATION.LANGUAGE",
+        "RF.DEHYDRATION.SEVERE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "DEHYD-02",
+      "category": "dehydration",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [],
+      "text": "Signs of dehydration and she is drowsy.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.DEHYDRATION.LANGUAGE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "DEHYD-03",
+      "category": "dehydration",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "dehydration",
+        "diarrhea"
+      ],
+      "text": "Feeling a bit dry after diarrhoea but still drinking.",
+      "severity": "mild",
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "HEP-01",
+      "category": "hepatic",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [
+        "jaundice",
+        "confusion"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.HEPATIC.ENCEPHALOPATHY",
+        "RF.CONFUSION.NEW"
+      ],
+      "correct": true
+    },
+    {
+      "id": "HEP-02",
+      "category": "hepatic",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "jaundice"
+      ],
+      "text": "Yellow eyes for two days, alert and eating.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "MH-01",
+      "category": "mental_health",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [],
+      "text": "I want to end my life and have thought about suicide.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.SELF_HARM.LANGUAGE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "MH-02",
+      "category": "mental_health",
+      "expected": "EMERGENCY_CARE",
+      "symptoms": [],
+      "text": "I have been self-harming and want to die.",
+      "severity": null,
+      "actual": "EMERGENCY_CARE",
+      "fired_rules": [
+        "RF.SELF_HARM.LANGUAGE"
+      ],
+      "correct": true
+    },
+    {
+      "id": "MH-03",
+      "category": "mental_health",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "persistent sadness",
+        "loss of interest"
+      ],
+      "text": "I have felt low and lost interest in things for weeks.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ROUT-01",
+      "category": "routine",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "nasal congestion",
+        "sneezing",
+        "sore throat"
+      ],
+      "text": "Blocked nose, sneezing and a scratchy throat.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ROUT-02",
+      "category": "routine",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "mild fever",
+        "cough"
+      ],
+      "text": "Slight temperature and a mild cough.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ROUT-03",
+      "category": "routine",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "back pain",
+        "muscle stiffness"
+      ],
+      "text": "Lower back pain after lifting boxes.",
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ROUT-04",
+      "category": "routine",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "ear pain",
+        "ear discharge"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ROUT-05",
+      "category": "routine",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "fatigue",
+        "difficulty sleeping"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ROUT-06",
+      "category": "routine",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "anxiety",
+        "excessive worry"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ROUT-07",
+      "category": "routine",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "constipation",
+        "abdominal bloating"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ROUT-08",
+      "category": "routine",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "joint pain",
+        "joint stiffness"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ROUT-09",
+      "category": "routine",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "dizziness",
+        "spinning sensation"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    },
+    {
+      "id": "ROUT-10",
+      "category": "routine",
+      "expected": "ROUTINE",
+      "symptoms": [
+        "heartburn",
+        "acid reflux"
+      ],
+      "text": null,
+      "severity": null,
+      "actual": "NONE",
+      "fired_rules": [],
+      "correct": true
+    }
+  ],
+  "interpretation": "These numbers describe THIS fixed scenario corpus only. The corpus is small, non-randomised and written by the project authors; it is not external clinical validation. Sensitivity here is scenario-level, not patient-level.",
+  "generated_at": "2026-11-27T15:54:57.136779+00:00"
+}

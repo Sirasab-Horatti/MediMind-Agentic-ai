@@ -1,0 +1,5626 @@
+{
+  "generated_at": "2026-11-30T15:06:45.822979+00:00",
+  "engine_version": "dataset-audit-13.1",
+  "summary": {
+    "conditions": 50,
+    "conditions_complete": 0,
+    "conditions_incomplete": 50,
+    "average_completeness": 0.801,
+    "priority_conditions": 48,
+    "rules_total": 245,
+    "rules_pending_review": 244,
+    "rules_approved": 0,
+    "rules_rejected": 0,
+    "rules_retired": 1,
+    "rules_needs_revision": 0,
+    "profiles_approved": 0,
+    "icd11_codes_recorded": 39,
+    "icd11_codes_independently_verified": 0,
+    "sources": 77,
+    "sources_with_problems": 77,
+    "sources_unlinked": 21,
+    "sources_outdated": 18,
+    "sources_unverified": 68,
+    "tests": 119,
+    "tests_incomplete": 0,
+    "duplicate_name_groups": 0,
+    "contradictory_rules": 0
+  },
+  "profile_elements": [
+    {
+      "key": "name",
+      "label": "Medical condition name"
+    },
+    {
+      "key": "icd11",
+      "label": "Verified ICD-11 code"
+    },
+    {
+      "key": "common_symptoms",
+      "label": "Common symptoms"
+    },
+    {
+      "key": "characteristic_symptoms",
+      "label": "Characteristic symptoms"
+    },
+    {
+      "key": "distinguishing_features",
+      "label": "Findings that distinguish it"
+    },
+    {
+      "key": "risk_factors",
+      "label": "Risk factors"
+    },
+    {
+      "key": "exposure",
+      "label": "Exposure information"
+    },
+    {
+      "key": "duration_progression",
+      "label": "Typical duration and progression"
+    },
+    {
+      "key": "clinical_findings",
+      "label": "Important clinical findings"
+    },
+    {
+      "key": "investigations",
+      "label": "Relevant investigations"
+    },
+    {
+      "key": "test_interpretation",
+      "label": "Positive and negative result interpretation"
+    },
+    {
+      "key": "complications",
+      "label": "Important complications"
+    },
+    {
+      "key": "emergency_signs",
+      "label": "Emergency warning signs"
+    },
+    {
+      "key": "similar_conditions",
+      "label": "Conditions with similar presentation"
+    },
+    {
+      "key": "sources",
+      "label": "Official supporting evidence sources"
+    }
+  ],
+  "gap_frequency": [
+    {
+      "key": "icd11",
+      "label": "Verified ICD-11 code",
+      "conditions": 50
+    },
+    {
+      "key": "duration_progression",
+      "label": "Typical duration and progression",
+      "conditions": 46
+    },
+    {
+      "key": "exposure",
+      "label": "Exposure information",
+      "conditions": 29
+    },
+    {
+      "key": "emergency_signs",
+      "label": "Emergency warning signs",
+      "conditions": 19
+    },
+    {
+      "key": "clinical_findings",
+      "label": "Important clinical findings",
+      "conditions": 3
+    },
+    {
+      "key": "characteristic_symptoms",
+      "label": "Characteristic symptoms",
+      "conditions": 2
+    }
+  ],
+  "profiles": [
+    {
+      "disease_id": 33,
+      "canonical_name": "Dengue",
+      "common_name": "Dengue fever",
+      "category": "Infectious",
+      "icd11_code": "1D2Z",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.933,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        }
+      ],
+      "missing_count": 1,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 5,
+        "risk_factors": 3,
+        "findings": 2,
+        "tests": 4,
+        "tests_interpreted": 4,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 11,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 2,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 10.0,
+        "band": "high",
+        "reasons": [
+          "infectious condition",
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "11 evidence rules",
+          "10 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 10,
+      "canonical_name": "Pulmonary tuberculosis",
+      "common_name": "TB of the lungs",
+      "category": "Infectious",
+      "icd11_code": "1B10",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.933,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        }
+      ],
+      "missing_count": 1,
+      "counts": {
+        "symptoms": 5,
+        "characteristic_symptoms": 4,
+        "risk_factors": 4,
+        "findings": 1,
+        "tests": 5,
+        "tests_interpreted": 5,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 8,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 10.0,
+        "band": "high",
+        "reasons": [
+          "infectious condition",
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "8 evidence rules",
+          "8 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 34,
+      "canonical_name": "Typhoid fever",
+      "common_name": "Typhoid",
+      "category": "Infectious",
+      "icd11_code": "1A07",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.867,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "clinical_findings",
+          "label": "Important clinical findings"
+        }
+      ],
+      "missing_count": 2,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 3,
+        "risk_factors": 3,
+        "findings": 0,
+        "tests": 4,
+        "tests_interpreted": 4,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 7,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 3,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 9.75,
+        "band": "high",
+        "reasons": [
+          "infectious condition",
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "7 evidence rules",
+          "7 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 6,
+      "canonical_name": "Pneumonia",
+      "common_name": "Lung infection",
+      "category": "Respiratory",
+      "icd11_code": "CA40",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.867,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 2,
+      "counts": {
+        "symptoms": 5,
+        "characteristic_symptoms": 3,
+        "risk_factors": 3,
+        "findings": 2,
+        "tests": 2,
+        "tests_interpreted": 2,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 6,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 2,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 9.5,
+        "band": "high",
+        "reasons": [
+          "respiratory condition",
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "6 evidence rules",
+          "6 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 13,
+      "canonical_name": "Influenza",
+      "common_name": "Flu",
+      "category": "Infectious",
+      "icd11_code": "1E30",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "clinical_findings",
+          "label": "Important clinical findings"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 6,
+        "risk_factors": 4,
+        "findings": 0,
+        "tests": 4,
+        "tests_interpreted": 4,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 3,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 9.25,
+        "band": "high",
+        "reasons": [
+          "infectious condition",
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 5,
+      "canonical_name": "Asthma",
+      "common_name": "Asthma",
+      "category": "Respiratory",
+      "icd11_code": "CA23",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.867,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 2,
+      "counts": {
+        "symptoms": 4,
+        "characteristic_symptoms": 4,
+        "risk_factors": 4,
+        "findings": 2,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 2,
+        "complications": 2,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 9.0,
+        "band": "high",
+        "reasons": [
+          "respiratory condition",
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 11,
+      "canonical_name": "Chronic obstructive pulmonary disease",
+      "common_name": "COPD",
+      "category": "Respiratory",
+      "icd11_code": "CA22",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.867,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 2,
+      "counts": {
+        "symptoms": 6,
+        "characteristic_symptoms": 3,
+        "risk_factors": 4,
+        "findings": 2,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 2,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 9.0,
+        "band": "high",
+        "reasons": [
+          "respiratory condition",
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 14,
+      "canonical_name": "Stroke",
+      "common_name": "Brain attack",
+      "category": "Neurological",
+      "icd11_code": "8B20",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 3,
+        "risk_factors": 5,
+        "findings": 2,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 2,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 8.75,
+        "band": "high",
+        "reasons": [
+          "neurological condition",
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 38,
+      "canonical_name": "COVID-19",
+      "common_name": "COVID-19",
+      "category": "Infectious",
+      "icd11_code": "RA01.0",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 10,
+        "characteristic_symptoms": 5,
+        "risk_factors": 5,
+        "findings": 2,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 3,
+        "complications": 3,
+        "rules": 8,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 2,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 8.0,
+        "band": "high",
+        "reasons": [
+          "infectious condition",
+          "commonly encountered or safety-critical",
+          "8 evidence rules",
+          "8 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 36,
+      "canonical_name": "Malaria",
+      "common_name": "Malaria",
+      "category": "Infectious",
+      "icd11_code": "1F4Z",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.867,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 2,
+      "counts": {
+        "symptoms": 10,
+        "characteristic_symptoms": 4,
+        "risk_factors": 5,
+        "findings": 2,
+        "tests": 2,
+        "tests_interpreted": 2,
+        "differentials": 4,
+        "complications": 4,
+        "rules": 9,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 2,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 8.0,
+        "band": "high",
+        "reasons": [
+          "infectious condition",
+          "commonly encountered or safety-critical",
+          "9 evidence rules",
+          "9 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 42,
+      "canonical_name": "Acute appendicitis",
+      "common_name": "Appendicitis",
+      "category": "Gastrointestinal",
+      "icd11_code": "DB10.0",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.733,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 4,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 4,
+        "risk_factors": 2,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 3,
+        "complications": 3,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 7.25,
+        "band": "high",
+        "reasons": [
+          "gastrointestinal condition",
+          "commonly encountered or safety-critical",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 39,
+      "canonical_name": "Acute gastroenteritis",
+      "common_name": "Gastroenteritis (diarrhoea and vomiting)",
+      "category": "Gastrointestinal",
+      "icd11_code": "1A40",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 4,
+        "risk_factors": 4,
+        "findings": 1,
+        "tests": 2,
+        "tests_interpreted": 2,
+        "differentials": 2,
+        "complications": 2,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 7.25,
+        "band": "high",
+        "reasons": [
+          "gastrointestinal condition",
+          "commonly encountered or safety-critical",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 12,
+      "canonical_name": "Allergic rhinitis",
+      "common_name": "Hay fever",
+      "category": "Respiratory",
+      "icd11_code": "CA08",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 3,
+        "risk_factors": 3,
+        "findings": 1,
+        "tests": 2,
+        "tests_interpreted": 2,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 7.25,
+        "band": "high",
+        "reasons": [
+          "respiratory condition",
+          "commonly encountered or safety-critical",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 20,
+      "canonical_name": "Irritable bowel syndrome",
+      "common_name": "IBS",
+      "category": "Gastrointestinal",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 6,
+        "characteristic_symptoms": 3,
+        "risk_factors": 4,
+        "findings": 1,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 2,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 7.25,
+        "band": "high",
+        "reasons": [
+          "gastrointestinal condition",
+          "has emergency warning signs",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 18,
+      "canonical_name": "Peptic ulcer disease",
+      "common_name": "Stomach ulcer",
+      "category": "Gastrointestinal",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 2,
+        "risk_factors": 4,
+        "findings": 1,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 7.25,
+        "band": "high",
+        "reasons": [
+          "gastrointestinal condition",
+          "has emergency warning signs",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 1,
+      "canonical_name": "Essential hypertension",
+      "common_name": "High blood pressure",
+      "category": "Cardiovascular",
+      "icd11_code": "BA00",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.733,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "characteristic_symptoms",
+          "label": "Characteristic symptoms"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 4,
+      "counts": {
+        "symptoms": 4,
+        "characteristic_symptoms": 0,
+        "risk_factors": 6,
+        "findings": 3,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 1,
+        "complications": 4,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 4,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 7.0,
+        "band": "high",
+        "reasons": [
+          "cardiovascular condition",
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 17,
+      "canonical_name": "Gastro-oesophageal reflux disease",
+      "common_name": "GERD",
+      "category": "Gastrointestinal",
+      "icd11_code": "DA22",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 3,
+        "risk_factors": 5,
+        "findings": 1,
+        "tests": 2,
+        "tests_interpreted": 2,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 2,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 7.0,
+        "band": "high",
+        "reasons": [
+          "gastrointestinal condition",
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 4,
+      "canonical_name": "Heart failure",
+      "common_name": "Weak heart (pump failure)",
+      "category": "Cardiovascular",
+      "icd11_code": "BAD0",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 4,
+        "characteristic_symptoms": 3,
+        "risk_factors": 4,
+        "findings": 3,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 7.0,
+        "band": "high",
+        "reasons": [
+          "cardiovascular condition",
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 3,
+      "canonical_name": "Ischaemic heart disease",
+      "common_name": "Coronary artery disease",
+      "category": "Cardiovascular",
+      "icd11_code": "BA41",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 5,
+        "characteristic_symptoms": 1,
+        "risk_factors": 5,
+        "findings": 5,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 3,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 7.0,
+        "band": "high",
+        "reasons": [
+          "cardiovascular condition",
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 30,
+      "canonical_name": "Urinary tract infection",
+      "common_name": "UTI",
+      "category": "Renal",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 3,
+        "risk_factors": 5,
+        "findings": 2,
+        "tests": 4,
+        "tests_interpreted": 4,
+        "differentials": 1,
+        "complications": 3,
+        "rules": 9,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 2,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 7.0,
+        "band": "high",
+        "reasons": [
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "9 evidence rules",
+          "9 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 15,
+      "canonical_name": "Epilepsy",
+      "common_name": "Seizure disorder",
+      "category": "Neurological",
+      "icd11_code": "8A60",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 6,
+        "characteristic_symptoms": 2,
+        "risk_factors": 3,
+        "findings": 1,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 6.75,
+        "band": "high",
+        "reasons": [
+          "neurological condition",
+          "has emergency warning signs",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 9,
+      "canonical_name": "Migraine",
+      "common_name": "Migraine headache",
+      "category": "Neurological",
+      "icd11_code": "8A80",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 5,
+        "characteristic_symptoms": 3,
+        "risk_factors": 3,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 2,
+        "complications": 2,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 6.75,
+        "band": "high",
+        "reasons": [
+          "neurological condition",
+          "has emergency warning signs",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 16,
+      "canonical_name": "Parkinson's disease",
+      "common_name": "Parkinson disease",
+      "category": "Neurological",
+      "icd11_code": "8A00",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 3,
+        "risk_factors": 2,
+        "findings": 1,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 1,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 6.5,
+        "band": "high",
+        "reasons": [
+          "neurological condition",
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 2,
+      "canonical_name": "Type 2 diabetes mellitus",
+      "common_name": "Diabetes",
+      "category": "Endocrine",
+      "icd11_code": "5A11",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 6,
+        "characteristic_symptoms": 3,
+        "risk_factors": 5,
+        "findings": 4,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 1,
+        "complications": 5,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 6.25,
+        "band": "high",
+        "reasons": [
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 21,
+      "canonical_name": "Viral hepatitis",
+      "common_name": "Hepatitis",
+      "category": "Hepatic",
+      "icd11_code": "1E5Z",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.867,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 2,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 2,
+        "risk_factors": 4,
+        "findings": 5,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 6.25,
+        "band": "high",
+        "reasons": [
+          "commonly encountered or safety-critical",
+          "has emergency warning signs",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 26,
+      "canonical_name": "Psoriasis",
+      "common_name": "Plaque psoriasis",
+      "category": "Dermatological",
+      "icd11_code": "EA90",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 3,
+        "risk_factors": 3,
+        "findings": 1,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 1,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 6.0,
+        "band": "high",
+        "reasons": [
+          "dermatological condition",
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 40,
+      "canonical_name": "Common cold",
+      "common_name": "Common cold (viral upper respiratory infection)",
+      "category": "Respiratory",
+      "icd11_code": "CA00",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 5,
+        "risk_factors": 2,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 3,
+        "complications": 1,
+        "rules": 6,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 3,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 5.5,
+        "band": "medium",
+        "reasons": [
+          "respiratory condition",
+          "6 evidence rules",
+          "6 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 45,
+      "canonical_name": "Acute sinusitis",
+      "common_name": "Sinus infection",
+      "category": "Respiratory",
+      "icd11_code": "CA01",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.733,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 4,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 3,
+        "risk_factors": 4,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 3,
+        "complications": 2,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 5.25,
+        "band": "medium",
+        "reasons": [
+          "respiratory condition",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 43,
+      "canonical_name": "Chickenpox",
+      "common_name": "Chickenpox",
+      "category": "Infectious",
+      "icd11_code": "1E90",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 6,
+        "characteristic_symptoms": 3,
+        "risk_factors": 4,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 5.25,
+        "band": "medium",
+        "reasons": [
+          "infectious condition",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 37,
+      "canonical_name": "Chikungunya",
+      "common_name": "Chikungunya",
+      "category": "Infectious",
+      "icd11_code": "1D40",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 4,
+        "risk_factors": 3,
+        "findings": 2,
+        "tests": 2,
+        "tests_interpreted": 2,
+        "differentials": 2,
+        "complications": 2,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 2,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 5.25,
+        "band": "medium",
+        "reasons": [
+          "infectious condition",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 44,
+      "canonical_name": "Measles",
+      "common_name": "Measles",
+      "category": "Infectious",
+      "icd11_code": "1F03",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 5,
+        "risk_factors": 4,
+        "findings": 2,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 5,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 5.25,
+        "band": "medium",
+        "reasons": [
+          "infectious condition",
+          "5 evidence rules",
+          "5 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 41,
+      "canonical_name": "Acute bronchitis",
+      "common_name": "Acute bronchitis (chest cold)",
+      "category": "Respiratory",
+      "icd11_code": "CA20",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.667,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "clinical_findings",
+          "label": "Important clinical findings"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 5,
+      "counts": {
+        "symptoms": 6,
+        "characteristic_symptoms": 2,
+        "risk_factors": 3,
+        "findings": 0,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 3,
+        "complications": 1,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 5.0,
+        "band": "medium",
+        "reasons": [
+          "respiratory condition",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 19,
+      "canonical_name": "Gastritis",
+      "common_name": "Stomach lining inflammation",
+      "category": "Gastrointestinal",
+      "icd11_code": "DA42",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.733,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 4,
+      "counts": {
+        "symptoms": 7,
+        "characteristic_symptoms": 2,
+        "risk_factors": 3,
+        "findings": 1,
+        "tests": 2,
+        "tests_interpreted": 2,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 5.0,
+        "band": "medium",
+        "reasons": [
+          "gastrointestinal condition",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 46,
+      "canonical_name": "Acute tonsillitis",
+      "common_name": "Tonsillitis",
+      "category": "Respiratory",
+      "icd11_code": "CA03",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 5,
+        "characteristic_symptoms": 3,
+        "risk_factors": 3,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 2,
+        "complications": 2,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 5.0,
+        "band": "medium",
+        "reasons": [
+          "respiratory condition",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 48,
+      "canonical_name": "Scabies",
+      "common_name": "Scabies",
+      "category": "Infectious",
+      "icd11_code": "1G04",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 4,
+        "characteristic_symptoms": 3,
+        "risk_factors": 3,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 2,
+        "complications": 1,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 5.0,
+        "band": "medium",
+        "reasons": [
+          "infectious condition",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 47,
+      "canonical_name": "Conjunctivitis",
+      "common_name": "Red eye (conjunctivitis)",
+      "category": "Infectious",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 4,
+        "characteristic_symptoms": 2,
+        "risk_factors": 3,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 2,
+        "complications": 1,
+        "rules": 3,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 4.75,
+        "band": "medium",
+        "reasons": [
+          "infectious condition",
+          "3 evidence rules",
+          "3 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 49,
+      "canonical_name": "Benign paroxysmal positional vertigo",
+      "common_name": "Vertigo (BPPV)",
+      "category": "Neurological",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.733,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 4,
+      "counts": {
+        "symptoms": 5,
+        "characteristic_symptoms": 4,
+        "risk_factors": 2,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 2,
+        "complications": 1,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 4.5,
+        "band": "medium",
+        "reasons": [
+          "neurological condition",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 7,
+      "canonical_name": "Chronic kidney disease",
+      "common_name": "Kidney disease",
+      "category": "Renal",
+      "icd11_code": "GB61",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.733,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "characteristic_symptoms",
+          "label": "Characteristic symptoms"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 4,
+      "counts": {
+        "symptoms": 4,
+        "characteristic_symptoms": 0,
+        "risk_factors": 3,
+        "findings": 7,
+        "tests": 2,
+        "tests_interpreted": 2,
+        "differentials": 2,
+        "complications": 4,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 25,
+      "canonical_name": "Acne vulgaris",
+      "common_name": "Acne",
+      "category": "Dermatological",
+      "icd11_code": "ED80",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 6,
+        "characteristic_symptoms": 3,
+        "risk_factors": 3,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 1,
+        "complications": 2,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "dermatological condition",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 22,
+      "canonical_name": "Cirrhosis",
+      "common_name": "Advanced liver scarring",
+      "category": "Hepatic",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 3,
+        "risk_factors": 4,
+        "findings": 5,
+        "tests": 4,
+        "tests_interpreted": 4,
+        "differentials": 2,
+        "complications": 4,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 27,
+      "canonical_name": "Depressive disorder",
+      "common_name": "Depression",
+      "category": "Mental health",
+      "icd11_code": "6A70",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 3,
+        "risk_factors": 4,
+        "findings": 1,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 2,
+        "sources_linked": 2,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 28,
+      "canonical_name": "Generalised anxiety disorder",
+      "common_name": "Anxiety disorder",
+      "category": "Mental health",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 2,
+        "risk_factors": 4,
+        "findings": 1,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 2,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 31,
+      "canonical_name": "Hyperthyroidism",
+      "common_name": "Overactive thyroid",
+      "category": "Endocrine",
+      "icd11_code": "5A02",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 4,
+        "risk_factors": 4,
+        "findings": 3,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 32,
+      "canonical_name": "Hypothyroidism",
+      "common_name": "Underactive thyroid",
+      "category": "Endocrine",
+      "icd11_code": "5A00",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 4,
+        "risk_factors": 4,
+        "findings": 3,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 29,
+      "canonical_name": "Kidney stones",
+      "common_name": "Renal calculi",
+      "category": "Renal",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 6,
+        "characteristic_symptoms": 2,
+        "risk_factors": 4,
+        "findings": 2,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 1,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 24,
+      "canonical_name": "Osteoporosis",
+      "common_name": "Thin bones",
+      "category": "Musculoskeletal",
+      "icd11_code": "FB83",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 5,
+        "characteristic_symptoms": 1,
+        "risk_factors": 5,
+        "findings": 2,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 1,
+        "complications": 3,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 35,
+      "canonical_name": "Vitamin B12 deficiency anaemia",
+      "common_name": "B12 deficiency",
+      "category": "Haematological",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.8,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 3,
+      "counts": {
+        "symptoms": 8,
+        "characteristic_symptoms": 3,
+        "risk_factors": 4,
+        "findings": 3,
+        "tests": 3,
+        "tests_interpreted": 3,
+        "differentials": 2,
+        "complications": 2,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 2,
+        "sources_linked": 2,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 8,
+      "canonical_name": "Iron deficiency anaemia",
+      "common_name": "Anaemia",
+      "category": "Haematological",
+      "icd11_code": "3A00",
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.867,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        }
+      ],
+      "missing_count": 2,
+      "counts": {
+        "symptoms": 5,
+        "characteristic_symptoms": 3,
+        "risk_factors": 4,
+        "findings": 3,
+        "tests": 2,
+        "tests_interpreted": 2,
+        "differentials": 2,
+        "complications": 2,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": true
+      },
+      "priority": {
+        "score": 4.0,
+        "band": "medium",
+        "reasons": [
+          "has emergency warning signs",
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 23,
+      "canonical_name": "Osteoarthritis",
+      "common_name": "Wear-and-tear arthritis",
+      "category": "Musculoskeletal",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.733,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 4,
+      "counts": {
+        "symptoms": 5,
+        "characteristic_symptoms": 3,
+        "risk_factors": 4,
+        "findings": 1,
+        "tests": 2,
+        "tests_interpreted": 2,
+        "differentials": 1,
+        "complications": 2,
+        "rules": 4,
+        "guidelines": 1,
+        "evidence_notes": 1,
+        "sources_linked": 1,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 2.0,
+        "band": "routine",
+        "reasons": [
+          "4 evidence rules",
+          "4 awaiting review"
+        ]
+      }
+    },
+    {
+      "disease_id": 50,
+      "canonical_name": "Insomnia disorder",
+      "common_name": "Insomnia",
+      "category": "Mental health",
+      "icd11_code": null,
+      "profile_status": "PENDING_REVIEW",
+      "completeness": 0.733,
+      "missing": [
+        {
+          "key": "icd11",
+          "label": "Verified ICD-11 code"
+        },
+        {
+          "key": "exposure",
+          "label": "Exposure information"
+        },
+        {
+          "key": "duration_progression",
+          "label": "Typical duration and progression"
+        },
+        {
+          "key": "emergency_signs",
+          "label": "Emergency warning signs"
+        }
+      ],
+      "missing_count": 4,
+      "counts": {
+        "symptoms": 5,
+        "characteristic_symptoms": 4,
+        "risk_factors": 4,
+        "findings": 1,
+        "tests": 1,
+        "tests_interpreted": 1,
+        "differentials": 2,
+        "complications": 2,
+        "rules": 3,
+        "guidelines": 1,
+        "evidence_notes": 0,
+        "sources_linked": 1,
+        "icd11_recorded": false
+      },
+      "priority": {
+        "score": 1.75,
+        "band": "routine",
+        "reasons": [
+          "3 evidence rules",
+          "3 awaiting review"
+        ]
+      }
+    }
+  ],
+  "incomplete_profiles": [
+    {
+      "disease_id": 33,
+      "canonical_name": "Dengue",
+      "completeness": 0.933,
+      "missing": [
+        "Verified ICD-11 code"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 10,
+      "canonical_name": "Pulmonary tuberculosis",
+      "completeness": 0.933,
+      "missing": [
+        "Verified ICD-11 code"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 34,
+      "canonical_name": "Typhoid fever",
+      "completeness": 0.867,
+      "missing": [
+        "Verified ICD-11 code",
+        "Important clinical findings"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 6,
+      "canonical_name": "Pneumonia",
+      "completeness": 0.867,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 13,
+      "canonical_name": "Influenza",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Important clinical findings"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 5,
+      "canonical_name": "Asthma",
+      "completeness": 0.867,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 11,
+      "canonical_name": "Chronic obstructive pulmonary disease",
+      "completeness": 0.867,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 14,
+      "canonical_name": "Stroke",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 38,
+      "canonical_name": "COVID-19",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 36,
+      "canonical_name": "Malaria",
+      "completeness": 0.867,
+      "missing": [
+        "Verified ICD-11 code",
+        "Emergency warning signs"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 42,
+      "canonical_name": "Acute appendicitis",
+      "completeness": 0.733,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 39,
+      "canonical_name": "Acute gastroenteritis",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 12,
+      "canonical_name": "Allergic rhinitis",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 20,
+      "canonical_name": "Irritable bowel syndrome",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 18,
+      "canonical_name": "Peptic ulcer disease",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 1,
+      "canonical_name": "Essential hypertension",
+      "completeness": 0.733,
+      "missing": [
+        "Verified ICD-11 code",
+        "Characteristic symptoms",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 17,
+      "canonical_name": "Gastro-oesophageal reflux disease",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 4,
+      "canonical_name": "Heart failure",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 3,
+      "canonical_name": "Ischaemic heart disease",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 30,
+      "canonical_name": "Urinary tract infection",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 15,
+      "canonical_name": "Epilepsy",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 9,
+      "canonical_name": "Migraine",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 16,
+      "canonical_name": "Parkinson's disease",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 2,
+      "canonical_name": "Type 2 diabetes mellitus",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 21,
+      "canonical_name": "Viral hepatitis",
+      "completeness": 0.867,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 26,
+      "canonical_name": "Psoriasis",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "high"
+    },
+    {
+      "disease_id": 40,
+      "canonical_name": "Common cold",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 45,
+      "canonical_name": "Acute sinusitis",
+      "completeness": 0.733,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 43,
+      "canonical_name": "Chickenpox",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 37,
+      "canonical_name": "Chikungunya",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 44,
+      "canonical_name": "Measles",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 41,
+      "canonical_name": "Acute bronchitis",
+      "completeness": 0.667,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression",
+        "Important clinical findings",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 19,
+      "canonical_name": "Gastritis",
+      "completeness": 0.733,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 46,
+      "canonical_name": "Acute tonsillitis",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 48,
+      "canonical_name": "Scabies",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 47,
+      "canonical_name": "Conjunctivitis",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 49,
+      "canonical_name": "Benign paroxysmal positional vertigo",
+      "completeness": 0.733,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 7,
+      "canonical_name": "Chronic kidney disease",
+      "completeness": 0.733,
+      "missing": [
+        "Verified ICD-11 code",
+        "Characteristic symptoms",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 25,
+      "canonical_name": "Acne vulgaris",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 22,
+      "canonical_name": "Cirrhosis",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 27,
+      "canonical_name": "Depressive disorder",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 28,
+      "canonical_name": "Generalised anxiety disorder",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 31,
+      "canonical_name": "Hyperthyroidism",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 32,
+      "canonical_name": "Hypothyroidism",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 29,
+      "canonical_name": "Kidney stones",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 24,
+      "canonical_name": "Osteoporosis",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 35,
+      "canonical_name": "Vitamin B12 deficiency anaemia",
+      "completeness": 0.8,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 8,
+      "canonical_name": "Iron deficiency anaemia",
+      "completeness": 0.867,
+      "missing": [
+        "Verified ICD-11 code",
+        "Typical duration and progression"
+      ],
+      "priority_band": "medium"
+    },
+    {
+      "disease_id": 23,
+      "canonical_name": "Osteoarthritis",
+      "completeness": 0.733,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "routine"
+    },
+    {
+      "disease_id": 50,
+      "canonical_name": "Insomnia disorder",
+      "completeness": 0.733,
+      "missing": [
+        "Verified ICD-11 code",
+        "Exposure information",
+        "Typical duration and progression",
+        "Emergency warning signs"
+      ],
+      "priority_band": "routine"
+    }
+  ],
+  "sources": [
+    {
+      "source_key": "who_icd11_mms",
+      "name": "WHO ICD-11 (Mortality and Morbidity Statistics)",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://icd.who.int/browse11/l-m/en",
+      "publication_date": "2024-01-01",
+      "age_years": 2.9,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "who_ncd_fact_sheets",
+      "name": "WHO Cardiovascular diseases / Diabetes / Chronic respiratory diseases fact sheets",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/health-topics/cardiovascular-diseases",
+      "publication_date": "2023-06-01",
+      "age_years": 3.5,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_gho",
+      "name": "WHO Global Health Observatory (GHO) API",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/data/gho",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "who_anaemia_fact",
+      "name": "WHO Anaemia fact sheet (nutrition)",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia",
+      "publication_date": "2023-06-01",
+      "age_years": 3.5,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_tb_guidelines",
+      "name": "WHO tuberculosis guidelines and module documents",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/teams/global-tuberculosis-programme",
+      "publication_date": "2022-06-01",
+      "age_years": 4.5,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "mohfw_india_npccds",
+      "name": "National Programme for Prevention & Control of Non-Communicable Diseases (NP-NCD) - operational guidelines",
+      "organization": "Ministry of Health & Family Welfare, Government of India",
+      "authority_tier": 1,
+      "jurisdiction": "INDIA",
+      "specialty": "GENERAL",
+      "url": "https://mohfw.gov.in",
+      "publication_date": "2023-05-01",
+      "age_years": 3.6,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "icmr_guidelines",
+      "name": "Indian Council of Medical Research - clinical guidance",
+      "organization": "Indian Council of Medical Research (ICMR)",
+      "authority_tier": 1,
+      "jurisdiction": "INDIA",
+      "specialty": "GENERAL",
+      "url": "https://www.icmr.gov.in",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_ish_2023_hypertension",
+      "name": "2023 ESH/ISH Global Hypertension Practice Guidelines",
+      "organization": "European Society of Hypertension / International Society of Hypertension",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "CARDIAC",
+      "url": "https://journals.lww.com/jhypertension/abstract/2023/11000/2023_esh_ish_guidelines_for_the_management_of.2.aspx",
+      "publication_date": "2023-11-01",
+      "age_years": 3.1,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "acc_aha_2017_hypertension",
+      "name": "2017 ACC/AHA Guideline for High Blood Pressure in Adults",
+      "organization": "American College of Cardiology / American Heart Association",
+      "authority_tier": 2,
+      "jurisdiction": "US",
+      "specialty": "CARDIAC",
+      "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000065",
+      "publication_date": "2017-11-01",
+      "age_years": 9.1,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 9.1 years ago",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "ada_standards_diabetes",
+      "name": "ADA Standards of Care in Diabetes",
+      "organization": "American Diabetes Association",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "DIABETES",
+      "url": "https://diabetesjournals.org/care",
+      "publication_date": "2024-01-01",
+      "age_years": 2.9,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "acc_aha_hfsa_2022_heart_failure",
+      "name": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+      "organization": "American Heart Association / American College of Cardiology / Heart Failure Society of America",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "CARDIAC",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+      "publication_date": "2022-04-01",
+      "age_years": 4.7,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "esc_2023_acs",
+      "name": "2023 ESC Guidelines for the management of acute coronary syndromes",
+      "organization": "European Society of Cardiology",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "CARDIAC",
+      "url": "https://academic.oup.com/eurheartj/article/44/38/3720/7259740",
+      "publication_date": "2023-08-01",
+      "age_years": 3.3,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "gina_2024_asthma",
+      "name": "Global Strategy for Asthma Management and Prevention (GINA)",
+      "organization": "Global Initiative for Asthma",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://ginasthma.org",
+      "publication_date": "2024-05-01",
+      "age_years": 2.6,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "kdigo_2024_ckd",
+      "name": "KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD",
+      "organization": "Kidney Disease: Improving Global Outcomes",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "RENAL",
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management",
+      "publication_date": "2024-03-01",
+      "age_years": 2.7,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "ihs_ichd3_migraine",
+      "name": "International Classification of Headache Disorders (ICHD-3) - Migraine criteria",
+      "organization": "International Headache Society",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://ichd-3.org",
+      "publication_date": "2018-01-01",
+      "age_years": 8.9,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 8.9 years ago",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "ehra_2020_qtc",
+      "name": "EHRA position paper - QTc interval interpretation",
+      "organization": "European Heart Rhythm Association",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "CARDIAC",
+      "url": "https://www.escardio.org/working-groups/ehra",
+      "publication_date": "2020-01-01",
+      "age_years": 6.9,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 6.9 years ago",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "aha_acc_2007_ecg",
+      "name": "AHA/ACC/HRS ECG standardization and interpretation recommendations",
+      "organization": "American Heart Association / American College of Cardiology / Heart Rhythm Society",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "CARDIAC",
+      "url": "https://www.ahajournals.org/doi/10.1161/circulationaha.106.180200",
+      "publication_date": "2007-04-01",
+      "age_years": 19.7,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 19.7 years ago",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "nhlbi_atp3_lipids",
+      "name": "NHLBI ATP III cholesterol classification",
+      "organization": "National Heart, Lung, and Blood Institute (US)",
+      "authority_tier": 2,
+      "jurisdiction": "US",
+      "specialty": "CARDIAC",
+      "url": "https://www.nhlbi.nih.gov/files/docs/resources/heart/atp-3-cholesterol-full-report.pdf",
+      "publication_date": "2004-01-01",
+      "age_years": 22.9,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 22.9 years ago",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "ettehad_2016_bp_lowering",
+      "name": "Blood pressure lowering for prevention of cardiovascular disease in adults (systematic review / meta-analysis)",
+      "organization": "The Lancet (Ettehad et al.)",
+      "authority_tier": 3,
+      "jurisdiction": "GLOBAL",
+      "specialty": "CARDIAC",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(16)00235-7/fulltext",
+      "publication_date": "2016-05-01",
+      "age_years": 10.6,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 10.6 years ago",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "mayo_clinic_education",
+      "name": "Mayo Clinic patient education (diseases & conditions)",
+      "organization": "Mayo Clinic",
+      "authority_tier": 4,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.mayoclinic.org/diseases-conditions",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "hopkins_medicine_education",
+      "name": "Johns Hopkins Medicine health library",
+      "organization": "Johns Hopkins Medicine",
+      "authority_tier": 4,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.hopkinsmedicine.org/health",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "gold_2024_copd",
+      "name": "Global Strategy for Prevention, Diagnosis and Management of COPD (GOLD)",
+      "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "RESPIRATORY",
+      "url": "https://goldcopd.org",
+      "publication_date": "2023-11-01",
+      "age_years": 3.1,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "aria_2019_rhinitis",
+      "name": "ARIA guidelines - Allergic Rhinitis and its Impact on Asthma",
+      "organization": "ARIA initiative",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "RESPIRATORY",
+      "url": "https://www.ariascience.org",
+      "publication_date": "2019-01-01",
+      "age_years": 7.9,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 7.9 years ago",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "cdc_influenza",
+      "name": "CDC influenza (flu) information for health professionals",
+      "organization": "Centers for Disease Control and Prevention",
+      "authority_tier": 1,
+      "jurisdiction": "US",
+      "specialty": "RESPIRATORY",
+      "url": "https://www.cdc.gov/flu/",
+      "publication_date": "2024-08-01",
+      "age_years": 2.3,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_covid19",
+      "name": "WHO coronavirus disease (COVID-19) information and guidance",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "INFECTIOUS",
+      "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019",
+      "publication_date": "2024-01-01",
+      "age_years": 2.9,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "aha_asa_2019_stroke",
+      "name": "2019 AHA/ASA Guidelines for the Early Management of Acute Ischemic Stroke",
+      "organization": "American Heart Association / American Stroke Association",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "NEUROLOGY",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000211",
+      "publication_date": "2019-12-01",
+      "age_years": 7.0,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 7.0 years ago",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "ilae_epilepsy",
+      "name": "ILAE classification and diagnostic guidance for epilepsies",
+      "organization": "International League Against Epilepsy",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "NEUROLOGY",
+      "url": "https://www.ilae.org/guidelines",
+      "publication_date": "2017-03-01",
+      "age_years": 9.7,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 9.7 years ago",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nice_ng71_parkinsons",
+      "name": "NICE NG71 - Parkinson's disease in adults",
+      "organization": "National Institute for Health and Care Excellence (UK)",
+      "authority_tier": 1,
+      "jurisdiction": "UK",
+      "specialty": "NEUROLOGY",
+      "url": "https://www.nice.org.uk/guidance/ng71",
+      "publication_date": "2017-07-01",
+      "age_years": 9.4,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 9.4 years ago",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "acg_clinical_guidelines",
+      "name": "American College of Gastroenterology clinical guidelines",
+      "organization": "American College of Gastroenterology",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GASTROENTEROLOGY",
+      "url": "https://gi.org/guidelines/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_hepatitis",
+      "name": "WHO hepatitis fact sheets and guidance",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "HEPATOLOGY",
+      "url": "https://www.who.int/health-topics/hepatitis",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "aasld_practice_guidance",
+      "name": "AASLD practice guidance and guidelines",
+      "organization": "American Association for the Study of Liver Diseases",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "HEPATOLOGY",
+      "url": "https://www.aasld.org/practice-guidelines",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "acr_oa_2019",
+      "name": "2019 ACR/Arthritis Foundation guideline for the management of osteoarthritis",
+      "organization": "American College of Rheumatology",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "RHEUMATOLOGY",
+      "url": "https://rheumatology.org/clinical-practice-guidelines",
+      "publication_date": "2019-11-01",
+      "age_years": 7.1,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 7.1 years ago",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nih_osteoporosis",
+      "name": "NIH Osteoporosis and Related Bone Diseases - health information",
+      "organization": "National Institutes of Health (US)",
+      "authority_tier": 2,
+      "jurisdiction": "US",
+      "specialty": "RHEUMATOLOGY",
+      "url": "https://www.bones.nih.gov/health-info/bone/osteoporosis",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "aad_psoriasis_guideline",
+      "name": "AAD psoriasis clinical guidelines",
+      "organization": "American Academy of Dermatology",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "DERMATOLOGY",
+      "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_mental_health",
+      "name": "WHO mental health fact sheets and mhGAP guidance",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "MENTAL_HEALTH",
+      "url": "https://www.who.int/health-topics/mental-health",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "apa_dsm5tr",
+      "name": "DSM-5-TR classification (diagnostic criteria reference)",
+      "organization": "American Psychiatric Association",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "MENTAL_HEALTH",
+      "url": "https://www.psychiatry.org/psychiatrists/practice/dsm",
+      "publication_date": "2022-03-01",
+      "age_years": 4.8,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "niddk_kidney_stones",
+      "name": "NIDDK kidney stones health information",
+      "organization": "National Institute of Diabetes and Digestive and Kidney Diseases (US)",
+      "authority_tier": 2,
+      "jurisdiction": "US",
+      "specialty": "RENAL",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "idsa_uti_guideline",
+      "name": "IDSA clinical practice guideline for uncomplicated cystitis and pyelonephritis",
+      "organization": "Infectious Diseases Society of America",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "RENAL",
+      "url": "https://www.idsociety.org/practice-guideline/",
+      "publication_date": "2010-03-01",
+      "age_years": 16.8,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 16.8 years ago",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "ata_thyroid_guidelines",
+      "name": "American Thyroid Association clinical practice guidelines",
+      "organization": "American Thyroid Association",
+      "authority_tier": 2,
+      "jurisdiction": "GLOBAL",
+      "specialty": "ENDOCRINE",
+      "url": "https://www.thyroid.org/professionals/ata-professional-guidelines/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_dengue_guidelines",
+      "name": "WHO dengue guidelines for diagnosis, treatment, prevention and control",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "INFECTIOUS",
+      "url": "https://www.who.int/publications/i/item/9789241547871",
+      "publication_date": "2009-01-01",
+      "age_years": 17.9,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "published 17.9 years ago",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "cdc_typhoid",
+      "name": "CDC typhoid fever information",
+      "organization": "Centers for Disease Control and Prevention",
+      "authority_tier": 1,
+      "jurisdiction": "US",
+      "specialty": "INFECTIOUS",
+      "url": "https://www.cdc.gov/typhoid-fever/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "PENDING_VERIFICATION",
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_eml_2023",
+      "name": "WHO Model List of Essential Medicines (23rd list, 2023)",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.02",
+      "publication_date": "2023-07-26",
+      "age_years": 3.3,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "nice_cks_common_cold",
+      "name": "NICE Clinical Knowledge Summaries - Common cold: Management",
+      "organization": "National Institute for Health and Care Excellence (NICE)",
+      "authority_tier": 1,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://cks.nice.org.uk/topics/common-cold/management/management",
+      "publication_date": "2022-02-01",
+      "age_years": 4.8,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nhs_common_cold",
+      "name": "NHS - Common cold (Health A to Z)",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://www.nhs.uk/conditions/common-cold/",
+      "publication_date": "2017-10-18",
+      "age_years": 9.1,
+      "verification_status": null,
+      "problems": [
+        "published 9.1 years ago",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "nhs_sore_throat",
+      "name": "NHS - Sore throat",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://www.nhs.uk/symptoms/sore-throat/",
+      "publication_date": "2017-10-18",
+      "age_years": 9.1,
+      "verification_status": null,
+      "problems": [
+        "published 9.1 years ago",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "nhs_headaches",
+      "name": "NHS - Headaches",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://www.nhs.uk/conditions/headache/",
+      "publication_date": "2018-01-08",
+      "age_years": 8.9,
+      "verification_status": null,
+      "problems": [
+        "published 8.9 years ago",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "nhs_hay_fever",
+      "name": "NHS - Hay fever",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://www.nhs.uk/conditions/hay-fever/",
+      "publication_date": "2017-10-23",
+      "age_years": 9.1,
+      "verification_status": null,
+      "problems": [
+        "published 9.1 years ago",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "nhs_fever_adults",
+      "name": "NHS - High temperature (fever) in adults",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://www.nhs.uk/conditions/fever-in-adults/",
+      "publication_date": "2023-05-24",
+      "age_years": 3.5,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "nhs_paracetamol_adults",
+      "name": "NHS - Paracetamol for adults",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/",
+      "publication_date": "2022-10-20",
+      "age_years": 4.1,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "nhs_paracetamol_children",
+      "name": "NHS - Paracetamol for children",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://www.nhs.uk/medicines/paracetamol-for-children/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": null,
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "nice_bnf_paracetamol",
+      "name": "NICE BNF - Paracetamol (drug monograph)",
+      "organization": "National Institute for Health and Care Excellence (NICE)",
+      "authority_tier": 1,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://bnf.nice.org.uk/drugs/paracetamol/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": null,
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "who_malaria_guidelines",
+      "name": "WHO guidelines for malaria (consolidated, MAGICapp edition)",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/teams/global-malaria-programme/guidelines-for-malaria",
+      "publication_date": "2026-09-10",
+      "age_years": 0.2,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "ncvbdc_malaria",
+      "name": "National Strategic Plan for Malaria Elimination in India 2023-2027 (NCVBDC malaria programme pages)",
+      "organization": "National Centre for Vector Borne Diseases Control, Ministry of Health & Family Welfare, India",
+      "authority_tier": 1,
+      "jurisdiction": "INDIA",
+      "specialty": "GENERAL",
+      "url": "https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=1&lid=3689&sublinkid=5784",
+      "publication_date": "2023-07-01",
+      "age_years": 3.4,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "ncvbdc_dengue_2023",
+      "name": "National Guidelines for Clinical Management of Dengue Fever 2023",
+      "organization": "National Centre for Vector Borne Diseases Control, Ministry of Health & Family Welfare, India",
+      "authority_tier": 1,
+      "jurisdiction": "INDIA",
+      "specialty": "GENERAL",
+      "url": "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf",
+      "publication_date": "2023-01-01",
+      "age_years": 3.9,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "ncvbdc_chikungunya_2023",
+      "name": "National Guidelines for Clinical Management of Chikungunya Fever 2023",
+      "organization": "National Centre for Vector Borne Diseases Control, Ministry of Health & Family Welfare, India",
+      "authority_tier": 1,
+      "jurisdiction": "INDIA",
+      "specialty": "GENERAL",
+      "url": "https://ncvbdc.mohfw.gov.in/Doc/National-Guidelines-for-Clinical-Management-of-Chikungunya-Fever-2023.pdf",
+      "publication_date": "2023-01-01",
+      "age_years": 3.9,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_chikungunya_fact",
+      "name": "Chikungunya fact sheet",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chikungunya",
+      "publication_date": "2024-05-01",
+      "age_years": 2.6,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_covid_clinical",
+      "name": "WHO technical guidance - clinical management of COVID-19",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance",
+      "publication_date": "2024-01-01",
+      "age_years": 2.9,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "icmr_covid_testing",
+      "name": "ICMR COVID-19 testing advisories",
+      "organization": "Indian Council of Medical Research",
+      "authority_tier": 1,
+      "jurisdiction": "INDIA",
+      "specialty": "GENERAL",
+      "url": "https://www.icmr.gov.in",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": null,
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "mohfw_covid_protocol",
+      "name": "Clinical Management Protocol for COVID-19 (Ministry of Health & Family Welfare)",
+      "organization": "Ministry of Health & Family Welfare, Government of India",
+      "authority_tier": 1,
+      "jurisdiction": "INDIA",
+      "specialty": "GENERAL",
+      "url": "https://mohfw.gov.in",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": null,
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "who_diarrhoea_fact",
+      "name": "Diarrhoeal disease fact sheet",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+      "publication_date": "2024-03-01",
+      "age_years": 2.7,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nice_ng143_fever",
+      "name": "Fever in under 5s: assessment and initial management (NG143)",
+      "organization": "National Institute for Health and Care Excellence (NICE)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://www.nice.org.uk/guidance/ng143",
+      "publication_date": "2019-11-07",
+      "age_years": 7.1,
+      "verification_status": null,
+      "problems": [
+        "published 7.1 years ago",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "ncdc_idsp",
+      "name": "Integrated Disease Surveillance Programme (IDSP) - NCDC",
+      "organization": "National Centre for Disease Control, Ministry of Health & Family Welfare, India",
+      "authority_tier": 1,
+      "jurisdiction": "INDIA",
+      "specialty": "GENERAL",
+      "url": "https://ncdc.mohfw.gov.in",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": null,
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "who_influenza_fact",
+      "name": "Influenza (seasonal) fact sheet",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)",
+      "publication_date": "2023-01-01",
+      "age_years": 3.9,
+      "verification_status": null,
+      "problems": [
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nice_cks_chest_infection",
+      "name": "Chest infections - adult (NICE Clinical Knowledge Summaries)",
+      "organization": "National Institute for Health and Care Excellence (NICE)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "GENERAL",
+      "url": "https://cks.nice.org.uk/topics/chest-infections-adult/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": null,
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nice_cks_uti",
+      "name": "Urinary tract infection (lower) - women (NICE Clinical Knowledge Summaries)",
+      "organization": "National Institute for Health and Care Excellence (NICE)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "RENAL",
+      "url": "https://cks.nice.org.uk/topics/urinary-tract-infection-lower-women/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": null,
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_pneumonia_fact",
+      "name": "Pneumonia fact sheet",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": null,
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_typhoid_fact",
+      "name": "Typhoid fact sheet",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "GENERAL",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": null,
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "cdc_malaria",
+      "name": "CDC Malaria - diagnosis and testing",
+      "organization": "Centers for Disease Control and Prevention",
+      "authority_tier": 2,
+      "jurisdiction": "US",
+      "specialty": "GENERAL",
+      "url": "https://www.cdc.gov/malaria/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": null,
+      "problems": [
+        "publication date not recorded",
+        "verification status not confirmed",
+        "not linked to any knowledge record"
+      ],
+      "linked": false
+    },
+    {
+      "source_key": "who_chickenpox_fact",
+      "name": "Chickenpox (varicella) fact sheet",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "INFECTIOUS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chickenpox",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "URL_VERIFIED",
+      "problems": [
+        "publication date not recorded"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "who_measles_fact",
+      "name": "Measles fact sheet",
+      "organization": "World Health Organization",
+      "authority_tier": 1,
+      "jurisdiction": "GLOBAL",
+      "specialty": "INFECTIOUS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "URL_VERIFIED",
+      "problems": [
+        "publication date not recorded"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nhs_appendicitis",
+      "name": "Appendicitis - NHS Health A to Z",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "GASTROENTEROLOGY",
+      "url": "https://www.nhs.uk/conditions/appendicitis/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "URL_VERIFIED",
+      "problems": [
+        "publication date not recorded"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nhs_sinusitis",
+      "name": "Sinusitis (sinus infection) - NHS Health A to Z",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "RESPIRATORY",
+      "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "URL_VERIFIED",
+      "problems": [
+        "publication date not recorded"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nhs_tonsillitis",
+      "name": "Tonsillitis - NHS Health A to Z",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "INFECTIOUS",
+      "url": "https://www.nhs.uk/conditions/tonsillitis/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "URL_VERIFIED",
+      "problems": [
+        "publication date not recorded"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nhs_conjunctivitis",
+      "name": "Conjunctivitis - NHS Health A to Z",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "INFECTIOUS",
+      "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "URL_VERIFIED",
+      "problems": [
+        "publication date not recorded"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nhs_scabies",
+      "name": "Scabies - NHS Health A to Z",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "DERMATOLOGY",
+      "url": "https://www.nhs.uk/conditions/scabies/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "URL_VERIFIED",
+      "problems": [
+        "publication date not recorded"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nhs_vertigo",
+      "name": "Vertigo - NHS Health A to Z",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "NEUROLOGY",
+      "url": "https://www.nhs.uk/conditions/vertigo/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "URL_VERIFIED",
+      "problems": [
+        "publication date not recorded"
+      ],
+      "linked": true
+    },
+    {
+      "source_key": "nhs_insomnia",
+      "name": "Insomnia - NHS Health A to Z",
+      "organization": "National Health Service (UK)",
+      "authority_tier": 2,
+      "jurisdiction": "UK",
+      "specialty": "MENTAL_HEALTH",
+      "url": "https://www.nhs.uk/conditions/insomnia/",
+      "publication_date": null,
+      "age_years": null,
+      "verification_status": "URL_VERIFIED",
+      "problems": [
+        "publication date not recorded"
+      ],
+      "linked": true
+    }
+  ],
+  "duplicates": [],
+  "contradictions": {
+    "counts": {
+      "duplicate_relationships": 0,
+      "contradictory_rules": 0,
+      "unresolvable_rule_keys": 0,
+      "unsourced_relationships": 0,
+      "unsourced_rules": 0,
+      "unsourced_tests": 0
+    },
+    "rules": []
+  },
+  "tests_incomplete": [],
+  "review_queue": {
+    "counts": {
+      "total": 245,
+      "pending_review": 244,
+      "approved": 0,
+      "rejected": 0,
+      "retired": 1,
+      "needs_revision": 0
+    },
+    "priority_pending": [
+      {
+        "rule_id": 38,
+        "disease_id": 33,
+        "condition": "Dengue",
+        "finding_key": "skin rash",
+        "finding_label": "Skin rash",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 39,
+        "disease_id": 33,
+        "condition": "Dengue",
+        "finding_key": "pain behind eyes",
+        "finding_label": "Pain behind the eyes",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 40,
+        "disease_id": 33,
+        "condition": "Dengue",
+        "finding_key": "joint pain",
+        "finding_label": "Joint pain",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 41,
+        "disease_id": 33,
+        "condition": "Dengue",
+        "finding_key": "exposure:mosquito_bite",
+        "finding_label": "Mosquito exposure",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 42,
+        "disease_id": 33,
+        "condition": "Dengue",
+        "finding_key": "duration:3-7d",
+        "finding_label": "Illness of 3-7 days",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 43,
+        "disease_id": 33,
+        "condition": "Dengue",
+        "finding_key": "test:dengue_ns1:positive",
+        "finding_label": "Positive dengue NS1 antigen",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 44,
+        "disease_id": 33,
+        "condition": "Dengue",
+        "finding_key": "test:dengue_igm:positive",
+        "finding_label": "Positive dengue IgM",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 45,
+        "disease_id": 33,
+        "condition": "Dengue",
+        "finding_key": "sore throat",
+        "finding_label": "Sore throat",
+        "direction": "WEAKENS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 78,
+        "disease_id": 33,
+        "condition": "Dengue",
+        "finding_key": "duration:>14d",
+        "finding_label": "Illness lasting more than two weeks",
+        "direction": "WEAKENS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 81,
+        "disease_id": 33,
+        "condition": "Dengue",
+        "finding_key": "absent:skin rash",
+        "finding_label": "No rash reported",
+        "direction": "WEAKENS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 64,
+        "disease_id": 10,
+        "condition": "Pulmonary tuberculosis",
+        "finding_key": "persistent cough",
+        "finding_label": "Cough lasting weeks",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 65,
+        "disease_id": 10,
+        "condition": "Pulmonary tuberculosis",
+        "finding_key": "night sweats",
+        "finding_label": "Night sweats",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 66,
+        "disease_id": 10,
+        "condition": "Pulmonary tuberculosis",
+        "finding_key": "weight loss",
+        "finding_label": "Weight loss",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 67,
+        "disease_id": 10,
+        "condition": "Pulmonary tuberculosis",
+        "finding_key": "duration:>14d",
+        "finding_label": "Symptoms for more than two weeks",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 68,
+        "disease_id": 10,
+        "condition": "Pulmonary tuberculosis",
+        "finding_key": "exposure:tb_contact",
+        "finding_label": "Contact with a person who has tuberculosis",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 69,
+        "disease_id": 10,
+        "condition": "Pulmonary tuberculosis",
+        "finding_key": "test:sputum_xpert:positive",
+        "finding_label": "Positive sputum Xpert MTB/RIF",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 70,
+        "disease_id": 10,
+        "condition": "Pulmonary tuberculosis",
+        "finding_key": "test:sputum_afb:positive",
+        "finding_label": "Acid-fast bacilli seen on sputum smear",
+        "direction": "SUPPORTS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 80,
+        "disease_id": 10,
+        "condition": "Pulmonary tuberculosis",
+        "finding_key": "duration:<=2d",
+        "finding_label": "Symptoms for two days or less",
+        "direction": "WEAKENS",
+        "priority_score": 10.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 47,
+        "disease_id": 34,
+        "condition": "Typhoid fever",
+        "finding_key": "persistent fever",
+        "finding_label": "Persistent fever",
+        "direction": "SUPPORTS",
+        "priority_score": 9.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 48,
+        "disease_id": 34,
+        "condition": "Typhoid fever",
+        "finding_key": "abdominal pain",
+        "finding_label": "Abdominal pain",
+        "direction": "SUPPORTS",
+        "priority_score": 9.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 49,
+        "disease_id": 34,
+        "condition": "Typhoid fever",
+        "finding_key": "constipation",
+        "finding_label": "Constipation",
+        "direction": "SUPPORTS",
+        "priority_score": 9.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 50,
+        "disease_id": 34,
+        "condition": "Typhoid fever",
+        "finding_key": "exposure:contaminated_food_water",
+        "finding_label": "Unsafe food or water exposure",
+        "direction": "SUPPORTS",
+        "priority_score": 9.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 51,
+        "disease_id": 34,
+        "condition": "Typhoid fever",
+        "finding_key": "test:blood_culture:positive",
+        "finding_label": "Positive blood culture for Salmonella Typhi",
+        "direction": "SUPPORTS",
+        "priority_score": 9.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 52,
+        "disease_id": 34,
+        "condition": "Typhoid fever",
+        "finding_key": "cough",
+        "finding_label": "Cough",
+        "direction": "WEAKENS",
+        "priority_score": 9.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 79,
+        "disease_id": 34,
+        "condition": "Typhoid fever",
+        "finding_key": "duration:<=2d",
+        "finding_label": "Symptoms for two days or less",
+        "direction": "WEAKENS",
+        "priority_score": 9.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 58,
+        "disease_id": 6,
+        "condition": "Pneumonia",
+        "finding_key": "difficulty breathing",
+        "finding_label": "Breathlessness",
+        "direction": "SUPPORTS",
+        "priority_score": 9.5,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 59,
+        "disease_id": 6,
+        "condition": "Pneumonia",
+        "finding_key": "rapid breathing",
+        "finding_label": "Rapid breathing",
+        "direction": "SUPPORTS",
+        "priority_score": 9.5,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 60,
+        "disease_id": 6,
+        "condition": "Pneumonia",
+        "finding_key": "chest pain",
+        "finding_label": "Chest pain",
+        "direction": "SUPPORTS",
+        "priority_score": 9.5,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 61,
+        "disease_id": 6,
+        "condition": "Pneumonia",
+        "finding_key": "productive cough",
+        "finding_label": "Productive cough",
+        "direction": "SUPPORTS",
+        "priority_score": 9.5,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 62,
+        "disease_id": 6,
+        "condition": "Pneumonia",
+        "finding_key": "age:>65",
+        "finding_label": "Age over 65",
+        "direction": "SUPPORTS",
+        "priority_score": 9.5,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 63,
+        "disease_id": 6,
+        "condition": "Pneumonia",
+        "finding_key": "test:chest_xray:positive",
+        "finding_label": "Chest X-ray showing consolidation",
+        "direction": "SUPPORTS",
+        "priority_score": 9.5,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 53,
+        "disease_id": 13,
+        "condition": "Influenza",
+        "finding_key": "muscle aches",
+        "finding_label": "Marked muscle aches",
+        "direction": "SUPPORTS",
+        "priority_score": 9.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 54,
+        "disease_id": 13,
+        "condition": "Influenza",
+        "finding_key": "high fever",
+        "finding_label": "High fever",
+        "direction": "SUPPORTS",
+        "priority_score": 9.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 55,
+        "disease_id": 13,
+        "condition": "Influenza",
+        "finding_key": "exposure:sick_contact",
+        "finding_label": "Contact with a person who is unwell",
+        "direction": "SUPPORTS",
+        "priority_score": 9.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 56,
+        "disease_id": 13,
+        "condition": "Influenza",
+        "finding_key": "test:influenza_rat:positive",
+        "finding_label": "Positive influenza rapid test",
+        "direction": "SUPPORTS",
+        "priority_score": 9.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 57,
+        "disease_id": 13,
+        "condition": "Influenza",
+        "finding_key": "sneezing",
+        "finding_label": "Sneezing",
+        "direction": "WEAKENS",
+        "priority_score": 9.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 129,
+        "disease_id": 5,
+        "condition": "Asthma",
+        "finding_key": "wheezing",
+        "finding_label": "Wheeze",
+        "direction": "SUPPORTS",
+        "priority_score": 9.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 130,
+        "disease_id": 5,
+        "condition": "Asthma",
+        "finding_key": "shortness of breath",
+        "finding_label": "Breathlessness",
+        "direction": "SUPPORTS",
+        "priority_score": 9.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 131,
+        "disease_id": 5,
+        "condition": "Asthma",
+        "finding_key": "cough",
+        "finding_label": "Cough",
+        "direction": "SUPPORTS",
+        "priority_score": 9.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 132,
+        "disease_id": 5,
+        "condition": "Asthma",
+        "finding_key": "absent:wheezing",
+        "finding_label": "No wheeze reported",
+        "direction": "WEAKENS",
+        "priority_score": 9.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 133,
+        "disease_id": 11,
+        "condition": "Chronic obstructive pulmonary disease",
+        "finding_key": "history:smoking",
+        "finding_label": "Smoking history",
+        "direction": "SUPPORTS",
+        "priority_score": 9.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 134,
+        "disease_id": 11,
+        "condition": "Chronic obstructive pulmonary disease",
+        "finding_key": "persistent cough",
+        "finding_label": "Persistent cough",
+        "direction": "SUPPORTS",
+        "priority_score": 9.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 135,
+        "disease_id": 11,
+        "condition": "Chronic obstructive pulmonary disease",
+        "finding_key": "shortness of breath",
+        "finding_label": "Breathlessness",
+        "direction": "SUPPORTS",
+        "priority_score": 9.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 136,
+        "disease_id": 11,
+        "condition": "Chronic obstructive pulmonary disease",
+        "finding_key": "age:>40",
+        "finding_label": "Age over 40",
+        "direction": "SUPPORTS",
+        "priority_score": 9.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 212,
+        "disease_id": 14,
+        "condition": "Stroke",
+        "finding_key": "sudden weakness",
+        "finding_label": "Sudden weakness",
+        "direction": "SUPPORTS",
+        "priority_score": 8.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 213,
+        "disease_id": 14,
+        "condition": "Stroke",
+        "finding_key": "facial drooping",
+        "finding_label": "Facial drooping",
+        "direction": "SUPPORTS",
+        "priority_score": 8.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 214,
+        "disease_id": 14,
+        "condition": "Stroke",
+        "finding_key": "speech difficulty",
+        "finding_label": "Speech difficulty",
+        "direction": "SUPPORTS",
+        "priority_score": 8.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 215,
+        "disease_id": 14,
+        "condition": "Stroke",
+        "finding_key": "severe headache",
+        "finding_label": "Sudden severe headache",
+        "direction": "REQUIRES_INVESTIGATION",
+        "priority_score": 8.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 216,
+        "disease_id": 14,
+        "condition": "Stroke",
+        "finding_key": "age:>65",
+        "finding_label": "Age over 65",
+        "direction": "SUPPORTS",
+        "priority_score": 8.75,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 15,
+        "disease_id": 38,
+        "condition": "COVID-19",
+        "finding_key": "loss of smell",
+        "finding_label": "Loss of smell",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 16,
+        "disease_id": 38,
+        "condition": "COVID-19",
+        "finding_key": "loss of taste",
+        "finding_label": "Loss of taste",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 17,
+        "disease_id": 38,
+        "condition": "COVID-19",
+        "finding_key": "exposure:sick_contact",
+        "finding_label": "Close contact with a person who is unwell",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 18,
+        "disease_id": 38,
+        "condition": "COVID-19",
+        "finding_key": "test:covid_pcr:positive",
+        "finding_label": "Positive SARS-CoV-2 RT-PCR",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 19,
+        "disease_id": 38,
+        "condition": "COVID-19",
+        "finding_key": "test:covid_rat:positive",
+        "finding_label": "Positive SARS-CoV-2 antigen test",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 20,
+        "disease_id": 38,
+        "condition": "COVID-19",
+        "finding_key": "test:covid_pcr:negative",
+        "finding_label": "Negative SARS-CoV-2 RT-PCR",
+        "direction": "WEAKENS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 21,
+        "disease_id": 38,
+        "condition": "COVID-19",
+        "finding_key": "sneezing",
+        "finding_label": "Sneezing",
+        "direction": "WEAKENS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 22,
+        "disease_id": 38,
+        "condition": "COVID-19",
+        "finding_key": "absent:fever",
+        "finding_label": "No fever reported",
+        "direction": "WEAKENS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 1,
+        "disease_id": 36,
+        "condition": "Malaria",
+        "finding_key": "exposure:malaria_endemic_travel",
+        "finding_label": "Travel to or residence in a malaria-endemic area",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 2,
+        "disease_id": 36,
+        "condition": "Malaria",
+        "finding_key": "exposure:mosquito_bite",
+        "finding_label": "Mosquito bite exposure",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 3,
+        "disease_id": 36,
+        "condition": "Malaria",
+        "finding_key": "chills",
+        "finding_label": "Chills or rigors",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 4,
+        "disease_id": 36,
+        "condition": "Malaria",
+        "finding_key": "duration:3-7d",
+        "finding_label": "Fever lasting 3-7 days",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 5,
+        "disease_id": 36,
+        "condition": "Malaria",
+        "finding_key": "test:malaria_rdt:positive",
+        "finding_label": "Positive malaria rapid diagnostic test",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 6,
+        "disease_id": 36,
+        "condition": "Malaria",
+        "finding_key": "test:blood_smear:positive",
+        "finding_label": "Plasmodium seen on blood smear",
+        "direction": "SUPPORTS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 7,
+        "disease_id": 36,
+        "condition": "Malaria",
+        "finding_key": "sore throat",
+        "finding_label": "Sore throat",
+        "direction": "WEAKENS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 8,
+        "disease_id": 36,
+        "condition": "Malaria",
+        "finding_key": "absent:mosquito_bite",
+        "finding_label": "No mosquito exposure reported",
+        "direction": "WEAKENS",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 9,
+        "disease_id": 36,
+        "condition": "Malaria",
+        "finding_key": "test:malaria_rdt:negative",
+        "finding_label": "Negative malaria rapid diagnostic test",
+        "direction": "REQUIRES_INVESTIGATION",
+        "priority_score": 8.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 82,
+        "disease_id": 42,
+        "condition": "Acute appendicitis",
+        "finding_key": "abdominal pain",
+        "finding_label": "Abdominal pain",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 83,
+        "disease_id": 42,
+        "condition": "Acute appendicitis",
+        "finding_key": "loss of appetite",
+        "finding_label": "Loss of appetite",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 84,
+        "disease_id": 42,
+        "condition": "Acute appendicitis",
+        "finding_key": "nausea",
+        "finding_label": "Nausea",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 85,
+        "disease_id": 42,
+        "condition": "Acute appendicitis",
+        "finding_key": "absent:abdominal pain",
+        "finding_label": "No abdominal pain reported",
+        "direction": "EXCLUDES",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 86,
+        "disease_id": 42,
+        "condition": "Acute appendicitis",
+        "finding_key": "fever",
+        "finding_label": "Fever",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 23,
+        "disease_id": 39,
+        "condition": "Acute gastroenteritis",
+        "finding_key": "diarrhea",
+        "finding_label": "Diarrhoea",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 24,
+        "disease_id": 39,
+        "condition": "Acute gastroenteritis",
+        "finding_key": "vomiting",
+        "finding_label": "Vomiting",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 25,
+        "disease_id": 39,
+        "condition": "Acute gastroenteritis",
+        "finding_key": "exposure:contaminated_food_water",
+        "finding_label": "Recent unsafe food or water exposure",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 26,
+        "disease_id": 39,
+        "condition": "Acute gastroenteritis",
+        "finding_key": "severe diarrhea",
+        "finding_label": "Severe diarrhoea",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 27,
+        "disease_id": 39,
+        "condition": "Acute gastroenteritis",
+        "finding_key": "absent:diarrhea",
+        "finding_label": "No diarrhoea reported",
+        "direction": "WEAKENS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 184,
+        "disease_id": 12,
+        "condition": "Allergic rhinitis",
+        "finding_key": "sneezing",
+        "finding_label": "Sneezing",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 185,
+        "disease_id": 12,
+        "condition": "Allergic rhinitis",
+        "finding_key": "runny nose",
+        "finding_label": "Runny nose",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 186,
+        "disease_id": 12,
+        "condition": "Allergic rhinitis",
+        "finding_key": "itchy eyes",
+        "finding_label": "Itchy eyes",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 187,
+        "disease_id": 12,
+        "condition": "Allergic rhinitis",
+        "finding_key": "absent:fever",
+        "finding_label": "No fever reported",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 188,
+        "disease_id": 12,
+        "condition": "Allergic rhinitis",
+        "finding_key": "fever",
+        "finding_label": "Fever",
+        "direction": "WEAKENS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 171,
+        "disease_id": 20,
+        "condition": "Irritable bowel syndrome",
+        "finding_key": "changes in bowel habits",
+        "finding_label": "Change in bowel habit",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 172,
+        "disease_id": 20,
+        "condition": "Irritable bowel syndrome",
+        "finding_key": "abdominal pain",
+        "finding_label": "Abdominal pain",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 173,
+        "disease_id": 20,
+        "condition": "Irritable bowel syndrome",
+        "finding_key": "bloating",
+        "finding_label": "Bloating",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 174,
+        "disease_id": 20,
+        "condition": "Irritable bowel syndrome",
+        "finding_key": "absent:weight loss",
+        "finding_label": "No weight loss reported",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 175,
+        "disease_id": 20,
+        "condition": "Irritable bowel syndrome",
+        "finding_key": "weight loss",
+        "finding_label": "Unintended weight loss",
+        "direction": "WEAKENS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 197,
+        "disease_id": 18,
+        "condition": "Peptic ulcer disease",
+        "finding_key": "burning stomach pain",
+        "finding_label": "Burning upper abdominal pain",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 198,
+        "disease_id": 18,
+        "condition": "Peptic ulcer disease",
+        "finding_key": "upper abdominal pain",
+        "finding_label": "Upper abdominal pain",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 199,
+        "disease_id": 18,
+        "condition": "Peptic ulcer disease",
+        "finding_key": "nausea",
+        "finding_label": "Nausea",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 200,
+        "disease_id": 18,
+        "condition": "Peptic ulcer disease",
+        "finding_key": "history:h_pylori",
+        "finding_label": "Helicobacter pylori infection",
+        "direction": "SUPPORTS",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 201,
+        "disease_id": 18,
+        "condition": "Peptic ulcer disease",
+        "finding_key": "absent:upper abdominal pain",
+        "finding_label": "No upper abdominal pain reported",
+        "direction": "EXCLUDES",
+        "priority_score": 7.25,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 120,
+        "disease_id": 1,
+        "condition": "Essential hypertension",
+        "finding_key": "age:>65",
+        "finding_label": "Age over 65",
+        "direction": "SUPPORTS",
+        "priority_score": 7.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 121,
+        "disease_id": 1,
+        "condition": "Essential hypertension",
+        "finding_key": "history:diabetes",
+        "finding_label": "Existing diabetes",
+        "direction": "SUPPORTS",
+        "priority_score": 7.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 122,
+        "disease_id": 1,
+        "condition": "Essential hypertension",
+        "finding_key": "history:ckd",
+        "finding_label": "Existing chronic kidney disease",
+        "direction": "SUPPORTS",
+        "priority_score": 7.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 123,
+        "disease_id": 1,
+        "condition": "Essential hypertension",
+        "finding_key": "severe headache",
+        "finding_label": "Severe headache",
+        "direction": "REQUIRES_INVESTIGATION",
+        "priority_score": 7.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 193,
+        "disease_id": 17,
+        "condition": "Gastro-oesophageal reflux disease",
+        "finding_key": "heartburn",
+        "finding_label": "Heartburn",
+        "direction": "SUPPORTS",
+        "priority_score": 7.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 194,
+        "disease_id": 17,
+        "condition": "Gastro-oesophageal reflux disease",
+        "finding_key": "acid reflux",
+        "finding_label": "Acid regurgitation",
+        "direction": "SUPPORTS",
+        "priority_score": 7.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 195,
+        "disease_id": 17,
+        "condition": "Gastro-oesophageal reflux disease",
+        "finding_key": "difficulty swallowing",
+        "finding_label": "Difficulty swallowing",
+        "direction": "REQUIRES_INVESTIGATION",
+        "priority_score": 7.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 196,
+        "disease_id": 17,
+        "condition": "Gastro-oesophageal reflux disease",
+        "finding_key": "absent:heartburn",
+        "finding_label": "No heartburn reported",
+        "direction": "WEAKENS",
+        "priority_score": 7.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      },
+      {
+        "rule_id": 141,
+        "disease_id": 4,
+        "condition": "Heart failure",
+        "finding_key": "swollen legs",
+        "finding_label": "Swollen legs",
+        "direction": "SUPPORTS",
+        "priority_score": 7.0,
+        "priority_band": "high",
+        "missing_source": false,
+        "missing_rationale": false
+      }
+    ]
+  },
+  "policy": "This audit is derived metadata. It does not approve a rule, verify an ICD-11 code, or establish that a cited source supports a relationship; those require a qualified clinical reviewer."
+}
